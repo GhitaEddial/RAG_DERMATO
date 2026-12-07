@@ -1,0 +1,253 @@
+{
+  "k": 3,
+  "model": "BAAI/bge-small-en-v1.5",
+  "queries": [
+    {
+      "test_id": "T1",
+      "type": "definition",
+      "question": "What is vitiligo?",
+      "expected_information": "Vitiligo is an acquired (often common, chronic, progressive) depigmenting disorder of the skin and mucous membranes caused by the selective destruction/loss of melanocytes, producing milky-white macules and patches; prevalence about 0.5-2% of the population.",
+      "expected_passage_ids": [
+        "intechopen_24971::sec0000",
+        "intechopen_69700::sec0001",
+        "edf_vitiligo_guideline_2011::sec0009",
+        "intechopen_69401::sec0006",
+        "intechopen_24972::sec0000"
+      ],
+      "observations": "Succès : 2/3 pertinents ; rang 2 et 3 = définitions (dépigmentation, destruction des mélanocytes), dont un passage attendu ; le rang 1 (impact psychosocial) commence par « Vitiligo is… » mais ne définit pas la maladie (similarité de forme). 4 passages attendus sur 5 dans le top-10.",
+      "top3": [
+        {
+          "rank": 1,
+          "score": 0.8307,
+          "passage_id": "intechopen_83589::sec0002",
+          "title": "Vitiligo: Pathogenesis, Clinical Features, and Treatment",
+          "source": "IntechOpen",
+          "source_url": "https://www.intechopen.com/chapters/83589",
+          "location": "section: 1. Introduction | anchor: #p5",
+          "text": "Vitiligo is a psychologically devastating skin disease, and it is associated with depression, stress, fear, shame, insecurity, sadness, and low self-esteem, which could lead to social isolation or even suicidal ideation.\nTherefore, vitiligo has considerable psychological and social effects on daily life.",
+          "attendu": false
+        },
+        {
+          "rank": 2,
+          "score": 0.8304,
+          "passage_id": "intechopen_83589::sec0001",
+          "title": "Vitiligo: Pathogenesis, Clinical Features, and Treatment",
+          "source": "IntechOpen",
+          "source_url": "https://www.intechopen.com/chapters/83589",
+          "location": "section: 1. Introduction | anchor: #p2",
+          "text": "Vitiligo is a pigmentation disorder characterized by depigmented macules and patches on the skin. The prevalence of vitiligo ranges from 0.4 to 2.0% worldwide. Vitiligo has no predilection for age, gender, racial background, or skin types. The peak period of onset is between 10–30 years, although it can develop at any age.\nVitiligo is classified as an autoimmune disease having a genetic basis and an association with environmental factors, including chemical triggers, skin injury, sunburn, and virus infection. Vitiligo is considered to develop as a result of metabolic, oxidative stress, and cell detachment abnormalities.\nVitiligo is classified into two major forms: nonsegmental vitiligo (NSV) and segmental vitiligo (SV). Nonsegmental vitiligo includes acrofacial, mucosal, generalized, universal, mixed, and rare variants. Generalized vitiligo is the most common subtype which often involves the face and acral regions.",
+          "attendu": false
+        },
+        {
+          "rank": 3,
+          "score": 0.8138,
+          "passage_id": "intechopen_69700::sec0001",
+          "title": "Histopathology and Molecular Pathology of Vitiligo",
+          "source": "IntechOpen",
+          "source_url": "https://www.intechopen.com/chapters/69700",
+          "location": "section: 1. Introduction | anchor: #p2",
+          "text": "Vitiligo is a common acquired, idiopathic, progressive disorder which is characterized by the development of depigmented milky white macules of variable sizes. These often enlarge and coalesce to form extensive areas of leukoderma. It equally affects both sexes with a worldwide prevalence of 0.1–2%. It is a psychologically devastating and frequently resistant to treatment. The basic defect in vitiligo is a selective destruction of functional melanocytes.\nThe role of histopathology in the diagnosis of vitiligo is not yet fully established. So much so that routinely in these cases biopsy is not performed. The diagnosis is made primarily on clinical grounds.",
+          "attendu": true
+        }
+      ]
+    },
+    {
+      "test_id": "T2",
+      "type": "clinical_manifestations",
+      "question": "What are the clinical features of bullous pemphigoid?",
+      "expected_information": "Elderly patients; intense pruritus; tense, serous (sometimes haemorrhagic) blisters on normal or erythematous/urticarial skin, flexural distribution (limbs, abdomen, groin, axillae); Nikolsky sign negative; a non-bullous prodromal phase with eczematous or urticarial lesions; bullae absent in up to 20%.",
+      "expected_passage_ids": [
+        "bad_dermatology_handbook_2020::sec0066",
+        "intechopen_59076::sec0013",
+        "intechopen_59076::sec0014",
+        "edf_pemphigoid_guideline_2012::sec0000",
+        "edf_pemphigoid_guideline_2012::sec0006"
+      ],
+      "observations": "Succès : 3/3 pertinents, tous issus du chapitre « Bullous Pemphigoid » (bulles tendues, prurit, lésions urticariennes, variantes cliniques). Redondance : un seul document dans le top-3 ; la fiche BAD et la guideline EDF attendues ne remontent pas.",
+      "top3": [
+        {
+          "rank": 1,
+          "score": 0.8161,
+          "passage_id": "intechopen_59076::sec0016",
+          "title": "Bullous Pemphigoid",
+          "source": "IntechOpen",
+          "source_url": "https://www.intechopen.com/chapters/59076",
+          "location": "section: 7. Clinical features | anchor: #p26",
+          "text": "Pemphigoid nodularis is a rare clinical type of BP commonly seen in elderly women. It may present with prurigo-nodularis-like intensely itchy nodules, papules and BP-like blisters together.\nIn childhood BP, there are some clinical differences. Commonly, the disease first appears acrally in infants and then may generalize. The face, palms and soles are frequently affected. Genital involvement is seen in older children. In most children, the disease lasts less than 1 year.\nPG is a special clinical variant of BP seen especially during late pregnancy, but it may occur at any time of pregnancy or immediately after delivery. In general, it starts from the abdomen, especially from periumbilical region as urticarial erythema. Then, herpetiform vesicles may occur at the periphery of the erythema. Tense bullae on erythematous base may also be present. Rapidly, it may progress to a pemphigoid-like eruption involving entire body ( Figure 2). Generally, face, scalp and oral mucosa are not affected.",
+          "attendu": false
+        },
+        {
+          "rank": 2,
+          "score": 0.8093,
+          "passage_id": "intechopen_59076::sec0001",
+          "title": "Bullous Pemphigoid",
+          "source": "IntechOpen",
+          "source_url": "https://www.intechopen.com/chapters/59076",
+          "location": "section: 1. Introduction | anchor: #p2",
+          "text": "Bullous pemphigoid (BP) is a chronic, acquired, autoimmune bullous disease characterized by subepidermal bullae. It is the most common bullous disease, and its incidence has been gradually increasing. It is usually seen in the elderly, but rarely may also be seen in children. In general, the clinical manifestations are tense bullae, urticarial lesions and intense pruritus. Although mucosal findings are not common, oral findings are observed in 10–25% of cases. Autoantibodies against hemidesmosomal proteins BP230 (BPAG1) and BP180 (BPAG2 or type XVII collagen) are blamed for the pathogenesis.",
+          "attendu": false
+        },
+        {
+          "rank": 3,
+          "score": 0.7986,
+          "passage_id": "intechopen_59076::sec0000",
+          "title": "Bullous Pemphigoid",
+          "source": "IntechOpen",
+          "source_url": "https://www.intechopen.com/chapters/59076",
+          "location": "section: Abstract",
+          "text": "Bullous pemphigoid (BP) is a chronic, acquired, autoimmune bullous disease characterized by subepidermal bullae. It is usually seen in the elderly but, rarely, may also be seen in children. Autoantibodies against hemidesmosomal proteins BP230 (BPAG1) and BP180 (BPAG2 or type XVII collagen) are blamed for the pathogenesis. Clinically, it is characterized by large, tense blisters. Blisters can occur on normal skin or erythematous base with a predilection of flexural aspects of the limbs, abdomen, groin and axillae. Mucous membrane involvement is seen in about 10–35% of the patients. For treatment, general maintenance of BP patients is the first step. Systemic steroids are the common treatment agents. But localized disease can be treated successfully with topical corticosteroids. The common immunosuppressive agents are azathioprine, mycophenolate mofetil, methotrexate, chlorambucil and less often cyclophosphamide. In a minority of resistant cases, intravenous immunoglobulins, plasma exchange, anti-CD20 immunotherapy (rituximab), leflunomide, chlorambucil and methotrexate may be effective.\nKeywords: blistering diseases; tense bullae; BP230; BP180; gestational pemphigoid",
+          "attendu": false
+        }
+      ]
+    },
+    {
+      "test_id": "T3",
+      "type": "pathophysiology",
+      "question": "What is the role of the IL-23/Th17 axis in the pathogenesis of psoriasis?",
+      "expected_information": "Dendritic cells produce IL-23 (and IL-12), which promotes the survival/expansion of Th17 cells; Th17 cells secrete IL-17A/F and IL-22 acting on keratinocytes, which proliferate abnormally and produce antimicrobial peptides and chemokines that amplify inflammation (feedback loop); basis of anti-IL-17/IL-23 biologics.",
+      "expected_passage_ids": [
+        "intechopen_80574::sec0007",
+        "intechopen_80574::sec0008",
+        "intechopen_80574::sec0012",
+        "intechopen_80572::sec0011",
+        "intechopen_54988::sec0017",
+        "intechopen_54988::sec0021",
+        "intechopen_1226002::sec0004",
+        "intechopen_66296::sec0006"
+      ],
+      "observations": "Succès : 3/3 pertinents (IL-23 → Th17 → IL-17) ; 3 passages attendus dans le top-10. Les rangs 2 et 3 sont quasi identiques (deux chapitres des mêmes auteurs détectés comme quasi-doublons) : redondance.",
+      "top3": [
+        {
+          "rank": 1,
+          "score": 0.9203,
+          "passage_id": "intechopen_80574::sec0011",
+          "title": "Developing Novel Molecular Targeted Therapeutics for Topical Treatment of Psoriasis",
+          "source": "IntechOpen",
+          "source_url": "https://www.intechopen.com/chapters/80574",
+          "location": "section: 2. IL-23/IL-17 axis is a major immune pathway in the development of psoriasis > 2.3 IL-17 is a central proinflammatory effector cytokine in psoriasis | anchor: #p11",
+          "text": "IL-23 is required for autoimmune inflammation mediated by TH17 cells and produces large amounts of IL-17 in vivo. IL-23 injection into skin of wild-type mice induces psoriasis-like symptoms, but not in IL-17 knockout mice, and if the wild-type mice are pre-treated with IL-17 antibody, IL-23-induced disease is blocked, suggesting that IL-17 is downstream of IL-23 and critical role in psoriasis pathogenesis.",
+          "attendu": false
+        },
+        {
+          "rank": 2,
+          "score": 0.9134,
+          "passage_id": "intechopen_32474::sec0023",
+          "title": "Insights into the Pathogenesis and Treatment of Psoriasis",
+          "source": "IntechOpen",
+          "source_url": "https://www.intechopen.com/chapters/32474",
+          "location": "p. 7 | section: 5. The IL-12/23 and its role in the immunopathogenesis psoriasis",
+          "text": "IL-23 could also mediate and sustain late-stage chronic inflammation by the production of IL-17 by Th17 (Aggarwal et al., 2003). IL-23 plays an important role as a central growth factor (Korn et al., 2009; Miossec et al., 2009; Romagnani et al., 2009). In presence of TGF-┚ and IL-6, IL-23 helps in development of Th17 cells whereas TGF-┚ is inhibitory to production of IL-22 (Ghoreschi et al., 2010; Volpe et al., 2008; Zheng et al., 2007) (Figure 2).",
+          "attendu": false
+        },
+        {
+          "rank": 3,
+          "score": 0.9095,
+          "passage_id": "intechopen_44175::sec0034",
+          "title": "Psoriasis as a Chess Board — An Update of Psoriasis Pathophysiology",
+          "source": "IntechOpen",
+          "source_url": "https://www.intechopen.com/chapters/44175",
+          "location": "section: 5. The IL–12/23 and its role in the immunopathogenesis psoriasis | anchor: #P41",
+          "text": "Moreover, they found comparable efficacy of anti human IL-23 mAb with anti TNF-α (infliximab) in blocking the development of psoriasis. They also showed a significant decrease in CD3+ T cells mainly in the epidermis of mice treated with anti human IL-23 mAb in comparison to control mice.\nIL-23 could also mediate and sustain late-stage chronic inflammation by the production of IL-17 by Th17. IL-23 plays an important role as a central growth factor. In presence of TGF-β and IL-6, IL-23 helps in development of Th17 cells whereas TGF-β is inhibitory to production of IL-22 ( Figure 2).\nFigure 2. The pivotal role of some of IL-12 and IL-23 in psoriasis etiopathogenesis: How blocking the effects of these cytokines substantially improve the disease condition.",
+          "attendu": false
+        }
+      ]
+    },
+    {
+      "test_id": "T4",
+      "type": "treatment_guideline",
+      "question": "What are the recommended treatments for classical scabies according to European guidelines?",
+      "expected_information": "IUSTI/EDF 2017: recommended = permethrin 5% cream head to toe, washed off after 8-12 h and repeated after 7-14 days (Ib, A); oral ivermectin 200 µg/kg, two doses one week apart (Ib, A); benzyl benzoate 10-25% lotion; alternatives = malathion, ivermectin 1% lotion, sulfur, synergized pyrethrins.",
+      "expected_passage_ids": [
+        "edf_scabies_iusti_guideline_2017::sec0009",
+        "edf_scabies_iusti_guideline_2017::sec0000",
+        "edf_scabies_iusti_guideline_2017::sec0010"
+      ],
+      "observations": "Succès partiel : 2/3 pertinents (principes généraux de traitement ; résumé listant perméthrine 5 %, ivermectine orale, benzoate de benzyle) ; le passage le plus précis « Recommended treatments » n'est pas dans le top-3 mais figure dans le top-10. Le rang 2 (méthode de mise à jour de la guideline) est hors sujet.",
+      "top3": [
+        {
+          "rank": 1,
+          "score": 0.8565,
+          "passage_id": "edf_scabies_iusti_guideline_2017::sec0007",
+          "title": "European guideline: Scabies",
+          "source": "European Dermatology Forum",
+          "source_url": "https://www.guidelines.edf.one/files/guideline-22.pdf",
+          "location": "p. 4 | section: Developed by the IUSTI-Europe Guideline Editorial Board > General principles of treatment (figure 1)",
+          "text": "Ten new clinical trials on scabies treatment have been published since the previous guideline in 2010,,,,,,,,,. Recent data are focused on mass population treatment, usually with ivermectin. Based on the existing comparative studies addressing the efficacy of different anti-scabetic treatments, a distinction was made only between \"recommended\" and \"alternative\" treatments. The availability of antiscabetic drugs differ in European countries therefore, in practice, the choice of the treatment to use is also variable.\nTopical treatment should be applied to all skin regions including scalp, groin, navel, external genitalia, finger and toe web spaces and the skin beneath the ends of the nails at night and left in place for 8-12 hours. The skin should be cool and dry. A second application is recommended after 7-14 days. After applying treatment patients should change into clean clothing. All the patient's close personal contacts should be treated simultaneously to avoid re-infestation.\nClothing, bedding, towels and other items should be machine washed (at 50o C or higher), dry-cleaned, or sealed and stored in plastic bag for one week {level of evidence VI; grade C recommendation}.",
+          "attendu": false
+        },
+        {
+          "rank": 2,
+          "score": 0.7856,
+          "passage_id": "edf_scabies_iusti_guideline_2017::sec0001",
+          "title": "European guideline: Scabies",
+          "source": "European Dermatology Forum",
+          "source_url": "https://www.guidelines.edf.one/files/guideline-22.pdf",
+          "location": "p. 3 | section: Developed by the IUSTI-Europe Guideline Editorial Board > Guideline development",
+          "text": "This guideline has been updated by reviewing the existing guidelines including the European Guideline for the Management of Scabies (2010), the CDC guidelines (2015), and the BASHH guideline (2007). A comprehensive literature search of publications from 2010 to April 2016 was also conducted (Annex 1. Search strategy).\n-New treatment recommendations. -Addition of a section on mass population treatment.\n-Audit standards added.",
+          "attendu": false
+        },
+        {
+          "rank": 3,
+          "score": 0.7835,
+          "passage_id": "edf_scabies_iusti_guideline_2017::sec0000",
+          "title": "European guideline: Scabies",
+          "source": "European Dermatology Forum",
+          "source_url": "https://www.guidelines.edf.one/files/guideline-22.pdf",
+          "location": "p. 2 | section: Developed by the IUSTI-Europe Guideline Editorial Board > Abstract",
+          "text": "Scabies is caused by Sarcoptes scabiei var. hominis. The disease can be sexually transmitted. Patients' main complaint is nocturnal itch. Disseminated, excoriated, erythematous papules are usually seen on the anterior trunk and limbs. Crusted scabies occurs in immuno-compromised hosts and may be associated with reduced or absent pruritus. Recommended treatments are permethrin 5% cream, oral ivermectin and benzyl benzoate 25% lotion. Alternative treatments are malathion 0.5% aqueous lotion, ivermectin 1% lotion and sulfur 6-33% cream, ointment or lotion. Crusted scabies therapy requires a topical scabicide and oral ivermectin. Mass treatment of large populations with endemic disease can be performed with a single dose of ivermectin (200 micrograms/kg of body weight). Partner management needs a look-back period of two months. Screening for other STI is recommended. Patients and close contacts should avoid sexual contact until completion of treatment and should strictly observe personal hygiene rules when living in crowded spaces. Written information should be provided to suspected cases.\nKey words: scabies, Sarcoptes scabiei, sexually transmitted infection, ivermectin, malathion, permethrin, benzyl benzoate.",
+          "attendu": true
+        }
+      ]
+    },
+    {
+      "test_id": "T5",
+      "type": "complex_paraphrase",
+      "question": "Which creams or gels are used for a teenager with blackheads and red inflamed spots on the face?",
+      "expected_information": "The question paraphrases mild-to-moderate (comedonal / papulopustular) acne vulgaris without using the word acne: topical retinoids (adapalene, tretinoin), benzoyl peroxide, topical antibiotics (clindamycin) preferably combined with BPO, azelaic acid; fixed combinations adapalene + BPO.",
+      "expected_passage_ids": [
+        "bad_dermatology_handbook_2020::sec0061",
+        "intechopen_53303::sec0041",
+        "intechopen_53303::sec0042",
+        "intechopen_53303::sec0046",
+        "intechopen_53501::sec0006",
+        "edf_acne_guideline_2025::sec0053"
+      ],
+      "observations": "Succès partiel : 2/3 pertinents (rétinoïdes topiques en 1re intention ; traitements topiques de l'acné prépubère) sans que la question contienne « acne » : correspondance sémantique blackheads/red spots → comédons/acné. Rang 2 hors sujet (crème de mométasone pour le psoriasis : attirée par « cream », « inflamed »). Aucun passage attendu dans le top-10.",
+      "top3": [
+        {
+          "rank": 1,
+          "score": 0.669,
+          "passage_id": "intechopen_53501::sec0000",
+          "title": "The Use of Topical Retinoids in Acne",
+          "source": "IntechOpen",
+          "source_url": "https://www.intechopen.com/chapters/53501",
+          "location": "section: Abstract",
+          "text": "Acne vulgaris is the most common skin disease in adolescents and young adults and has serious influence on quality of life of the patients. Acne vulgaris is the most common skin disease in adolescents and young adults and has serious influence on quality of life of the patients. The initial lesions of acne are the microcomedones that can be observed histologically in normal-appearing skin. The first step in the treatment of acne is to understand the pathophysiology of disease and to act on the factors involved in the development of acne. Increased sebum secretion from sebaceous glands, secretion of inflammatory mediators, altered keratinization and follicular plugging, and follicular colonization of Propionibacterium acnes are major four steps of acne pathogenesis. Topical retinoids have multiple effects in the treatment of acne and act on more than one factor implicated in the etiology of acne. They prevent the formation of microcomedones and reduce their number, reduce macrocomedones, promote the normal desquamation of follicular epithelium, exert anti-inflammatory effects, enhance the penetration of other topical acne drugs, and prolong the remission periods of acne by inhibiting the formation of microcomedone formation and preventing the development of new lesions and bacterial resistance. Therefore, topical retinoids have been the first-line treatment for most forms of acne vulgaris either alone or together with other agents.\nKeywords: acne; retinoids; topical treatment",
+          "attendu": false
+        },
+        {
+          "rank": 2,
+          "score": 0.6672,
+          "passage_id": "intechopen_28313::sec0015",
+          "title": "Topical Therapies for Psoriasis",
+          "source": "IntechOpen",
+          "source_url": "https://www.intechopen.com/chapters/28313",
+          "location": "p. 6 | section: 3. Topical antipsoriatic medications > 3.1.2 Mometasone",
+          "text": "Mometasone furoate (Elocon® cream) is a potent synthetic glucocorticoid, which is commonly used in dermatological conditions (Prakash & Benfield 1998). It is available as cream, ointment and lotion formulations for the treatment of patients with atopic dermatitis, seborrhoeic dermatitis, scalp psoriasis and psoriasis vulgaris. Although mometasone demonstrates greater anti-inflammatory activity and a longer duration of action than betamethasone, it has low potential to cause adverse systemic effects such as suppression of the hypothalamic-pituitary-adrenal (HPA) axis. Moreover, its atrophogenic potential is low and no greater than that of other glucocorticoids in its class, such as betamethasone valerate. Transient, mild to moderate, local adverse effects such as burning, stinging, folliculitis, dryness, acneiform eruptions and signs of skin atrophy have been reported with mometasone. Mometasone has shown a low risk of primary sensitization and crossreactions in preliminary patch test studies.",
+          "attendu": false
+        },
+        {
+          "rank": 3,
+          "score": 0.6665,
+          "passage_id": "intechopen_53378::sec0021",
+          "title": "Pediatric Acne",
+          "source": "IntechOpen",
+          "source_url": "https://www.intechopen.com/chapters/53378",
+          "location": "section: 2. Classification of pediatric acne > 2.3. Mid-childhood acne > 2.3.2. Treatment | anchor: #tab4",
+          "text": "Table 4. Prepubertal acne.\nAge at onset | 7–11 years\nClinical presentation | Comedones, inflammatory papules and pustules, nodules, cysts\nDifferential diagnosis | Drug induced acne, prepubertal hidradenitis suppurativa, adenoma sebaceum, keratosis pilaris, inflamed keratin cysts, demodicosis, verruca plana\nTreatment | Topical retinoids, topical antibiotics, topical benzoyl peroxide Oral antibiotics (erythromycin, trimethoprim, cephalexin) Oral isotretinoin Oral contraceptives, antiandrogens, low dose corticosteroids",
+          "attendu": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+*.tmp
+*.part
+
+# macOS
+.DS_Store
+
+# Documents bruts : trop lourds (266 Mo) et licences qui ne permettent pas tous la redistribution
+data/raw/
+
+# Anciennes données (régénérables)
+ancienne_version/data/
+
+# Fichiers LaTeX intermédiaires
+*.aux
+*.log
+*.out
+*.synctex.gz

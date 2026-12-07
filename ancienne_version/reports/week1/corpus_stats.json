@@ -1,0 +1,37 @@
+{
+  "documents_in_metadata": 330,
+  "documents_parsed": 330,
+  "parsing_failures": [],
+  "documents_excluded_duplicates": [
+    "edf_photodermatoses_guideline_section_v_genomic_instability_diseases_2010"
+  ],
+  "documents_excluded_quality": {
+    "intechopen_25242": "only 0 words after extraction",
+    "intechopen_25246": "only 0 words after extraction"
+  },
+  "documents_in_corpus": 327,
+  "near_duplicate_pairs": 3,
+  "words_in_corpus": 1802285,
+  "passages": 14411,
+  "passage_exact_duplicates_removed": 54,
+  "passage_tokens": {
+    "min": 14,
+    "p5": 71.0,
+    "median": 197.0,
+    "mean": 196.7,
+    "p95": 335.0,
+    "max": 350
+  },
+  "chunking": {
+    "strategy": "section_aware",
+    "tokenizer": "BAAI/bge-small-en-v1.5",
+    "target_tokens": 256,
+    "max_tokens": 350,
+    "min_tokens": 50,
+    "baseline_size_tokens": 256,
+    "baseline_overlap_tokens": 64,
+    "model_max_tokens": 512,
+    "header_budget_tokens": 64
+  },
+  "build_seconds": 505.9
+}

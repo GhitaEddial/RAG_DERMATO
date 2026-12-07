@@ -1,0 +1,12 @@
+# Python 3.11 (environnement conda "ri-tp2")
+# Installation : pip install -r requirements.txt
+
+pandas==3.0.6
+numpy==2.4.6
+requests==2.34.2
+beautifulsoup4==4.15.0
+pymupdf==2.2
+sentence-transformers==6.1.0
+faiss-cpu==1.15.1
+jupyter
+playwright==1.65.2        # seulement pour relancer la collecte IntechOpen (notebook 01)

@@ -1,0 +1,9 @@
+{
+  "model": "BAAI/bge-small-en-v1.5",
+  "dimension": 384,
+  "n_passages": 14658,
+  "index": "faiss.IndexFlatIP",
+  "similarity": "cosinus (vecteurs normalis\u00e9s)",
+  "passages_file": "data/processed/passages.jsonl",
+  "query_instruction": "Represent this sentence for searching relevant passages: "
+}
