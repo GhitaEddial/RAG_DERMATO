@@ -20,3 +20,34 @@ ancienne_version/data/
 *.log
 *.out
 *.synctex.gz
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# Jupyter
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# Raw documents
+data/raw/
+*.pdf
+
+# Embeddings and vector indexes
+*.faiss
+*.npy
+*.pkl
+*.safetensors
+*.pt
+*.bin
+
+# Generated files
+logs/
+.cache/
