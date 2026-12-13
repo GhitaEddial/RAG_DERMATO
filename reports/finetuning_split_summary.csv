@@ -1,0 +1,4 @@
+split,documents,passages
+train,220,9383
+validation,27,1470
+test,28,1158

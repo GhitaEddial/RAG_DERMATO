@@ -1,0 +1,26 @@
+{
+  "model": "BAAI/bge-small-en-v1.5",
+  "corpus": "V4",
+  "chunking": "sentence",
+  "documents": 327,
+  "passages": 15530,
+  "embedding_dimension": 384,
+  "fine_tuning_retained": false,
+  "best_finetuned_epoch": 3,
+  "reindexing_required": false,
+  "original_test_metrics": {
+    "HitRate@1": 0.8947368421052632,
+    "HitRate@3": 1.0,
+    "HitRate@5": 1.0,
+    "HitRate@10": 1.0,
+    "MRR@5": 0.9473684210526315
+  },
+  "finetuned_test_metrics": {
+    "HitRate@1": 0.8947368421052632,
+    "HitRate@3": 1.0,
+    "HitRate@5": 1.0,
+    "HitRate@10": 1.0,
+    "MRR@5": 0.9473684210526315
+  },
+  "reason": "No measurable improvement on the test set."
+}

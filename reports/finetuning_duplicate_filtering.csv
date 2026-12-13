@@ -1,0 +1,4 @@
+split,passages_before,passages_after,passages_excluded,documents_before,documents_after
+train,9383,9301,82,220,220
+validation,1470,1454,16,27,27
+test,1158,1144,14,28,28

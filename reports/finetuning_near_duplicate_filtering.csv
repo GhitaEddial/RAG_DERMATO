@@ -1,0 +1,5 @@
+split,passages_before,passages_after,passages_excluded,documents_after
+reserved,912,912,0,20
+test,1144,1143,1,28
+validation,1454,1451,3,27
+train,9301,9281,20,220

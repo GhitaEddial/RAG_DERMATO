@@ -10,3 +10,11 @@ sentence-transformers==6.1.0
 faiss-cpu==1.15.1
 jupyter
 playwright==1.65.2        # seulement pour relancer la collecte IntechOpen (notebook 01)
+
+# Week 2 - RAG and fine-tuning
+torch==2.15.0
+transformers==5.24.1
+scikit-learn==1.9.1
+scipy==1.17.1
+psutil==7.2.2
+tqdm==4.70.1

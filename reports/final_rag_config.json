@@ -1,0 +1,56 @@
+{
+  "project": "Dermatology RAG Assistant",
+  "pipeline_version": "V3",
+  "retrieval": {
+    "corpus": "V4",
+    "documents": 327,
+    "chunking": "sentence",
+    "passages": 15530,
+    "embedding_model": "BAAI/bge-small-en-v1.5",
+    "embedding_dimension": 384,
+    "normalize_embeddings": true,
+    "query_prefix": "Represent this sentence for searching relevant passages: ",
+    "max_sequence_length": 512,
+    "index_file": ".cache/chunking_v4/sentence.index",
+    "passages_file": ".cache/chunking_v4/sentence_complete_passages.jsonl",
+    "top_k": 5,
+    "fine_tuning_retained": false,
+    "validation_questions": 18,
+    "validation_hit_rate": 0.7777777777777778,
+    "validation_mrr": 0.48055555555555557,
+    "average_context_tokens": 1355.0555555555557,
+    "selection_reason": "Trade-off between retrieval coverage and context length."
+  },
+  "generation": {
+    "provider": "Ollama",
+    "model": "qwen2.5:3b",
+    "execution": "local_cpu",
+    "temperature": 0.0,
+    "context_window": 4096,
+    "max_generated_tokens": 256,
+    "output_format": "structured_json",
+    "max_statements": 3,
+    "target_max_words": 70
+  },
+  "reliability": {
+    "minimum_similarity": 0.62,
+    "threshold_selection": "empirical",
+    "abstention_enabled": true,
+    "citation_validation": true,
+    "citation_normalization": true,
+    "truncation_detection": true,
+    "semantic_validation_automated": false
+  },
+  "evaluation": {
+    "total_questions": 7,
+    "medical_questions": 5,
+    "negative_questions": 2,
+    "evaluation_type": "exploratory",
+    "independent_test_set": false,
+    "clinical_validation": false,
+    "comparison_file": "reports/rag_versions_comparison.csv",
+    "results_directory": "reports/rag_evaluation_final"
+  },
+  "selected_pipeline_function": "rag_final",
+  "intended_use": "Academic prototype"
+}

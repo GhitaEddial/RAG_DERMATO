@@ -1,4 +1,6 @@
-# Projet RAG – Semaine 1 : recherche de passages en dermatologie
+# Dermatology RAG Assistant
+
+## Semaine 1 - Recherche de passages en dermatologie
 
 Objectif : définir le cas d'usage, constituer un corpus, préparer les passages, construire un index vectoriel et tester les premières recherches.
 
@@ -101,3 +103,134 @@ pip install -r requirements.txt
 ```
 
 Ouvrir les notebooks **04 → 05 → 06 → 07** dans l'ordre (environ 6 min au total, dont 5 min pour les embeddings). La collecte (01 à 03) est déjà faite et n'est pas à relancer : les notebooks 02 et 03 utilisent du code qui est maintenant dans `ancienne_version/src`.
+
+---
+
+## Semaine 2 - Optimisation et construction du RAG
+
+### Objectifs
+
+- Ameliorer la qualite du corpus documentaire.
+- Comparer les strategies de chunking.
+- Comparer les modeles d'embedding.
+- Experimenter le fine-tuning du modele BGE.
+- Selectionner la configuration finale du Retrieval.
+- Construire un pipeline RAG avec citations et sources.
+- Evaluer les reponses et le mecanisme d'abstention.
+
+### Organisation des notebooks
+
+| Notebook | Description |
+|---|---|
+| 08_baseline_validation.ipynb | Reproduction des resultats de reference |
+| 09_corpus_cleaning.ipynb | Amelioration du nettoyage documentaire |
+| 10_chunking_comparison.ipynb | Comparaison des strategies de chunking |
+| 11_medical_embeddings.ipynb | Comparaison de BGE et MedEmbed |
+| 12_dermatology_finetuning.ipynb | Fine-tuning et selection du Top-K |
+| 13_rag_pipeline.ipynb | Construction et evaluation du RAG |
+
+### Configuration finale
+
+| Composant | Configuration retenue |
+|---|---|
+| Corpus | V4 - 327 documents |
+| Chunking | Sentence-based |
+| Nombre de passages | 15 530 |
+| Embedding | BAAI/bge-small-en-v1.5 |
+| Dimension | 384 |
+| Index vectoriel | FAISS |
+| Top-K | 5 |
+| Fine-tuning | Experimente, mais non retenu |
+| LLM | Qwen2.5-3B |
+| Execution | Ollama, CPU local |
+| Seuil de similarite | 0.62 |
+| Generation | JSON structure |
+| Citations | Validation et normalisation |
+| Abstention | Activee |
+
+### Principaux resultats
+
+Le chunking sentence-based a ete retenu apres comparaison
+avec le chunking a taille fixe.
+
+Le modele BGE original a presente de meilleures performances
+que MedEmbed sur les questions de reference.
+
+Le fine-tuning a ete realise sur un dataset de 235 questions
+generees avec assistance IA, mais n'a pas apporte de gain
+sur les metriques du test realise.
+
+Le modele BGE original a donc ete conserve.
+
+### Evaluation du pipeline RAG
+
+| Indicateur | V1 | V2 | V3 |
+|---|---:|---:|---:|
+| Questions dermatologiques traitees | 5/5 | 0/5 | 5/5 |
+| Reponses avec references existantes | 5/5 | 0/5 | 5/5 |
+| Abstentions correctes | 0/2 | 2/2 | 2/2 |
+| Temps moyen global (s) | 65.16 | 38.36 | 52.89 |
+
+La version V3, associant generation structuree,
+normalisation des citations et abstention,
+est retenue comme version finale du prototype.
+
+### Fichiers de reference
+
+- `reports/final_retrieval_config.json`
+- `reports/final_rag_config.json`
+- `reports/rag_versions_comparison.csv`
+- `data/finetuning/train_questions.jsonl`
+- `data/finetuning/validation_questions.jsonl`
+- `data/finetuning/test_questions.jsonl`
+- `data/finetuning/document_attribution.csv`
+
+### Installation du LLM
+
+Installer Ollama depuis https://ollama.com/download.
+
+Telecharger le modele avec la commande :
+
+    ollama pull qwen2.5:3b
+
+Le modele est utilise localement, sans cle API.
+
+### Reproductibilite
+
+Les notebooks 08 a 13 documentent les experimentations
+dans leur ordre de realisation.
+
+Les caches, les modeles entraines, les nouveaux corpus
+intermediaires et les resultats RAG detailles sont
+conserves localement.
+
+Une execution depuis un nouveau clone necessite la
+reconstruction des ressources locales manquantes,
+l'adaptation des chemins et la remise en place des
+questions generees dans les emplacements attendus.
+
+### Licences et attribution
+
+Les 44 documents effectivement utilises pour la generation
+des questions de fine-tuning disposent de licences CC BY
+confirmees dans les rapports de verification.
+
+Les informations d'attribution sont disponibles dans
+`data/finetuning/document_attribution.csv`.
+
+Les droits de redistribution du corpus complet doivent
+etre verifies separement.
+
+### Limites
+
+- Evaluation exploratoire sur un nombre limite de questions.
+- Seuil de similarite empirique.
+- Absence de validation semantique automatique des citations.
+- Possibilite d'erreurs ou d'extrapolations du LLM.
+- Anciennete potentielle de certaines sources medicales.
+- Temps de generation relativement eleve sur CPU.
+- Absence de validation clinique.
+
+Ce projet constitue un prototype academique d'assistance
+documentaire en dermatologie, et non un outil de diagnostic
+ou de prescription medicale.

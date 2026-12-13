@@ -1,0 +1,4 @@
+version,total_tests,medical_questions_answered,medical_answers_valid_references,correct_abstentions,discarded_statements,average_response_time_s,average_medical_response_time_s
+V1 - Free generation,7,5,5,0,0,65.16,74.63
+V2 - Reliability controls,7,0,0,2,0,38.36,53.67
+V3 - Structured generation,7,5,5,2,2,52.89,74.0

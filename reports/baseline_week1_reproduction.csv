@@ -1,0 +1,16 @@
+test_id,question,rank,score,passage_id,document_id,title,source,page,section,latency_ms
+T1,What is vitiligo?,1,0.84,intechopen_83589_0001,intechopen_83589,"Vitiligo: Pathogenesis, Clinical Features, and Treatment",IntechOpen,,1. Introduction,143.02
+T1,What is vitiligo?,2,0.813,edf_vitiligo_guideline_2011_0008,edf_vitiligo_guideline_2011,European guideline: Vitiligo,European Dermatology Forum,6.0,,143.02
+T1,What is vitiligo?,3,0.812,intechopen_1196773_0002,intechopen_1196773,Vitiligo: Etiology and Pathophysiology,IntechOpen,,1. Introduction,143.02
+T2,What are the clinical features of bullous pemphigoid?,1,0.804,intechopen_59076_0001,intechopen_59076,Bullous Pemphigoid,IntechOpen,,1. Introduction,109.66
+T2,What are the clinical features of bullous pemphigoid?,2,0.789,intechopen_59076_0000,intechopen_59076,Bullous Pemphigoid,IntechOpen,,Abstract,109.66
+T2,What are the clinical features of bullous pemphigoid?,3,0.783,edf_pemphigoid_guideline_2012_0004,edf_pemphigoid_guideline_2012,European guideline: Pemphigoid,European Dermatology Forum,3.0,,109.66
+T3,What is the role of the IL-23/Th17 axis in the pathogenesis of psoriasis?,1,0.916,intechopen_28310_0030,intechopen_28310,The Role of Immune Response and the Impact of Biological Drugs in Psoriasis Patients,IntechOpen,11.0,,103.7
+T3,What is the role of the IL-23/Th17 axis in the pathogenesis of psoriasis?,2,0.907,intechopen_44175_0035,intechopen_44175,Psoriasis as a Chess Board — An Update of Psoriasis Pathophysiology,IntechOpen,,Figure 2.,103.7
+T3,What is the role of the IL-23/Th17 axis in the pathogenesis of psoriasis?,3,0.905,intechopen_44175_0034,intechopen_44175,Psoriasis as a Chess Board — An Update of Psoriasis Pathophysiology,IntechOpen,,5. The IL–12/23 and its role in the immunopathogenesis psoriasis,103.7
+T4,What are the recommended treatments for classical scabies according to European guidelines?,1,0.839,edf_scabies_iusti_guideline_2017_0003,edf_scabies_iusti_guideline_2017,European guideline: Scabies,European Dermatology Forum,2.0,,107.43
+T4,What are the recommended treatments for classical scabies according to European guidelines?,2,0.82,edf_scabies_iusti_guideline_2017_0002,edf_scabies_iusti_guideline_2017,European guideline: Scabies,European Dermatology Forum,1.0,,107.43
+T4,What are the recommended treatments for classical scabies according to European guidelines?,3,0.813,edf_scabies_iusti_guideline_2017_0000,edf_scabies_iusti_guideline_2017,European guideline: Scabies,European Dermatology Forum,1.0,,107.43
+T5,Which creams or gels are used for a teenager with blackheads and red inflamed spots on the face?,1,0.671,intechopen_68060_0002,intechopen_68060,"On the Intricacies of Facial Hyperpigmentation and the Use of Herbal Ingredients as a Boon for Its Treatment: Cosmeceutical Significance, Current Challenges and Future Perspectives",IntechOpen,,1. Introduction,114.86
+T5,Which creams or gels are used for a teenager with blackheads and red inflamed spots on the face?,2,0.669,intechopen_53303_0052,intechopen_53303,Acne Vulgaris,IntechOpen,,8.1.6. Topical dapsone,114.86
+T5,Which creams or gels are used for a teenager with blackheads and red inflamed spots on the face?,3,0.666,intechopen_28313_0017,intechopen_28313,Topical Therapies for Psoriasis,IntechOpen,6.0,,114.86

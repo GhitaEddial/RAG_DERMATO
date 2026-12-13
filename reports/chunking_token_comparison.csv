@@ -1,0 +1,7 @@
+,Fixed-size,Sentence-based,Fixed-size V4,Sentence-based V4
+passages,14541.0,14619.0,14526.0,14604.0
+mean_tokens,278.95,266.59,276.95,264.59
+min_tokens,42.0,42.0,42.0,42.0
+max_tokens,4515.0,4509.0,954.0,999.0
+over_limit,358.0,265.0,343.0,250.0
+over_limit_pct,2.46,1.81,2.36,1.71

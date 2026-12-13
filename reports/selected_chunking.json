@@ -1,0 +1,21 @@
+{
+  "selected_strategy": "sentence",
+  "corpus_version": "V4",
+  "embedding_model": "BAAI/bge-small-en-v1.5",
+  "n_documents": 327,
+  "n_passages": 15530,
+  "max_tokens": 512,
+  "word_coverage_pct": 100,
+  "passages_file": ".cache/chunking_v4/sentence_complete_passages.jsonl",
+  "index_file": ".cache/chunking_v4/sentence.index",
+  "evaluation_questions": 5,
+  "selection_status": "provisional",
+  "metrics": {
+    "Precision@3": 0.9333333333333333,
+    "Precision@5": 0.8800000000000001,
+    "HitRate@3": 1.0,
+    "MRR@5": 1.0,
+    "nDCG@5": 0.7876560693589534,
+    "DirectPrecision@5": 0.64
+  }
+}

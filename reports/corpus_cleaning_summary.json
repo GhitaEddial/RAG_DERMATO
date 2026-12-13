@@ -1,0 +1,12 @@
+{
+  "documents_before": 327,
+  "documents_after": 327,
+  "documents_cleaned": 52,
+  "blocks_before": 17665,
+  "blocks_after": 17616,
+  "blocks_removed": 49,
+  "words_before": 2015889,
+  "words_after": 1999269,
+  "words_removed": 16620,
+  "original_corpus_preserved": true
+}

@@ -51,3 +51,14 @@ data/raw/
 # Generated files
 logs/
 .cache/
+
+# Intermediate cleaned corpus
+data/processed/documents_cleaned_v2.jsonl
+
+# Detailed RAG evaluations containing source passages
+reports/rag_evaluation/
+reports/rag_evaluation_improved/
+reports/rag_evaluation_final/
+
+# Inventory containing local file paths
+reports/finetuning_license_candidates.csv
