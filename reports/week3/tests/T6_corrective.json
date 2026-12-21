@@ -1,0 +1,137 @@
+{
+  "test_id": "T6",
+  "type": "Missing information",
+  "question": "What were the exact laboratory results of the fictional patient RAG-TEST-001?",
+  "config": "corrective",
+  "best_score": 0.5905930399894714,
+  "graph_entities": [],
+  "graph_relations": [],
+  "attempts": 2,
+  "final_query": "What were the exact laboratory results of the fictional patient RAG-TEST-001? diagnosis diagnostic tests complications",
+  "trace": [
+    {
+      "step": "attempt_1",
+      "query": "What were the exact laboratory results of the fictional patient RAG-TEST-001?",
+      "graph_depth": 1,
+      "decision": "INSUFFICIENT",
+      "best_cosine": 0.596,
+      "n_relevant": 0,
+      "question_entities": [],
+      "entity_coverage": null,
+      "graph_supported": 0,
+      "reasons": [
+        "best cosine 0.596 < 0.62"
+      ]
+    },
+    {
+      "step": "attempt_2_corrected",
+      "query": "What were the exact laboratory results of the fictional patient RAG-TEST-001? diagnosis diagnostic tests complications",
+      "graph_depth": 2,
+      "decision": "INSUFFICIENT",
+      "best_cosine": 0.591,
+      "n_relevant": 0,
+      "question_entities": [],
+      "entity_coverage": null,
+      "graph_supported": 0,
+      "reasons": [
+        "best cosine 0.591 < 0.62"
+      ]
+    },
+    {
+      "step": "abstain",
+      "reason": "context still insufficient after correction"
+    }
+  ],
+  "answer": "The available context does not contain enough information to answer this question.",
+  "status": "refused_after_correction",
+  "response_time": 0.16,
+  "citations": [],
+  "citations_valid": true,
+  "sources": [
+    {
+      "reference": null,
+      "passage_id": "edf_pruritus_guideline_2019_v4_sentence_0138",
+      "document_id": "edf_pruritus_guideline_2019",
+      "title": "European guideline: Pruritus",
+      "source": "European Dermatology Forum",
+      "source_url": "https://www.guidelines.edf.one/files/guideline-12.pdf",
+      "page": 60,
+      "section": null,
+      "origin": "vector",
+      "score": 0.5899225473403931,
+      "rrf_score": 0.01639,
+      "vector_rank": 1,
+      "graph_rank": null,
+      "graph_relations": [],
+      "text": "Table 4. Laboratory and technical investigations in chronic pruritus (CP) due to systemic diseases Laboratory and technical screening-basic Complete blood count, creatinine, urea, ASAT, ALAT, alkaline phosphatase, y-GT, TSH, TSH, glucose, chest Xray, (stool test for parasites in genito-anal pruritus) Metabolic and endocrine diseases Renal insufficiency Lab I: Creatinine (and urea for elderly) Lab II: Calcium, phosphate, parathormone, HCO3, urinalysis with urine protein concentration. ANA, anti-dsDNA-Ab, ANCAs, anti-GBM-Ab, etc. Tech: Sonography of the kidneys, CT or MRI Liver diseases with or without cholestasis Lab I: ALAT, ASAT, y-GT, alkaline phosphatase, HBV-, HCV-serology Lab II: Bilirubin, LDH, antimitochondrial antibodies (AMA), anti-smooth muscle Ab (SMA), antiactin Ab, ANA, ANCA Tech: sonography of the liver, CT or MRT, [magnetic resonance cholangiogram (MRC) or endoscopic retrograde cholangiogram (ERC) to rule out primary sclerosing cholangitis] Hyperparathyroidism Lab II: Only serum-calcium is elevated Calcium, parathormone phosphate, vitamin D (1,25-Vit D, 25-Vit D) Tech: sonography of the parathyroid glands, scintigraphy, MRI Hyper- and hypothyroidism Lab I: TSH Lab II: fT3, fT4, thyroid peroxidase antibody; thyroglobulin antibody; thyroid stimulating hormone receptor antibody.Tech: Sonography of thyroid gland Anaemia Lab I: Complete blood count including MCV and MCHC, LDH, ferritin Lab II: Reticulocytes, haptoglobin, vitamin B12, folic acid."
+    },
+    {
+      "reference": null,
+      "passage_id": "intechopen_44415_v4_sentence_0047",
+      "document_id": "intechopen_44415",
+      "title": "Severe Cutaneous Adverse Reactions",
+      "source": "IntechOpen",
+      "source_url": "https://www.intechopen.com/chapters/44415",
+      "page": null,
+      "section": "Figure 7.",
+      "origin": "vector",
+      "score": 0.5905930399894714,
+      "rrf_score": 0.01613,
+      "vector_rank": 2,
+      "graph_rank": null,
+      "graph_relations": [],
+      "text": "High power view of a skin biopsy from a patient with SJS shows necrosis of keratinocytes, and vacuolar degeneration of the basal cell layer. A sparse lymphocytic infiltrate is present at the dermoepidermal junction and displays satellitosis or clustering around dying basal cells (Hematoxylin-eosin, original magnification x200). Cultures on blood, wounds and mucosal lesions should be performed to evaluate for superinfection. Serology may be performed for Mycoplasma pneumoniae if indicated. A recent pilot study showed that serum granulysin levels may be raised early in the course of disease but rapidly wanes with progression of disease [ 95 ]. Further studies are required to determine whether this assay will prove to be a useful early diagnostic test for SJS/TEN."
+    },
+    {
+      "reference": null,
+      "passage_id": "intechopen_22583_v4_sentence_0020",
+      "document_id": "intechopen_22583",
+      "title": "Skin Biopsy in Leprosy",
+      "source": "IntechOpen",
+      "source_url": "https://www.intechopen.com/chapters/22583",
+      "page": 8,
+      "section": null,
+      "origin": "vector",
+      "score": 0.5766959190368652,
+      "rrf_score": 0.01587,
+      "vector_rank": 3,
+      "graph_rank": null,
+      "graph_relations": [],
+      "text": "The bacterial load in skin biopy or slit skin smears is graded using an oil immersion objective as: 0: No bacilli found in 100 microscopic fields 1+: 1-10 bacilli in 100 microscopic fields 2+: 1-10 bacilli in 10 microscopic fields 3+: 1-10 in one microscopic field 4+: 10-100 in one microscopic field 5+: 100-1000 bacilli in one microscopic field 6+: Over 1000 bacilli and globi in one microscopic field The BI is calculated as mean BI of the sites tested. 7.3 Histopathological Index (HI) HI is the logarithmic index of bacilli in a biopsy and makes use of the GF and BI to assess the number of bacilli in the tissue section. The actual number of bacilli in the volume of given tissue can be calculated from the HI 8. Histopathology of leprosy Taking a skin biopsy from the advancing cutaneous lesion in a patient suffering from leprosy is the single most informative procedure for diagnosis of leprosy spectrum and because of its ability to provide insight into the underlying disease process."
+    },
+    {
+      "reference": null,
+      "passage_id": "intechopen_52034_v4_sentence_0017",
+      "document_id": "intechopen_52034",
+      "title": "Occupational Acne",
+      "source": "IntechOpen",
+      "source_url": "https://www.intechopen.com/chapters/52034",
+      "page": null,
+      "section": "Figure 2.",
+      "origin": "vector",
+      "score": 0.573764979839325,
+      "rrf_score": 0.01562,
+      "vector_rank": 4,
+      "graph_rank": null,
+      "graph_relations": [],
+      "text": "These diagnostic criteria are to be used to determine whether a patient is affected by Yusho, but they do not necessarily relate to its severity. In regard to the abnormal properties of PCBs and the concentrations of PCBs and 2,3,4,7,8-PeCDF in the blood, regional differences as well as the patient’s occupation should also be considered. In regard to the abnormal properties of PCBs and the concentrations of PCBs and 2,3,4,7,8-PeCDF in the blood, regional differences as well as the patient’s occupation should also be considered. Measurements should be performed by inspection agencies recognized by the Study Group of Yusho, at which quality control is carried out. Measurements should be performed by inspection agencies recognized by the Study Group of Yusho, at which quality control is carried out."
+    },
+    {
+      "reference": null,
+      "passage_id": "edf_pruritus_guideline_2019_v4_sentence_0139",
+      "document_id": "edf_pruritus_guideline_2019",
+      "title": "European guideline: Pruritus",
+      "source": "European Dermatology Forum",
+      "source_url": "https://www.guidelines.edf.one/files/guideline-12.pdf",
+      "page": 60,
+      "section": null,
+      "origin": "vector",
+      "score": 0.5774068832397461,
+      "rrf_score": 0.01538,
+      "vector_rank": 5,
+      "graph_rank": null,
+      "graph_relations": [],
+      "text": "Lab II: Bone marrow aspiration Iron deficiency Lab I: Ferritin Lab II: Serum iron, transferrin, transferrin saturation (TSAT). stool occult blood. Malabsorption Lab tests only in case of typical history (known pancreatic disease, history of intestinal surgery) or symptoms such as chronic diarrhoea or steatorrhoea and weight loss. Lab II: Serum protein and serum albumin, gliadin antibody Vitamin A (hyperkeratosis due to vitamin A deficiency), vitamin B12 (neuropathy due to vitamin B deficiency) Tech: endoscopy with biopsy"
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "test_id": "T4",
+  "type": "Treatment",
+  "question": "What are the recommended treatments for classical scabies according to European guidelines?",
+  "config": "corrective",
+  "best_score": 0.8045555353164673,
+  "graph_entities": [
+    "scabies"
+  ],
+  "graph_relations": [
+    "scabies —AFFECTS→ trunk",
+    "scabies —TREATED_WITH→ ivermectin"
+  ],
+  "attempts": 1,
+  "final_query": "What are the recommended treatments for classical scabies according to European guidelines?",
+  "trace": [
+    {
+      "step": "attempt_1",
+      "query": "What are the recommended treatments for classical scabies according to European guidelines?",
+      "graph_depth": 1,
+      "decision": "CORRECT",
+      "best_cosine": 0.805,
+      "n_relevant": 5,
+      "question_entities": [
+        "scabies"
+      ],
+      "entity_coverage": 1.0,
+      "graph_supported": 2,
+      "reasons": []
+    },
+    {
+      "step": "refine",
+      "removed_passages": 0,
+      "kept": 5
+    },
+    {
+      "step": "generate"
+    }
+  ],
+  "answer": "Topical treatments include permethrin 5% cream, benzyl benzoate 25% lotion, malathion 0.5% aqueous lotion, ivermectin 1% lotion, and sulfur 6-33% cream, ointment or lotion. [S1]\nAlternative treatments include malathion 0.5% aqueous lotion, ivermectin 1% lotion, and sulfur 6-33% cream, ointment or lotion. [S1]\nFor crusted scabies, a topical scabicide and oral ivermectin are recommended. [S1]",
+  "raw_answer": "{\"items\": [\n    {\"text\": \"Topical treatments include permethrin 5% cream, benzyl benzoate 25% lotion, malathion 0.5% aqueous lotion, ivermectin 1% lotion, and sulfur 6-33% cream, ointment or lotion.\", \"source\": \"S1\"},\n    {\"text\": \"Alternative treatments include malathion 0.5% aqueous lotion, ivermectin 1% lotion, and sulfur 6-33% cream, ointment or lotion.\", \"source\": \"S1\"},\n    {\"text\": \"For crusted scabies, a topical scabicide and oral ivermectin are recommended.\", \"source\": \"S1\"}\n]}",
+  "discarded_items": [],
+  "status": "answered_unverified",
+  "response_time": 13.05,
+  "citations": [
+    "S1"
+  ],
+  "citations_valid": true,
+  "sources": [
+    {
+      "reference": "S1",
+      "passage_id": "edf_scabies_iusti_guideline_2017_v4_sentence_0000",
+      "document_id": "edf_scabies_iusti_guideline_2017",
+      "title": "European guideline: Scabies",
+      "source": "European Dermatology Forum",
+      "source_url": "https://www.guidelines.edf.one/files/guideline-22.pdf",
+      "page": 2,
+      "section": null,
+      "origin": "both",
+      "score": 0.7654460668563843,
+      "rrf_score": 0.03178,
+      "vector_rank": 5,
+      "graph_rank": 1,
+      "graph_relations": [
+        "scabies —TREATED_WITH→ ivermectin"
+      ],
+      "text": "Abstract Scabies is caused by Sarcoptes scabiei var. hominis. The disease can be sexually transmitted. Patients’ main complaint is nocturnal itch. Disseminated, excoriated, erythematous papules are usually seen on the anterior trunk and limbs. Crusted scabies occurs in immuno-compromised hosts and may be associated with reduced or absent pruritus. Recommended treatments are permethrin 5% cream, oral ivermectin and benzyl benzoate 25% lotion. Alternative treatments are malathion 0.5% aqueous lotion, ivermectin 1% lotion and sulfur 6-33% cream, ointment or lotion. Crusted scabies therapy requires a topical scabicide and oral ivermectin. Mass treatment of large populations with endemic disease can be performed with a single dose of ivermectin (200 micrograms/kg of body weight). Partner management needs a look-back period of two months. Screening for other STI is recommended. Patients and close contacts should avoid sexual contact until completion of treatment and should strictly observe personal hygiene rules when living in crowded spaces. Written information should be provided to suspected cases. Key words: scabies, Sarcoptes scabiei, sexually transmitted infection, ivermectin, malathion, permethrin, benzyl benzoate."
+    },
+    {
+      "reference": "S2",
+      "passage_id": "edf_scabies_iusti_guideline_2017_v4_sentence_0005",
+      "document_id": "edf_scabies_iusti_guideline_2017",
+      "title": "European guideline: Scabies",
+      "source": "European Dermatology Forum",
+      "source_url": "https://www.guidelines.edf.one/files/guideline-22.pdf",
+      "page": 4,
+      "section": null,
+      "origin": "vector",
+      "score": 0.8045555353164673,
+      "rrf_score": 0.01639,
+      "vector_rank": 1,
+      "graph_rank": null,
+      "graph_relations": [],
+      "text": "A negative microscopic result does not exclude scabies [12], [21]. Dermoscopic examination can identify skin burrows, mites (the “delta” sign at the end of the burrow represents the anterior body of the adult female mite) [22], eggs and can orientate the site of skin scrapings [19]. In sexually active patients STI screening (including HIV test) is recommended {level of evidence Ib; grade A recommendation} [23]. General principles of treatment (figure 1) Ten new clinical trials on scabies treatment have been published since the previous guideline in 2010 [24], [25], [26], [27], [28], [29], [30], [31], [32], [33]. Recent data are focused on mass population treatment, usually with ivermectin. Based on the existing comparative studies addressing the efficacy of different anti-scabetic treatments, a distinction was made only between “recommended” and “alternative” treatments. The availability of antiscabetic drugs differ in European countries therefore, in practice, the choice of the treatment to use is also variable. Topical treatment should be applied to all skin regions including scalp, groin, navel, external genitalia, finger and toe web spaces and the skin beneath the ends of the nails at night and left in place for 8-12 hours. The skin should be cool and dry."
+    },
+    {
+      "reference": "S3",
+      "passage_id": "edf_scabies_iusti_guideline_2017_v4_sentence_0010",
+      "document_id": "edf_scabies_iusti_guideline_2017",
+      "title": "European guideline: Scabies",
+      "source": "European Dermatology Forum",
+      "source_url": "https://www.guidelines.edf.one/files/guideline-22.pdf",
+      "page": 6,
+      "section": null,
+      "origin": "vector",
+      "score": 0.7880758047103882,
+      "rrf_score": 0.01613,
+      "vector_rank": 2,
+      "graph_rank": null,
+      "graph_relations": [],
+      "text": "-Mass population treatment is recommended for the control of scabies in endemic areas e.g. remote communities or mass population displacements, and in the management of epidemics in closed communities such as nursing homes or jails. -All individuals should be treated irrespective of symptoms. -Oral ivermectin is easier to administer than traditional topical scabicides, thus facilitating treatment of large populations. -A single dose of oral ivermectin 200 micrograms/kg of body weight is effective [24] [33] -Ivermectin may not sterilise scabies eggs and a second dose given after one week has been shown to increase the response [48]. The administration of a second dose of ivermectin is recommended [47], [49] {level of evidence Ib; grade A recommendation} although the importance of this second dose for scabies control need to be further evaluated [47]. -Drug resistance to scabicides including permethrin and ivermectin is an emerging concern [50], [51], [52], [53] and the impact of mass treatment programmes on development of drug resistance requires future study. Follow-up A follow-up visit two weeks after completion of treatment is recommended for a test of cure by microscopy examination {level of evidence IV; grade C recommendation} [1]."
+    },
+    {
+      "reference": "S4",
+      "passage_id": "edf_scabies_iusti_guideline_2017_v4_sentence_0004",
+      "document_id": "edf_scabies_iusti_guideline_2017",
+      "title": "European guideline: Scabies",
+      "source": "European Dermatology Forum",
+      "source_url": "https://www.guidelines.edf.one/files/guideline-22.pdf",
+      "page": 4,
+      "section": null,
+      "origin": "graph",
+      "score": 0.6866122484207153,
+      "rrf_score": 0.01613,
+      "vector_rank": null,
+      "graph_rank": 2,
+      "graph_relations": [
+        "scabies —AFFECTS→ trunk"
+      ],
+      "text": "biologicals [14], [15], [16]), neurological disease causing reduced sensation, immobility with reduced ability to scratch, or in genetically susceptible patients [17]; -pruritus is mild or absent; -skin lesions consist of generalized, poorly-defined, erythematous, fissured plaques covered by scales and crusts. On bony prominences (e.g. finger articulations, elbows and iliac crest) the plaques have a yellow-to-brown, thick, verrucous aspect; -diffuse non-crusted scabies with involvement of the back may also occur [12]; -bacterial secondary infection can result in malodorous skin lesions. Diagnosis Diagnosis is suspected on the characteristics of itch (generalised, intense at night), clinical findings and suggestive history (e.g. positive context for contamination, disease observed in close contacts). Definitive diagnosis is supported by a positive microscopic examination of skin scrapings which identifies mites, eggs or faecal pellets (“scybala”) [18]. To enhance the results, the groove done by the parasite can be opened with a fine needle and Muller oil or immersion oil is applied to bring the acarus at the surface [19], [20]. A negative microscopic result does not exclude scabies [12], [21]."
+    },
+    {
+      "reference": "S5",
+      "passage_id": "edf_scabies_iusti_guideline_2017_v4_sentence_0008",
+      "document_id": "edf_scabies_iusti_guideline_2017",
+      "title": "European guideline: Scabies",
+      "source": "European Dermatology Forum",
+      "source_url": "https://www.guidelines.edf.one/files/guideline-22.pdf",
+      "page": 5,
+      "section": null,
+      "origin": "vector",
+      "score": 0.7666534185409546,
+      "rrf_score": 0.01587,
+      "vector_rank": 3,
+      "graph_rank": null,
+      "graph_relations": [],
+      "text": "Crusted scabies [2] -A topical scabicide (permethrin 5% cream or benzyl benzoate lotion 25%) repeated daily for 7 days then 2x weekly until cure AND -Oral ivermectin 200 micrograms/kg on days 1,2 and 8. For severe cases, based on persistent live mites on skin scrapings at follow-up visit, additional ivermectin treatment might be required on days 9 and 15 or on days 9, 15, 22 and 29 {level of evidence IV; grade C recommendation} [2]. Post-treatment itch Post-treatment itch should be treated with repeated application of emollients. Oral antihistamines and mild topical corticosteroids may also be useful. Special situations -Permethrin is safe in pregnancy {level of evidence III; grade B recommendation} [41] and lactation [42], [43] and is licensed for use in children from age 2 months onwards [3], [44]. -Benzyl benzoate and sulfur are considered safe in pregnancy {level of evidence III; grade B recommendation} [1]. -Ivermectin should not be used during pregnancy or in children weighing less than 15 kg [45]. -Malathion was not studied in pregnant women. Animal studies suggest that there is no risk. However animal reproductive studies are not always predictive of human responses [46]."
+    }
+  ]
+}

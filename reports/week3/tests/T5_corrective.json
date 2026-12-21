@@ -1,0 +1,142 @@
+{
+  "test_id": "T5",
+  "type": "Natural language",
+  "question": "Which creams or gels are used for a teenager with blackheads and red inflamed spots on the face?",
+  "config": "corrective",
+  "best_score": 0.668820858001709,
+  "graph_entities": [
+    "comedones",
+    "face"
+  ],
+  "graph_relations": [
+    "acne —AFFECTS→ face",
+    "acne —HAS_SYMPTOM→ comedones"
+  ],
+  "attempts": 1,
+  "final_query": "Which creams or gels are used for a teenager with blackheads and red inflamed spots on the face?",
+  "trace": [
+    {
+      "step": "attempt_1",
+      "query": "Which creams or gels are used for a teenager with blackheads and red inflamed spots on the face?",
+      "graph_depth": 1,
+      "decision": "CORRECT",
+      "best_cosine": 0.669,
+      "n_relevant": 4,
+      "question_entities": [
+        "comedones",
+        "face"
+      ],
+      "entity_coverage": 1.0,
+      "graph_supported": 2,
+      "reasons": []
+    },
+    {
+      "step": "refine",
+      "removed_passages": 0,
+      "kept": 5
+    },
+    {
+      "step": "generate"
+    }
+  ],
+  "answer": "Topical retinoids (tretinoin 0.04% microsphere gel) can be used for mild to moderate comedonal and inflammatory acne in teenagers with blackheads and red inflamed spots on the face. [S5]",
+  "raw_answer": "{\"items\": [\n    {\"text\": \"Topical retinoids (tretinoin 0.04% microsphere gel) can be used for mild to moderate comedonal and inflammatory acne in teenagers with blackheads and red inflamed spots on the face.\", \"source\": \"S5\"}\n]}",
+  "discarded_items": [],
+  "status": "answered_unverified",
+  "response_time": 4.88,
+  "citations": [
+    "S5"
+  ],
+  "citations_valid": true,
+  "sources": [
+    {
+      "reference": "S1",
+      "passage_id": "intechopen_53303_v4_sentence_0055",
+      "document_id": "intechopen_53303",
+      "title": "Acne Vulgaris",
+      "source": "IntechOpen",
+      "source_url": "https://www.intechopen.com/chapters/53303",
+      "page": null,
+      "section": "8.1.6. Topical dapsone",
+      "origin": "vector",
+      "score": 0.668820858001709,
+      "rrf_score": 0.01639,
+      "vector_rank": 1,
+      "graph_rank": null,
+      "graph_relations": [],
+      "text": "Topical dapsone 5% gel is approved for the treatment of acne vulgaris. Of note, a temporary yellow-orange staining of the skin and hair occasionally occurs with concomitant use of topical dapsone and benzoyl peroxide."
+    },
+    {
+      "reference": "S2",
+      "passage_id": "edf_acne_guideline_2025_v4_sentence_0013",
+      "document_id": "edf_acne_guideline_2025",
+      "title": "European guideline: Acne",
+      "source": "European Dermatology Forum",
+      "source_url": "https://www.guidelines.edf.one/files/guideline.pdf",
+      "page": 12,
+      "section": null,
+      "origin": "graph",
+      "score": 0.633743941783905,
+      "rrf_score": 0.01639,
+      "vector_rank": null,
+      "graph_rank": 1,
+      "graph_relations": [
+        "acne —AFFECTS→ face"
+      ],
+      "text": "2.4 Considerations with respect to vehicle for topical treatments The skin type, the sex, age and stage of disease has to be taken into consideration when choosing the vehicle for topical treatments. The efficacy and safety/ tolerability of topical treatments are influenced by the choice of vehicle. 2.5 Considerations regarding area of involvement The face is the primary region of interest for the treatment of acne. Appearance, scarring, quality of life and social stigmatization are important considerations when dealing with facial dermatological diseases. The recommendations of this guideline apply primarily to the treatment of facial acne. More widespread involvement will certainly favour earlier use of a systemic treatment due to the efficacy and practicability of such treatments. 2.6 Clinical features and variants Layton Acne (synonym “acne vulgaris”) is a polymorphic chronic inflammatory skin disease nearly always affecting the face (99 %) and clinically presents with open and/or closed comedones and inflammatory lesions including papules, pustules and nodules. Scarring and acne-induced hyperpigmentation are frequently seen clinical sequelae in acne. It also commonly affects the back (up to 60 %) and chest (up to 15 %) (2-4). Seborrhoea is a frequent feature (5)."
+    },
+    {
+      "reference": "S3",
+      "passage_id": "intechopen_69638_v4_sentence_0019",
+      "document_id": "intechopen_69638",
+      "title": "Depigmentation Therapies in Vitiligo",
+      "source": "IntechOpen",
+      "source_url": "https://www.intechopen.com/chapters/69638",
+      "page": null,
+      "section": "3.2.2 Administration of treatment",
+      "origin": "vector",
+      "score": 0.665947437286377,
+      "rrf_score": 0.01613,
+      "vector_rank": 2,
+      "graph_rank": null,
+      "graph_relations": [],
+      "text": "The compound is used in a 20% concentration in an oil/water cream base. As with MBEH, cream is applied on an initial test patch to observe for any allergic reactions. If there are no reactions, the patient is advised to apply cream twice daily until complete depigmentation is observed [ 16 ]. The effectiveness of 4-MP has been correlated with the duration of the use of the cream; the longer the cream was used, better the results that were obtained [ 1 ]. A combination product of 2% 4-hydroxyanisole (mequinol) and 0.01% tretinoin was tested in a double-blind multicentric study and was found to significantly improve solar lentigines and related hyperpigmented lesions of the face and hands after a twice-daily application of up to 24 weeks [ 1 ]."
+    },
+    {
+      "reference": "S4",
+      "passage_id": "edf_acne_guideline_2025_v4_sentence_0016",
+      "document_id": "edf_acne_guideline_2025",
+      "title": "European guideline: Acne",
+      "source": "European Dermatology Forum",
+      "source_url": "https://www.guidelines.edf.one/files/guideline.pdf",
+      "page": 13,
+      "section": null,
+      "origin": "graph",
+      "score": 0.5319041013717651,
+      "rrf_score": 0.01613,
+      "vector_rank": null,
+      "graph_rank": 2,
+      "graph_relations": [
+        "acne —HAS_SYMPTOM→ comedones"
+      ],
+      "text": "Conglobate acne is a rare but severe form of acne found most commonly in adult males with few or no systemic symptoms. Lesions usually occur on the trunk and upper limbs and frequently extend to the buttocks. In contrast to ordinary acne, facial lesions are less common. The condition often presents in the second to third decade of life and may persist into the sixth decade. Conglobate acne is characterized by multiple grouped comedones sometimes with fistular arrangement amidst inflammatory papules, tender, suppurative nodules which commonly coalesce to form sinus tracts. Extensive and disfiguring scarring is frequently a feature. 2.6.4 Other acne variants There are several severe and unusual variants or complications of acne as well as other similar diseases. These include acne fulminans, drug induced acne, gram-negative folliculitis, mechanical acne, oil/ tar acne, chloracne, acne in neonates and infants and late onset, persistent acne, sometimes associated with"
+    },
+    {
+      "reference": "S5",
+      "passage_id": "intechopen_53378_v4_sentence_0027",
+      "document_id": "intechopen_53378",
+      "title": "Pediatric Acne",
+      "source": "IntechOpen",
+      "source_url": "https://www.intechopen.com/chapters/53378",
+      "page": null,
+      "section": "2.4.2. Treatment",
+      "origin": "vector",
+      "score": 0.6632134914398193,
+      "rrf_score": 0.01587,
+      "vector_rank": 3,
+      "graph_rank": null,
+      "graph_relations": [],
+      "text": "Nonetheless, data related to acne medications during the preadolescent period are limited. Most of the acne drugs are approved for age 12 and above. Its treatment is similar to infantile and mid-childhood acne. Topical retinoids (tretinoin 0.04% microsphere gel), benzoyl peroxide, and antibiotics can be used in mild to moderate comedonal and inflammatory acne. Oral antibiotics and oral isotretinoin may also be required in more severe scar forming lesions. As an oral antibiotic, erythromycin and its derivatives, trimethoprim, and cephalexin should be preferred. Tetracycline and its derivatives should be avoided, as these agents may produce dental enamel staining. Oral contraceptives or antiandrogens such as spironolactone can be used for PCOS and low-dose corticosteroids can be used for CAH. However, oral contraceptives should be used carefully due to the risk of premature epiphyseal closure [ 2 , 5 , 37 ]. The clinical characteristics of prepubertal acne are summarized in Table 4 ."
+    }
+  ]
+}

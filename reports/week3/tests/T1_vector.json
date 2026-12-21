@@ -1,0 +1,111 @@
+{
+  "test_id": "T1",
+  "type": "Definition",
+  "question": "What is vitiligo?",
+  "config": "vector",
+  "best_score": 0.8401666879653931,
+  "graph_relations": [],
+  "attempts": 1,
+  "answer": "Vitiligo is a pigmentation disorder characterized by depigmented macules and patches on the skin, affecting 0.4 to 2.0% of the global population without predilection for age, gender, racial background, or skin types. [S1]\nVitiligo is classified into two major forms: nonsegmental vitiligo (NSV) and segmental vitiligo (SV). [S3]",
+  "raw_answer": "{\"items\": [\n    {\"text\": \"Vitiligo is a pigmentation disorder characterized by depigmented macules and patches on the skin, affecting 0.4 to 2.0% of the global population without predilection for age, gender, racial background, or skin types [S1].\", \"source\": \"S1\"},\n    {\"text\": \"Vitiligo is a psychologically devastating skin disease, associated with depression, stress, fear, shame, insecurity, sadness, and low self-esteem, which could lead to social isolation or even suicidal ideation [S1, S10, S11, S12, S13].\", \"source\": \"S1\"},\n    {\"text\": \"Vitiligo is classified into two major forms: nonsegmental vitiligo (NSV) and segmental vitiligo (SV) [S3].\", \"source\": \"S3\"}\n]}",
+  "discarded_items": [
+    {
+      "text": "Vitiligo is a psychologically devastating skin disease, associated with depression, stress, fear, shame, insecurity, sadness, and low self-esteem, which could lead to social isolation or even suicidal ideation [S1, S10, S11, S12, S13].",
+      "source": "S1"
+    }
+  ],
+  "status": "answered_partial_unverified",
+  "response_time": 35.75,
+  "citations": [
+    "S1",
+    "S3"
+  ],
+  "citations_valid": true,
+  "sources": [
+    {
+      "reference": "S1",
+      "passage_id": "intechopen_83589_v4_sentence_0001",
+      "document_id": "intechopen_83589",
+      "title": "Vitiligo: Pathogenesis, Clinical Features, and Treatment",
+      "source": "IntechOpen",
+      "source_url": "https://www.intechopen.com/chapters/83589",
+      "page": null,
+      "section": "1. Introduction",
+      "origin": "vector",
+      "score": 0.8401666879653931,
+      "rrf_score": null,
+      "vector_rank": null,
+      "graph_rank": null,
+      "graph_relations": null,
+      "text": "Vitiligo is a pigmentation disorder characterized by depigmented macules and patches on the skin. The prevalence of vitiligo ranges from 0.4 to 2.0% worldwide. Vitiligo has no predilection for age, gender, racial background, or skin types [ 1 , 2 ]. The peak period of onset is between 10–30 years, although it can develop at any age [ 3 , 4 , 5 , 6 ]. Vitiligo is classified as an autoimmune disease having a genetic basis and an association with environmental factors, including chemical triggers, skin injury, sunburn, and virus infection. Vitiligo is considered to develop as a result of metabolic, oxidative stress, and cell detachment abnormalities [ 7 , 8 ]. Vitiligo is classified into two major forms: nonsegmental vitiligo (NSV) and segmental vitiligo (SV) [ 2 ]. Nonsegmental vitiligo includes acrofacial, mucosal, generalized, universal, mixed, and rare variants. Generalized vitiligo is the most common subtype which often involves the face and acral regions [ 9 ]. Vitiligo is a psychologically devastating skin disease, and it is associated with depression, stress, fear, shame, insecurity, sadness, and low self-esteem, which could lead to social isolation or even suicidal ideation [ 10 , 11 , 12 , 13 ]."
+    },
+    {
+      "reference": "S2",
+      "passage_id": "intechopen_83589_v4_sentence_0002",
+      "document_id": "intechopen_83589",
+      "title": "Vitiligo: Pathogenesis, Clinical Features, and Treatment",
+      "source": "IntechOpen",
+      "source_url": "https://www.intechopen.com/chapters/83589",
+      "page": null,
+      "section": "1. Introduction",
+      "origin": "vector",
+      "score": 0.8186123371124268,
+      "rrf_score": null,
+      "vector_rank": null,
+      "graph_rank": null,
+      "graph_relations": null,
+      "text": "Vitiligo is a psychologically devastating skin disease, and it is associated with depression, stress, fear, shame, insecurity, sadness, and low self-esteem, which could lead to social isolation or even suicidal ideation [ 10 , 11 , 12 , 13 ]. Therefore, vitiligo has considerable psychological and social effects on daily life [ 3 ]."
+    },
+    {
+      "reference": "S3",
+      "passage_id": "edf_vitiligo_guideline_2011_v4_sentence_0004",
+      "document_id": "edf_vitiligo_guideline_2011",
+      "title": "European guideline: Vitiligo",
+      "source": "European Dermatology Forum",
+      "source_url": "https://www.guidelines.edf.one/files/guidelin-4.pdf",
+      "page": 6,
+      "section": null,
+      "origin": "vector",
+      "score": 0.8121207356452942,
+      "rrf_score": null,
+      "vector_rank": null,
+      "graph_rank": null,
+      "graph_relations": null,
+      "text": "Introduction Vitiligo is an acquired depigmenting disorder affecting 0.5% of the world population, without sex or racial differences. It affects all age groups (1,2). The etiopathogenic mechanisms of the disease are still poorly understood, and this has held back progress in diagnosis and treatment. Up until now, treatment guidelines have existed at national levels, but no common European viewpoint has emerged. This guideline for the treatment of segmental (SV) and non segmental (NSV) vitiligo has been developed by the members of the Vitiligo European Task Force (VETF) and other colleagues. It summarizes evidencebased and expert-based recommendations (S1 level). The consensus definition given to generalized/vulgaris or NSV by the VETF is the following (1): vitiligo vulgaris/NSV is an acquired chronic pigmentation disorder characterized by white patches, often symmetrical, which usually increase in size with time, corresponding to a substantial loss of functioning epidermal and sometimes hair follicle melanocytes. As it, the definition is not specific enough; thus, it needs to be completed by a list of disorders which may clinically overlap with NSV (the acquired generalised hypomelanoses), but which are clearly attributable to known etiologic factors."
+    },
+    {
+      "reference": "S4",
+      "passage_id": "intechopen_24968_v4_sentence_0097",
+      "document_id": "intechopen_24968",
+      "title": "The Pathogenesis of Vitiligo",
+      "source": "IntechOpen",
+      "source_url": "https://www.intechopen.com/chapters/24968",
+      "page": 27,
+      "section": null,
+      "origin": "vector",
+      "score": 0.8088414669036865,
+      "rrf_score": null,
+      "vector_rank": null,
+      "graph_rank": null,
+      "graph_relations": null,
+      "text": "Vitiligo - Management and Therapy Edited by Dr. Kelly KyungHwa Park ISBN 978-953-307-731-4 Hard cover, 174 pages Publisher InTech Published online 14, December, 2011 Published in print edition December, 2011 InTech Europe University Campus STeP Ri Slavka Krautzeka 83/A 51000 Rijeka, Croatia Phone: +385 (51) 770 447 Fax: +385 (51) 686 166 InTech China Unit 405, Office Block, Hotel Equatorial Shanghai No.65, Yan An Road (West), Shanghai, 200040, China Phone: +86-21-62489820 Fax: +86-21-62489821 Vitiligo: Management and Therapy is a practical guide to vitiligo that reflects current research related to the fundamentals of vitiligo and its management. Vitiligo experts and researchers from all over the world have contributed to this text, accounting for its comprehensive nature and diverse array of topics. The recent advances in medicine and technology have led to a better understanding of the disease and have broadened available treatment options. The essentials are captured in this book and are complemented by useful clinical photographs and reference tables. This concise tool will serve as an invaluable resource for clinicians in daily practice. How to reference In order to correctly reference this scholarly work, feel free to copy and paste the following: Marlene Dytoc and Neel Malhotra (2011)."
+    },
+    {
+      "reference": "S5",
+      "passage_id": "intechopen_69700_v4_sentence_0001",
+      "document_id": "intechopen_69700",
+      "title": "Histopathology and Molecular Pathology of Vitiligo",
+      "source": "IntechOpen",
+      "source_url": "https://www.intechopen.com/chapters/69700",
+      "page": null,
+      "section": "1. Introduction",
+      "origin": "vector",
+      "score": 0.8088042736053467,
+      "rrf_score": null,
+      "vector_rank": null,
+      "graph_rank": null,
+      "graph_relations": null,
+      "text": "Vitiligo is a common acquired, idiopathic, progressive disorder which is characterized by the development of depigmented milky white macules of variable sizes. These often enlarge and coalesce to form extensive areas of leukoderma [ 1 , 2 , 3 ]. It equally affects both sexes with a worldwide prevalence of 0.1–2% [ 4 ]. It is a psychologically devastating and frequently resistant to treatment [ 5 , 6 ]. The basic defect in vitiligo is a selective destruction of functional melanocytes [ 7 ]. The role of histopathology in the diagnosis of vitiligo is not yet fully established. So much so that routinely in these cases biopsy is not performed. The diagnosis is made primarily on clinical grounds."
+    }
+  ]
+}

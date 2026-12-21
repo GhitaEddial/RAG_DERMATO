@@ -1,0 +1,14 @@
+document_id,block_idx,page,n_words,dot_count,page_references,action,reason
+edf_acne_guideline_2025,2,4,233,1825,27,remove_block,Reviewed non-clinical contents or front matter
+edf_acne_guideline_2025,3,5,35,592,7,remove_block,Reviewed non-clinical contents or front matter
+edf_extracorporeal_photopheresis_guideline_2020,2,3,161,1268,16,remove_block,Reviewed non-clinical contents or front matter
+edf_extracorporeal_photopheresis_guideline_2020,3,4,115,2163,27,remove_block,Reviewed non-clinical contents or front matter
+edf_extracorporeal_photopheresis_guideline_2020,4,5,122,2101,27,remove_block,Reviewed non-clinical contents or front matter
+edf_extracorporeal_photopheresis_guideline_2020,5,6,27,472,6,remove_block,Reviewed non-clinical contents or front matter
+edf_extracorporeal_photopheresis_guideline_2020,77,78,190,508,9,remove_block,Reviewed non-clinical contents or front matter
+edf_lichen_sclerosus_guideline_2023,2,4,107,1923,20,remove_block,Reviewed non-clinical contents or front matter
+edf_pemphigus_guideline_2013,1,4,70,1272,15,remove_block,Reviewed non-clinical contents or front matter
+edf_pruritus_guideline_2019,2,5,348,4636,54,remove_block,Reviewed non-clinical contents or front matter
+edf_scleroderma_morphea_guideline_2016,0,4,242,4918,51,remove_block,Reviewed non-clinical contents or front matter
+edf_scleroderma_morphea_guideline_2016,1,5,154,3794,37,remove_block,Reviewed non-clinical contents or front matter
+edf_vitiligo_guideline_2011,3,5,66,3495,24,remove_block,Reviewed non-clinical contents or front matter

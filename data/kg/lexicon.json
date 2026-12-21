@@ -1,0 +1,729 @@
+{
+ "entities": {
+  "Disease": {
+   "psoriasis": [
+    "plaque psoriasis",
+    "psoriasis vulgaris"
+   ],
+   "psoriatic arthritis": [],
+   "atopic dermatitis": [
+    "atopic eczema",
+    "eczema"
+   ],
+   "contact dermatitis": [
+    "allergic contact dermatitis",
+    "irritant contact dermatitis"
+   ],
+   "seborrheic dermatitis": [
+    "seborrhoeic dermatitis"
+   ],
+   "acne": [
+    "acne vulgaris"
+   ],
+   "rosacea": [],
+   "hidradenitis suppurativa": [
+    "acne inversa"
+   ],
+   "vitiligo": [],
+   "melasma": [],
+   "urticaria": [
+    "chronic spontaneous urticaria",
+    "hives"
+   ],
+   "angioedema": [],
+   "bullous pemphigoid": [],
+   "pemphigus vulgaris": [
+    "pemphigus"
+   ],
+   "dermatitis herpetiformis": [],
+   "lichen planus": [],
+   "lichen sclerosus": [],
+   "alopecia areata": [],
+   "androgenetic alopecia": [],
+   "scabies": [
+    "crusted scabies",
+    "classical scabies"
+   ],
+   "impetigo": [],
+   "cellulitis": [],
+   "herpes zoster": [
+    "shingles"
+   ],
+   "herpes simplex": [
+    "genital herpes"
+   ],
+   "tinea": [
+    "dermatophytosis",
+    "onychomycosis",
+    "ringworm"
+   ],
+   "candidiasis": [
+    "candidosis"
+   ],
+   "warts": [
+    "verruca",
+    "anogenital warts",
+    "genital warts"
+   ],
+   "molluscum contagiosum": [],
+   "syphilis": [],
+   "gonorrhoea": [
+    "gonorrhea"
+   ],
+   "chlamydia infection": [
+    "chlamydia trachomatis infection"
+   ],
+   "leprosy": [],
+   "cutaneous leishmaniasis": [
+    "leishmaniasis"
+   ],
+   "melanoma": [
+    "cutaneous melanoma",
+    "malignant melanoma"
+   ],
+   "basal cell carcinoma": [
+    "basal cell carcinomas",
+    "bcc"
+   ],
+   "squamous cell carcinoma": [
+    "cutaneous squamous cell carcinoma",
+    "cscc"
+   ],
+   "actinic keratosis": [
+    "actinic keratoses",
+    "solar keratosis"
+   ],
+   "merkel cell carcinoma": [],
+   "cutaneous lymphoma": [
+    "mycosis fungoides",
+    "cutaneous t-cell lymphoma"
+   ],
+   "kaposi sarcoma": [],
+   "lupus erythematosus": [
+    "cutaneous lupus erythematosus",
+    "systemic lupus erythematosus",
+    "discoid lupus"
+   ],
+   "dermatomyositis": [],
+   "systemic sclerosis": [
+    "scleroderma",
+    "morphea"
+   ],
+   "epidermolysis bullosa": [],
+   "ichthyosis": [],
+   "hyperhidrosis": [],
+   "pyoderma gangrenosum": [],
+   "erythema multiforme": [],
+   "stevens-johnson syndrome": [
+    "toxic epidermal necrolysis"
+   ],
+   "drug eruption": [
+    "drug reaction",
+    "cutaneous adverse drug reaction"
+   ],
+   "chronic pruritus": [
+    "prurigo nodularis"
+   ],
+   "pediculosis": [
+    "head lice"
+   ],
+   "solar lentigo": [
+    "solar lentigines",
+    "age spots"
+   ],
+   "photodermatosis": [
+    "polymorphic light eruption"
+   ],
+   "leg ulcer": [
+    "venous leg ulcer",
+    "chronic wound"
+   ],
+   "hemangioma": [
+    "infantile haemangioma",
+    "infantile hemangioma"
+   ],
+   "diabetes mellitus": [
+    "diabetes"
+   ],
+   "asthma": [],
+   "allergic rhinitis": [],
+   "inflammatory bowel disease": [
+    "crohn's disease",
+    "ulcerative colitis"
+   ],
+   "metabolic syndrome": [],
+   "cardiovascular disease": [],
+   "hiv infection": [
+    "hiv"
+   ]
+  },
+  "Symptom": {
+   "pruritus": [
+    "itch",
+    "itching",
+    "itchy",
+    "nocturnal itch"
+   ],
+   "erythema": [
+    "redness"
+   ],
+   "papule": [
+    "papules"
+   ],
+   "pustule": [
+    "pustules"
+   ],
+   "plaque": [
+    "plaques",
+    "scaly plaques"
+   ],
+   "vesicle": [
+    "vesicles",
+    "blisters",
+    "blister",
+    "bullae"
+   ],
+   "scaling": [
+    "scales",
+    "desquamation"
+   ],
+   "lichenification": [],
+   "xerosis": [
+    "dry skin"
+   ],
+   "pain": [
+    "painful",
+    "tenderness"
+   ],
+   "burning sensation": [
+    "burning"
+   ],
+   "comedones": [
+    "blackheads",
+    "whiteheads",
+    "comedone"
+   ],
+   "nodules": [
+    "nodule"
+   ],
+   "abscess": [
+    "abscesses"
+   ],
+   "burrows": [
+    "burrow"
+   ],
+   "excoriations": [
+    "excoriation"
+   ],
+   "hyperpigmentation": [
+    "pigmentation"
+   ],
+   "depigmentation": [
+    "depigmented macules",
+    "white patches",
+    "hypopigmentation"
+   ],
+   "hair loss": [],
+   "nail dystrophy": [
+    "nail changes",
+    "nail involvement"
+   ],
+   "flushing": [],
+   "telangiectasia": [
+    "telangiectasias"
+   ],
+   "erosions": [
+    "erosion"
+   ],
+   "crusts": [
+    "crusting",
+    "crust"
+   ],
+   "ulceration": [
+    "ulcer",
+    "ulcers"
+   ],
+   "wheals": [
+    "wheal"
+   ],
+   "oozing": [
+    "exudation"
+   ],
+   "fever": [],
+   "sweating": []
+  },
+  "Treatment": {
+   "topical corticosteroids": [
+    "topical corticosteroid",
+    "topical steroids",
+    "corticosteroid creams"
+   ],
+   "systemic corticosteroids": [
+    "oral corticosteroids",
+    "prednisolone",
+    "prednisone",
+    "corticosteroids"
+   ],
+   "topical calcineurin inhibitors": [
+    "tacrolimus",
+    "pimecrolimus"
+   ],
+   "emollients": [
+    "emollient",
+    "moisturizers",
+    "moisturisers"
+   ],
+   "permethrin": [],
+   "ivermectin": [],
+   "benzyl benzoate": [],
+   "malathion": [],
+   "spinosad": [],
+   "benzoyl peroxide": [],
+   "topical retinoids": [
+    "adapalene",
+    "tretinoin",
+    "retinoids",
+    "topical retinoid"
+   ],
+   "isotretinoin": [],
+   "azelaic acid": [],
+   "topical antibiotics": [
+    "clindamycin",
+    "erythromycin",
+    "fusidic acid",
+    "mupirocin"
+   ],
+   "oral antibiotics": [
+    "doxycycline",
+    "minocycline",
+    "tetracyclines",
+    "lymecycline",
+    "antibiotics"
+   ],
+   "penicillin": [
+    "benzathine penicillin"
+   ],
+   "hormonal therapy": [
+    "oral contraceptives",
+    "combined oral contraceptive",
+    "spironolactone"
+   ],
+   "metronidazole": [],
+   "brimonidine": [],
+   "methotrexate": [],
+   "ciclosporin": [
+    "cyclosporine",
+    "cyclosporin"
+   ],
+   "acitretin": [],
+   "fumarates": [
+    "dimethyl fumarate"
+   ],
+   "apremilast": [],
+   "biologics": [
+    "biologic therapy",
+    "biological therapy"
+   ],
+   "tnf inhibitors": [
+    "adalimumab",
+    "infliximab",
+    "etanercept",
+    "anti-tnf"
+   ],
+   "il-17 inhibitors": [
+    "secukinumab",
+    "ixekizumab",
+    "brodalumab",
+    "bimekizumab"
+   ],
+   "il-23 inhibitors": [
+    "guselkumab",
+    "risankizumab",
+    "tildrakizumab",
+    "ustekinumab"
+   ],
+   "dupilumab": [],
+   "jak inhibitors": [
+    "baricitinib",
+    "upadacitinib",
+    "abrocitinib",
+    "ruxolitinib",
+    "jak inhibitor"
+   ],
+   "omalizumab": [],
+   "antihistamines": [
+    "h1-antihistamines",
+    "antihistamine"
+   ],
+   "phototherapy": [
+    "nb-uvb",
+    "narrowband uvb",
+    "puva",
+    "uvb phototherapy",
+    "photochemotherapy"
+   ],
+   "photodynamic therapy": [
+    "pdt"
+   ],
+   "antivirals": [
+    "aciclovir",
+    "acyclovir",
+    "valaciclovir",
+    "famciclovir"
+   ],
+   "antifungals": [
+    "terbinafine",
+    "itraconazole",
+    "fluconazole",
+    "azoles",
+    "antifungal"
+   ],
+   "cryotherapy": [],
+   "imiquimod": [],
+   "5-fluorouracil": [
+    "fluorouracil"
+   ],
+   "surgical excision": [
+    "excision",
+    "surgery",
+    "mohs surgery",
+    "mohs micrographic surgery"
+   ],
+   "radiotherapy": [
+    "radiation therapy"
+   ],
+   "immune checkpoint inhibitors": [
+    "pembrolizumab",
+    "nivolumab",
+    "ipilimumab",
+    "anti-pd-1"
+   ],
+   "targeted therapy": [
+    "braf inhibitors",
+    "mek inhibitors",
+    "vemurafenib",
+    "dabrafenib",
+    "trametinib"
+   ],
+   "hydroquinone": [],
+   "laser therapy": [
+    "laser",
+    "lasers"
+   ],
+   "rituximab": [],
+   "dapsone": [],
+   "intravenous immunoglobulin": [
+    "ivig"
+   ],
+   "propranolol": [],
+   "botulinum toxin": [],
+   "sunscreen": [
+    "sunscreens",
+    "photoprotection"
+   ],
+   "wet wrap therapy": [
+    "wet wraps"
+   ],
+   "bleach baths": []
+  },
+  "RiskFactor": {
+   "uv exposure": [
+    "ultraviolet radiation",
+    "uv radiation",
+    "sun exposure",
+    "sunlight exposure",
+    "ultraviolet exposure"
+   ],
+   "sunburn": [
+    "sunburns"
+   ],
+   "fair skin": [
+    "skin type i",
+    "light skin",
+    "fair-skinned"
+   ],
+   "family history": [
+    "genetic predisposition",
+    "heredity"
+   ],
+   "immunosuppression": [
+    "immunocompromised",
+    "immunosuppressed",
+    "organ transplant recipients"
+   ],
+   "smoking": [
+    "tobacco"
+   ],
+   "obesity": [
+    "overweight"
+   ],
+   "alcohol consumption": [
+    "alcohol"
+   ],
+   "stress": [
+    "psychological stress"
+   ],
+   "atopy": [
+    "atopic predisposition"
+   ],
+   "filaggrin mutations": [
+    "filaggrin"
+   ],
+   "multiple naevi": [
+    "atypical naevi",
+    "naevi",
+    "nevi",
+    "number of naevi",
+    "dysplastic nevi"
+   ],
+   "older age": [
+    "advanced age",
+    "elderly",
+    "ageing",
+    "aging"
+   ],
+   "close contact": [
+    "skin-to-skin contact",
+    "sexual contact"
+   ],
+   "occupational exposure": [
+    "wet work",
+    "occupational"
+   ],
+   "hormonal factors": [
+    "hormones",
+    "androgens",
+    "pregnancy"
+   ],
+   "infections": [
+    "streptococcal infection",
+    "infection"
+   ],
+   "medications": [
+    "drugs",
+    "drug intake"
+   ],
+   "staphylococcus aureus colonization": [
+    "staphylococcus aureus",
+    "s. aureus"
+   ],
+   "hpv infection": [
+    "human papillomavirus",
+    "hpv"
+   ]
+  },
+  "DiagnosticMethod": {
+   "skin biopsy": [
+    "biopsy",
+    "histopathology",
+    "histology",
+    "histological examination"
+   ],
+   "dermoscopy": [
+    "dermatoscopy",
+    "dermoscopic"
+   ],
+   "direct immunofluorescence": [
+    "dif",
+    "immunofluorescence"
+   ],
+   "serology": [
+    "serological tests",
+    "elisa",
+    "serologic"
+   ],
+   "patch testing": [
+    "patch test",
+    "patch tests"
+   ],
+   "skin prick test": [
+    "prick test",
+    "prick testing"
+   ],
+   "microscopy": [
+    "light microscopy",
+    "potassium hydroxide",
+    "koh"
+   ],
+   "culture": [
+    "fungal culture",
+    "bacterial culture"
+   ],
+   "pcr": [
+    "polymerase chain reaction",
+    "naat",
+    "nucleic acid amplification"
+   ],
+   "clinical examination": [
+    "clinical diagnosis",
+    "physical examination",
+    "clinical inspection"
+   ],
+   "wood's lamp": [
+    "wood lamp"
+   ],
+   "sentinel lymph node biopsy": [
+    "sentinel node biopsy",
+    "slnb"
+   ],
+   "imaging": [
+    "ultrasound",
+    "ct scan",
+    "mri",
+    "pet-ct"
+   ],
+   "blood tests": [
+    "laboratory tests",
+    "full blood count"
+   ]
+  },
+  "AnatomicalLocation": {
+   "face": [
+    "facial",
+    "cheeks",
+    "forehead"
+   ],
+   "scalp": [],
+   "trunk": [
+    "chest",
+    "back"
+   ],
+   "extremities": [
+    "limbs",
+    "arms",
+    "legs"
+   ],
+   "hands": [
+    "hand",
+    "fingers",
+    "interdigital spaces",
+    "finger webs"
+   ],
+   "feet": [
+    "foot",
+    "soles"
+   ],
+   "flexures": [
+    "flexural",
+    "skin folds",
+    "intertriginous",
+    "axillae",
+    "groin",
+    "inguinal"
+   ],
+   "nails": [
+    "nail"
+   ],
+   "mucous membranes": [
+    "mucosa",
+    "oral mucosa",
+    "mucosal"
+   ],
+   "genital area": [
+    "genitals",
+    "genitalia",
+    "anogenital"
+   ],
+   "elbows and knees": [
+    "elbows",
+    "knees",
+    "extensor surfaces"
+   ],
+   "hair follicles": [
+    "pilosebaceous unit",
+    "hair follicle"
+   ],
+   "sebaceous glands": [
+    "sebaceous gland"
+   ],
+   "epidermis": [],
+   "dermis": [],
+   "melanocytes": [
+    "melanocyte"
+   ]
+  },
+  "Complication": {
+   "secondary bacterial infection": [
+    "secondary infection",
+    "bacterial superinfection",
+    "impetiginization"
+   ],
+   "eczema herpeticum": [],
+   "scarring": [
+    "scars",
+    "scar",
+    "atrophic scars"
+   ],
+   "post-inflammatory hyperpigmentation": [
+    "post-inflammatory pigmentation"
+   ],
+   "metastasis": [
+    "metastases",
+    "metastatic disease"
+   ],
+   "sepsis": [],
+   "skin atrophy": [
+    "atrophy"
+   ],
+   "psychological distress": [
+    "depression",
+    "anxiety",
+    "impaired quality of life",
+    "reduced quality of life"
+   ],
+   "sleep disturbance": [
+    "sleep loss",
+    "sleep disturbances",
+    "insomnia"
+   ],
+   "post-herpetic neuralgia": [
+    "postherpetic neuralgia"
+   ],
+   "glomerulonephritis": [
+    "post-streptococcal glomerulonephritis"
+   ],
+   "teratogenicity": [
+    "birth defects",
+    "teratogenic"
+   ],
+   "hepatotoxicity": [
+    "liver toxicity"
+   ],
+   "nephrotoxicity": [],
+   "contact sensitization": [
+    "sensitization"
+   ],
+   "lymphoma risk": []
+  }
+ },
+ "relations": {
+  "HAS_SYMPTOM": [
+   "Disease",
+   "Symptom"
+  ],
+  "TREATED_WITH": [
+   "Disease",
+   "Treatment"
+  ],
+  "HAS_RISK_FACTOR": [
+   "Disease",
+   "RiskFactor"
+  ],
+  "DIAGNOSED_WITH": [
+   "Disease",
+   "DiagnosticMethod"
+  ],
+  "AFFECTS": [
+   "Disease",
+   "AnatomicalLocation"
+  ],
+  "MAY_CAUSE": [
+   "Disease|Treatment",
+   "Complication"
+  ],
+  "ASSOCIATED_WITH": [
+   "Disease",
+   "Disease"
+  ]
+ }
+}

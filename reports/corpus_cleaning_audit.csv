@@ -1,0 +1,94 @@
+document_id,source,block_idx,page,section,action,reason,words_before,words_after,words_to_remove
+intechopen_32470,IntechOpen,13,14,,trim_block,Non-clinical suffix removed,503,375,128
+intechopen_32473,IntechOpen,9,10,,trim_block,Non-clinical suffix removed,426,214,212
+intechopen_32475,IntechOpen,37,38,,trim_block,Non-clinical suffix removed,568,514,54
+intechopen_29026,IntechOpen,11,12,,trim_block,Non-clinical suffix removed,475,127,348
+intechopen_29028,IntechOpen,8,9,,trim_block,Non-clinical suffix removed,447,308,139
+intechopen_29030,IntechOpen,11,12,,trim_block,Non-clinical suffix removed,483,416,67
+intechopen_29031,IntechOpen,13,14,,trim_block,Non-clinical suffix removed,188,124,64
+intechopen_29032,IntechOpen,12,13,,trim_block,Non-clinical suffix removed,499,394,105
+intechopen_29038,IntechOpen,18,19,,trim_block,Acknowledgements and references removed; abbreviations preserved,356,63,293
+intechopen_29042,IntechOpen,6,7,,trim_block,Non-clinical suffix removed,463,286,177
+intechopen_29044,IntechOpen,12,17,,trim_block,Non-clinical suffix removed,458,316,142
+intechopen_29046,IntechOpen,14,15,,trim_block,Non-clinical suffix removed,471,144,327
+intechopen_28301,IntechOpen,11,12,,trim_block,Non-clinical suffix removed,429,213,216
+intechopen_28311,IntechOpen,12,13,,trim_block,Non-clinical suffix removed,431,159,272
+intechopen_28312,IntechOpen,0,1,,trim_block,Administrative footer removed,362,359,3
+intechopen_28313,IntechOpen,0,1,,trim_block,Administrative footer removed,422,419,3
+intechopen_28313,IntechOpen,16,17,,trim_block,Non-clinical suffix removed,457,346,111
+intechopen_25241,IntechOpen,10,11,,trim_block,Non-clinical suffix removed,404,279,125
+intechopen_25243,IntechOpen,12,13,,trim_block,Non-clinical suffix removed,598,568,30
+intechopen_25248,IntechOpen,10,11,,trim_block,Non-clinical suffix removed,466,251,215
+intechopen_22586,IntechOpen,17,18,,trim_block,Non-clinical suffix removed,465,378,87
+intechopen_22587,IntechOpen,10,11,,remove_block,Non-clinical suffix removed,509,0,509
+intechopen_22589,IntechOpen,7,8,,trim_block,Non-clinical suffix removed,411,325,86
+intechopen_22591,IntechOpen,12,13,,remove_block,Non-clinical suffix removed,473,0,473
+intechopen_22592,IntechOpen,24,25,,trim_block,Non-clinical suffix removed,555,521,34
+intechopen_22593,IntechOpen,15,16,,trim_block,Non-clinical suffix removed,427,28,399
+intechopen_22594,IntechOpen,13,14,,trim_block,Non-clinical suffix removed,425,148,277
+bad_dermatology_handbook_2020,British Association of Dermatologists,0,1,,remove_block,Administrative or non-clinical block,1,0,1
+bad_dermatology_handbook_2020,British Association of Dermatologists,1,2,,remove_block,Administrative or non-clinical block,33,0,33
+bad_dermatology_handbook_2020,British Association of Dermatologists,2,3,,remove_block,Administrative or non-clinical block,50,0,50
+bad_dermatology_handbook_2020,British Association of Dermatologists,3,4,,remove_block,Administrative or non-clinical block,99,0,99
+bad_dermatology_handbook_2020,British Association of Dermatologists,4,5,,remove_block,Administrative or non-clinical block,55,0,55
+bad_dermatology_handbook_2020,British Association of Dermatologists,76,77,,remove_block,Administrative or non-clinical block,266,0,266
+edf_acne_guideline_2025,European Dermatology Forum,2,3,,remove_block,Administrative or non-clinical block,171,0,171
+edf_acne_guideline_2025,European Dermatology Forum,28,29,,keep,Ambiguous or useful content preserved,341,341,0
+edf_acne_guideline_2025,European Dermatology Forum,59,60,,keep,Ambiguous or useful content preserved,294,294,0
+edf_androgenetic_alopecia_guideline_2017,European Dermatology Forum,0,1,,remove_block,Administrative or non-clinical block,411,0,411
+edf_cutaneous_lupus_erythematosus_cle_guideline_part_i_diagnosis_and_monitoring_2018,European Dermatology Forum,0,1,,remove_block,Administrative or non-clinical block,413,0,413
+edf_cutaneous_lupus_erythematosus_cle_guideline_part_i_diagnosis_and_monitoring_2018,European Dermatology Forum,2,3,,remove_block,Administrative or non-clinical block,53,0,53
+edf_cutaneous_lupus_erythematosus_cle_guideline_part_ii_treatment_2018,European Dermatology Forum,0,1,,remove_block,Administrative or non-clinical block,423,0,423
+edf_cutaneous_lupus_erythematosus_cle_guideline_part_ii_treatment_2018,European Dermatology Forum,2,3,,remove_block,Administrative or non-clinical block,50,0,50
+edf_cutaneous_lupus_erythematosus_cle_guideline_part_ii_treatment_2018,European Dermatology Forum,26,27,,remove_block,Administrative or non-clinical block,112,0,112
+edf_dermatopathology_guideline_2014,European Dermatology Forum,0,1,,remove_block,Administrative or non-clinical block,377,0,377
+edf_extracorporeal_photopheresis_guideline_2020,European Dermatology Forum,76,77,,keep,Preserved to avoid losing short clinical content,41,41,0
+edf_extracorporeal_photopheresis_guideline_2020,European Dermatology Forum,134,135,,remove_block,Administrative or non-clinical block,305,0,305
+edf_herpes_zoster_guideline_part_i_diagnosis_2017,European Dermatology Forum,1,2,,keep,Ambiguous or useful content preserved,499,499,0
+edf_herpes_zoster_guideline_part_ii_treatment_2017,European Dermatology Forum,1,2,,keep,Ambiguous or useful content preserved,636,636,0
+edf_hidradenitis_suppurativa_guideline_2014,European Dermatology Forum,0,1,,remove_block,Administrative or non-clinical block,411,0,411
+edf_hidradenitis_suppurativa_guideline_2014,European Dermatology Forum,1,2,,remove_block,Administrative or non-clinical block,207,0,207
+edf_immunoglobulins_guideline_2019,European Dermatology Forum,1,2,,remove_block,Administrative or non-clinical block,155,0,155
+edf_immunoglobulins_guideline_2019,European Dermatology Forum,17,18,,keep,Ambiguous or useful content preserved,333,333,0
+edf_lichen_planus_guideline_2019,European Dermatology Forum,0,1,,remove_block,Administrative or non-clinical block,426,0,426
+edf_lichen_planus_guideline_2019,European Dermatology Forum,1,2,,remove_block,Administrative or non-clinical block,240,0,240
+edf_lichen_planus_guideline_2019,European Dermatology Forum,2,3,,remove_block,Administrative or non-clinical block,75,0,75
+edf_lichen_planus_guideline_2019,European Dermatology Forum,30,31,,trim_block,Non-clinical suffix removed,72,48,24
+edf_lichen_sclerosus_guideline_2023,European Dermatology Forum,2,3,,remove_block,Administrative or non-clinical block,188,0,188
+edf_lichen_sclerosus_guideline_2023,European Dermatology Forum,5,6,,keep,Ambiguous or useful content preserved,363,363,0
+edf_lichen_sclerosus_guideline_2023,European Dermatology Forum,102,103,,trim_block,Non-clinical suffix removed,185,133,52
+edf_pemphigoid_guideline_2012,European Dermatology Forum,0,1,,remove_block,Administrative or non-clinical block,430,0,430
+edf_pemphigoid_guideline_2012,European Dermatology Forum,1,2,,remove_block,Administrative or non-clinical block,157,0,157
+edf_pemphigus_guideline_2013,European Dermatology Forum,0,1,,remove_block,Administrative or non-clinical block,389,0,389
+edf_pemphigus_guideline_2013,European Dermatology Forum,2,3,,remove_block,Administrative or non-clinical block,124,0,124
+edf_pemphigus_guideline_2013,European Dermatology Forum,19,20,,trim_block,Non-clinical suffix removed,148,127,21
+edf_photodermatoses_guideline_section_ii_photoaggravated_dermatoses_2010,European Dermatology Forum,0,1,,keep,Ambiguous or useful content preserved,165,165,0
+edf_photodermatoses_guideline_section_iii_photoprotection_2010,European Dermatology Forum,0,1,,keep,Ambiguous or useful content preserved,35,35,0
+edf_photodermatoses_guideline_section_iv_phototesting_2010,European Dermatology Forum,0,1,,keep,Ambiguous or useful content preserved,35,35,0
+edf_photodermatoses_guideline_section_vii_cutaneous_porphyria_2010,European Dermatology Forum,23,24,,remove_block,Administrative or non-clinical block,13,0,13
+edf_photodynamic_therapy_guideline_2019,European Dermatology Forum,64,65,,remove_block,Administrative or non-clinical block,113,0,113
+edf_photodynamic_therapy_guideline_2019,European Dermatology Forum,66,67,,remove_block,Administrative or non-clinical block,148,0,148
+edf_photodynamic_therapy_guideline_2019,European Dermatology Forum,68,69,,remove_block,Administrative or non-clinical block,129,0,129
+edf_photodynamic_therapy_guideline_2019,European Dermatology Forum,70,71,,remove_block,Administrative or non-clinical block,171,0,171
+edf_pregnancy_use_of_topical_corticosteroids_guideline_2016,European Dermatology Forum,0,1,,remove_block,Administrative or non-clinical block,387,0,387
+edf_pregnancy_use_of_topical_corticosteroids_guideline_2016,European Dermatology Forum,2,3,,remove_block,Administrative or non-clinical block,96,0,96
+edf_pruritus_guideline_2019,European Dermatology Forum,0,1,,remove_block,Administrative or non-clinical block,430,0,430
+edf_pruritus_guideline_2019,European Dermatology Forum,1,2,,remove_block,Administrative or non-clinical block,288,0,288
+edf_pruritus_guideline_2019,European Dermatology Forum,2,3,,keep,Ambiguous or useful content preserved,229,229,0
+edf_scleroderma_morphea_guideline_2016,European Dermatology Forum,0,1,,remove_block,Administrative or non-clinical block,464,0,464
+edf_scleroderma_morphea_guideline_2016,European Dermatology Forum,1,2,,remove_block,Administrative or non-clinical block,167,0,167
+edf_scleroderma_morphea_guideline_2016,European Dermatology Forum,2,3,,remove_block,Administrative or non-clinical block,215,0,215
+edf_urticaria_chronic_inducible_urticarias_consensus_panel_recommendations_2016,European Dermatology Forum,0,1,,remove_block,Administrative or non-clinical block,399,0,399
+edf_urticaria_chronic_inducible_urticarias_consensus_panel_recommendations_2016,European Dermatology Forum,1,2,,remove_block,Administrative or non-clinical block,166,0,166
+edf_urticaria_chronic_inducible_urticarias_consensus_panel_recommendations_2016,European Dermatology Forum,18,19,,trim_block,Non-clinical suffix removed,95,30,65
+edf_venous_legs_ulcers_guideline_2014,European Dermatology Forum,0,1,,remove_block,Administrative or non-clinical block,398,0,398
+edf_vitiligo_guideline_2011,European Dermatology Forum,0,1,,remove_block,Administrative or non-clinical block,371,0,371
+edf_actinic_keratosis_eado_edf_eadv_uems_guideline_2023,European Dermatology Forum,3,4,,remove_block,Administrative or non-clinical block,71,0,71
+edf_dermatofibrosarcoma_protuberans_eado_guideline_2015,European Dermatology Forum,0,1,,remove_block,Administrative or non-clinical block,411,0,411
+edf_merkel_cell_carcinoma_eado_guideline_2015,European Dermatology Forum,0,1,,remove_block,Administrative or non-clinical block,419,0,419
+edf_pediculosis_pubis_iusti_guideline_2017,European Dermatology Forum,0,1,,remove_block,Administrative or non-clinical block,442,0,442
+edf_pediculosis_pubis_iusti_guideline_2017,European Dermatology Forum,1,2,,keep,Ambiguous or useful content preserved,261,261,0
+edf_pediculosis_pubis_iusti_guideline_2017,European Dermatology Forum,4,5,,trim_block,"Acknowledgements removed, appendices preserved",327,310,17
+edf_scabies_iusti_guideline_2017,European Dermatology Forum,0,1,,remove_block,Administrative or non-clinical block,448,0,448
+edf_scabies_iusti_guideline_2017,European Dermatology Forum,1,2,,trim_block,Administrative prefix before abstract removed,299,171,128
+edf_scabies_iusti_guideline_2017,European Dermatology Forum,5,6,,trim_block,Non-clinical suffix removed,412,362,50

@@ -1,0 +1,29 @@
+{
+  "scope_passages": 2712,
+  "scope_documents": 35,
+  "entities": 131,
+  "relations": 225,
+  "evidence_rows": 526,
+  "passages_with_relations": 342,
+  "relations_by_type": {
+    "TREATED_WITH": 101,
+    "DIAGNOSED_WITH": 16,
+    "MAY_CAUSE": 34,
+    "HAS_RISK_FACTOR": 10,
+    "AFFECTS": 24,
+    "HAS_SYMPTOM": 28,
+    "ASSOCIATED_WITH": 12
+  },
+  "entities_by_type": {
+    "Disease": 42,
+    "Treatment": 39,
+    "Complication": 10,
+    "Symptom": 14,
+    "AnatomicalLocation": 11,
+    "DiagnosticMethod": 8,
+    "RiskFactor": 7
+  },
+  "hedged_evidence_ratio": 0.186,
+  "rejected_negations": 33,
+  "weakly_connected_components": 1
+}

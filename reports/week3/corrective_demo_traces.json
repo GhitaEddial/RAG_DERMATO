@@ -1,0 +1,146 @@
+[
+  {
+    "question": "What are the recommended treatments for classical scabies according to European guidelines?",
+    "config": "corrective",
+    "best_score": 0.8045555353164673,
+    "graph_entities": [
+      "scabies"
+    ],
+    "graph_relations": [
+      "scabies —AFFECTS→ trunk",
+      "scabies —TREATED_WITH→ ivermectin"
+    ],
+    "attempts": 1,
+    "final_query": "What are the recommended treatments for classical scabies according to European guidelines?",
+    "trace": [
+      {
+        "step": "attempt_1",
+        "query": "What are the recommended treatments for classical scabies according to European guidelines?",
+        "graph_depth": 1,
+        "decision": "CORRECT",
+        "best_cosine": 0.805,
+        "n_relevant": 5,
+        "question_entities": [
+          "scabies"
+        ],
+        "entity_coverage": 1.0,
+        "graph_supported": 2,
+        "reasons": []
+      },
+      {
+        "step": "refine",
+        "removed_passages": 0,
+        "kept": 5
+      },
+      {
+        "step": "generate"
+      }
+    ],
+    "answer": "Topical treatments include permethrin 5% cream, benzyl benzoate 25% lotion, malathion 0.5% aqueous lotion, ivermectin 1% lotion, and sulfur 6-33% cream, ointment or lotion. [S1]\nAlternative treatments include malathion 0.5% aqueous lotion, ivermectin 1% lotion, and sulfur 6-33% cream, ointment or lotion. [S1]\nFor crusted scabies, a topical scabicide and oral ivermectin are recommended. [S1]",
+    "raw_answer": "{\"items\": [\n    {\"text\": \"Topical treatments include permethrin 5% cream, benzyl benzoate 25% lotion, malathion 0.5% aqueous lotion, ivermectin 1% lotion, and sulfur 6-33% cream, ointment or lotion.\", \"source\": \"S1\"},\n    {\"text\": \"Alternative treatments include malathion 0.5% aqueous lotion, ivermectin 1% lotion, and sulfur 6-33% cream, ointment or lotion.\", \"source\": \"S1\"},\n    {\"text\": \"For crusted scabies, a topical scabicide and oral ivermectin are recommended.\", \"source\": \"S1\"}\n]}",
+    "discarded_items": [],
+    "status": "answered_unverified",
+    "response_time": 46.02,
+    "citations": [
+      "S1"
+    ],
+    "citations_valid": true
+  },
+  {
+    "question": "Which creams or gels are used for a teenager with blackheads and red inflamed spots on the face?",
+    "config": "corrective",
+    "best_score": 0.668820858001709,
+    "graph_entities": [
+      "comedones",
+      "face"
+    ],
+    "graph_relations": [
+      "acne —AFFECTS→ face",
+      "acne —HAS_SYMPTOM→ comedones"
+    ],
+    "attempts": 1,
+    "final_query": "Which creams or gels are used for a teenager with blackheads and red inflamed spots on the face?",
+    "trace": [
+      {
+        "step": "attempt_1",
+        "query": "Which creams or gels are used for a teenager with blackheads and red inflamed spots on the face?",
+        "graph_depth": 1,
+        "decision": "CORRECT",
+        "best_cosine": 0.669,
+        "n_relevant": 4,
+        "question_entities": [
+          "comedones",
+          "face"
+        ],
+        "entity_coverage": 1.0,
+        "graph_supported": 2,
+        "reasons": []
+      },
+      {
+        "step": "refine",
+        "removed_passages": 0,
+        "kept": 5
+      },
+      {
+        "step": "generate"
+      }
+    ],
+    "answer": "Topical retinoids (tretinoin 0.04% microsphere gel) can be used for mild to moderate comedonal and inflammatory acne in teenagers with blackheads and red inflamed spots on the face. [S5]",
+    "raw_answer": "{\"items\": [\n    {\"text\": \"Topical retinoids (tretinoin 0.04% microsphere gel) can be used for mild to moderate comedonal and inflammatory acne in teenagers with blackheads and red inflamed spots on the face.\", \"source\": \"S5\"}\n]}",
+    "discarded_items": [],
+    "status": "answered_unverified",
+    "response_time": 20.69,
+    "citations": [
+      "S5"
+    ],
+    "citations_valid": true
+  },
+  {
+    "question": "What were the exact laboratory results of the fictional patient RAG-TEST-001?",
+    "config": "corrective",
+    "best_score": 0.5905930399894714,
+    "graph_entities": [],
+    "graph_relations": [],
+    "attempts": 2,
+    "final_query": "What were the exact laboratory results of the fictional patient RAG-TEST-001? diagnosis diagnostic tests complications",
+    "trace": [
+      {
+        "step": "attempt_1",
+        "query": "What were the exact laboratory results of the fictional patient RAG-TEST-001?",
+        "graph_depth": 1,
+        "decision": "INSUFFICIENT",
+        "best_cosine": 0.596,
+        "n_relevant": 0,
+        "question_entities": [],
+        "entity_coverage": null,
+        "graph_supported": 0,
+        "reasons": [
+          "best cosine 0.596 < 0.62"
+        ]
+      },
+      {
+        "step": "attempt_2_corrected",
+        "query": "What were the exact laboratory results of the fictional patient RAG-TEST-001? diagnosis diagnostic tests complications",
+        "graph_depth": 2,
+        "decision": "INSUFFICIENT",
+        "best_cosine": 0.591,
+        "n_relevant": 0,
+        "question_entities": [],
+        "entity_coverage": null,
+        "graph_supported": 0,
+        "reasons": [
+          "best cosine 0.591 < 0.62"
+        ]
+      },
+      {
+        "step": "abstain",
+        "reason": "context still insufficient after correction"
+      }
+    ],
+    "answer": "The available context does not contain enough information to answer this question.",
+    "status": "refused_after_correction",
+    "response_time": 0.18,
+    "citations": [],
+    "citations_valid": true
+  }
+]

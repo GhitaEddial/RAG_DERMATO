@@ -1,0 +1,1979 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d5" for="edge" attr.name="hedged_ratio" attr.type="double" />
+  <key id="d4" for="edge" attr.name="passage_ids" attr.type="string" />
+  <key id="d3" for="edge" attr.name="n_documents" attr.type="long" />
+  <key id="d2" for="edge" attr.name="n_evidence" attr.type="long" />
+  <key id="d1" for="edge" attr.name="relation" attr.type="string" />
+  <key id="d0" for="node" attr.name="entity_type" attr.type="string" />
+  <graph edgedefault="directed">
+    <node id="actinic keratosis">
+      <data key="d0">Disease</data>
+    </node>
+    <node id="photodynamic therapy">
+      <data key="d0">Treatment</data>
+    </node>
+    <node id="acne">
+      <data key="d0">Disease</data>
+    </node>
+    <node id="isotretinoin">
+      <data key="d0">Treatment</data>
+    </node>
+    <node id="basal cell carcinoma">
+      <data key="d0">Disease</data>
+    </node>
+    <node id="squamous cell carcinoma">
+      <data key="d0">Disease</data>
+    </node>
+    <node id="surgical excision">
+      <data key="d0">Treatment</data>
+    </node>
+    <node id="lichen sclerosus">
+      <data key="d0">Disease</data>
+    </node>
+    <node id="topical calcineurin inhibitors">
+      <data key="d0">Treatment</data>
+    </node>
+    <node id="oral antibiotics">
+      <data key="d0">Treatment</data>
+    </node>
+    <node id="urticaria">
+      <data key="d0">Disease</data>
+    </node>
+    <node id="antihistamines">
+      <data key="d0">Treatment</data>
+    </node>
+    <node id="cutaneous leishmaniasis">
+      <data key="d0">Disease</data>
+    </node>
+    <node id="topical retinoids">
+      <data key="d0">Treatment</data>
+    </node>
+    <node id="topical corticosteroids">
+      <data key="d0">Treatment</data>
+    </node>
+    <node id="topical antibiotics">
+      <data key="d0">Treatment</data>
+    </node>
+    <node id="cutaneous lymphoma">
+      <data key="d0">Disease</data>
+    </node>
+    <node id="phototherapy">
+      <data key="d0">Treatment</data>
+    </node>
+    <node id="azelaic acid">
+      <data key="d0">Treatment</data>
+    </node>
+    <node id="omalizumab">
+      <data key="d0">Treatment</data>
+    </node>
+    <node id="immune checkpoint inhibitors">
+      <data key="d0">Treatment</data>
+    </node>
+    <node id="metastasis">
+      <data key="d0">Complication</data>
+    </node>
+    <node id="laser therapy">
+      <data key="d0">Treatment</data>
+    </node>
+    <node id="warts">
+      <data key="d0">Disease</data>
+    </node>
+    <node id="imiquimod">
+      <data key="d0">Treatment</data>
+    </node>
+    <node id="wheals">
+      <data key="d0">Symptom</data>
+    </node>
+    <node id="methotrexate">
+      <data key="d0">Treatment</data>
+    </node>
+    <node id="ciclosporin">
+      <data key="d0">Treatment</data>
+    </node>
+    <node id="radiotherapy">
+      <data key="d0">Treatment</data>
+    </node>
+    <node id="trunk">
+      <data key="d0">AnatomicalLocation</data>
+    </node>
+    <node id="imaging">
+      <data key="d0">DiagnosticMethod</data>
+    </node>
+    <node id="pruritus">
+      <data key="d0">Symptom</data>
+    </node>
+    <node id="hormonal therapy">
+      <data key="d0">Treatment</data>
+    </node>
+    <node id="emollients">
+      <data key="d0">Treatment</data>
+    </node>
+    <node id="tinea">
+      <data key="d0">Disease</data>
+    </node>
+    <node id="lichen planus">
+      <data key="d0">Disease</data>
+    </node>
+    <node id="scarring">
+      <data key="d0">Complication</data>
+    </node>
+    <node id="vitiligo">
+      <data key="d0">Disease</data>
+    </node>
+    <node id="immunosuppression">
+      <data key="d0">RiskFactor</data>
+    </node>
+    <node id="intravenous immunoglobulin">
+      <data key="d0">Treatment</data>
+    </node>
+    <node id="systemic sclerosis">
+      <data key="d0">Disease</data>
+    </node>
+    <node id="sunscreen">
+      <data key="d0">Treatment</data>
+    </node>
+    <node id="uv exposure">
+      <data key="d0">RiskFactor</data>
+    </node>
+    <node id="il-23 inhibitors">
+      <data key="d0">Treatment</data>
+    </node>
+    <node id="acitretin">
+      <data key="d0">Treatment</data>
+    </node>
+    <node id="leg ulcer">
+      <data key="d0">Disease</data>
+    </node>
+    <node id="obesity">
+      <data key="d0">RiskFactor</data>
+    </node>
+    <node id="apremilast">
+      <data key="d0">Treatment</data>
+    </node>
+    <node id="hepatotoxicity">
+      <data key="d0">Complication</data>
+    </node>
+    <node id="pemphigus vulgaris">
+      <data key="d0">Disease</data>
+    </node>
+    <node id="direct immunofluorescence">
+      <data key="d0">DiagnosticMethod</data>
+    </node>
+    <node id="psoriasis">
+      <data key="d0">Disease</data>
+    </node>
+    <node id="mucous membranes">
+      <data key="d0">AnatomicalLocation</data>
+    </node>
+    <node id="systemic corticosteroids">
+      <data key="d0">Treatment</data>
+    </node>
+    <node id="clinical examination">
+      <data key="d0">DiagnosticMethod</data>
+    </node>
+    <node id="impetigo">
+      <data key="d0">Disease</data>
+    </node>
+    <node id="angioedema">
+      <data key="d0">Disease</data>
+    </node>
+    <node id="herpes zoster">
+      <data key="d0">Disease</data>
+    </node>
+    <node id="atopic dermatitis">
+      <data key="d0">Disease</data>
+    </node>
+    <node id="benzoyl peroxide">
+      <data key="d0">Treatment</data>
+    </node>
+    <node id="family history">
+      <data key="d0">RiskFactor</data>
+    </node>
+    <node id="depigmentation">
+      <data key="d0">Symptom</data>
+    </node>
+    <node id="extremities">
+      <data key="d0">AnatomicalLocation</data>
+    </node>
+    <node id="herpes simplex">
+      <data key="d0">Disease</data>
+    </node>
+    <node id="5-fluorouracil">
+      <data key="d0">Treatment</data>
+    </node>
+    <node id="microscopy">
+      <data key="d0">DiagnosticMethod</data>
+    </node>
+    <node id="diabetes mellitus">
+      <data key="d0">Disease</data>
+    </node>
+    <node id="dermatomyositis">
+      <data key="d0">Disease</data>
+    </node>
+    <node id="photodermatosis">
+      <data key="d0">Disease</data>
+    </node>
+    <node id="rosacea">
+      <data key="d0">Disease</data>
+    </node>
+    <node id="biologics">
+      <data key="d0">Treatment</data>
+    </node>
+    <node id="scabies">
+      <data key="d0">Disease</data>
+    </node>
+    <node id="pyoderma gangrenosum">
+      <data key="d0">Disease</data>
+    </node>
+    <node id="ivermectin">
+      <data key="d0">Treatment</data>
+    </node>
+    <node id="ulceration">
+      <data key="d0">Symptom</data>
+    </node>
+    <node id="tnf inhibitors">
+      <data key="d0">Treatment</data>
+    </node>
+    <node id="hair follicles">
+      <data key="d0">AnatomicalLocation</data>
+    </node>
+    <node id="jak inhibitors">
+      <data key="d0">Treatment</data>
+    </node>
+    <node id="plaque">
+      <data key="d0">Symptom</data>
+    </node>
+    <node id="pain">
+      <data key="d0">Symptom</data>
+    </node>
+    <node id="burning sensation">
+      <data key="d0">Symptom</data>
+    </node>
+    <node id="hands">
+      <data key="d0">AnatomicalLocation</data>
+    </node>
+    <node id="sunburn">
+      <data key="d0">RiskFactor</data>
+    </node>
+    <node id="scalp">
+      <data key="d0">AnatomicalLocation</data>
+    </node>
+    <node id="face">
+      <data key="d0">AnatomicalLocation</data>
+    </node>
+    <node id="dermis">
+      <data key="d0">AnatomicalLocation</data>
+    </node>
+    <node id="stevens-johnson syndrome">
+      <data key="d0">Disease</data>
+    </node>
+    <node id="skin atrophy">
+      <data key="d0">Complication</data>
+    </node>
+    <node id="teratogenicity">
+      <data key="d0">Complication</data>
+    </node>
+    <node id="secondary bacterial infection">
+      <data key="d0">Complication</data>
+    </node>
+    <node id="post-inflammatory hyperpigmentation">
+      <data key="d0">Complication</data>
+    </node>
+    <node id="epidermis">
+      <data key="d0">AnatomicalLocation</data>
+    </node>
+    <node id="hpv infection">
+      <data key="d0">RiskFactor</data>
+    </node>
+    <node id="skin biopsy">
+      <data key="d0">DiagnosticMethod</data>
+    </node>
+    <node id="botulinum toxin">
+      <data key="d0">Treatment</data>
+    </node>
+    <node id="vesicle">
+      <data key="d0">Symptom</data>
+    </node>
+    <node id="rituximab">
+      <data key="d0">Treatment</data>
+    </node>
+    <node id="cellulitis">
+      <data key="d0">Disease</data>
+    </node>
+    <node id="chronic pruritus">
+      <data key="d0">Disease</data>
+    </node>
+    <node id="contact dermatitis">
+      <data key="d0">Disease</data>
+    </node>
+    <node id="patch testing">
+      <data key="d0">DiagnosticMethod</data>
+    </node>
+    <node id="cryotherapy">
+      <data key="d0">Treatment</data>
+    </node>
+    <node id="erythema multiforme">
+      <data key="d0">Disease</data>
+    </node>
+    <node id="drug eruption">
+      <data key="d0">Disease</data>
+    </node>
+    <node id="epidermolysis bullosa">
+      <data key="d0">Disease</data>
+    </node>
+    <node id="pcr">
+      <data key="d0">DiagnosticMethod</data>
+    </node>
+    <node id="hiv infection">
+      <data key="d0">Disease</data>
+    </node>
+    <node id="candidiasis">
+      <data key="d0">Disease</data>
+    </node>
+    <node id="bullous pemphigoid">
+      <data key="d0">Disease</data>
+    </node>
+    <node id="androgenetic alopecia">
+      <data key="d0">Disease</data>
+    </node>
+    <node id="psychological distress">
+      <data key="d0">Complication</data>
+    </node>
+    <node id="infections">
+      <data key="d0">RiskFactor</data>
+    </node>
+    <node id="comedones">
+      <data key="d0">Symptom</data>
+    </node>
+    <node id="papule">
+      <data key="d0">Symptom</data>
+    </node>
+    <node id="metronidazole">
+      <data key="d0">Treatment</data>
+    </node>
+    <node id="dermoscopy">
+      <data key="d0">DiagnosticMethod</data>
+    </node>
+    <node id="contact sensitization">
+      <data key="d0">Complication</data>
+    </node>
+    <node id="sleep disturbance">
+      <data key="d0">Complication</data>
+    </node>
+    <node id="lichenification">
+      <data key="d0">Symptom</data>
+    </node>
+    <node id="inflammatory bowel disease">
+      <data key="d0">Disease</data>
+    </node>
+    <node id="lupus erythematosus">
+      <data key="d0">Disease</data>
+    </node>
+    <node id="nodules">
+      <data key="d0">Symptom</data>
+    </node>
+    <node id="dapsone">
+      <data key="d0">Treatment</data>
+    </node>
+    <node id="melanoma">
+      <data key="d0">Disease</data>
+    </node>
+    <node id="merkel cell carcinoma">
+      <data key="d0">Disease</data>
+    </node>
+    <node id="genital area">
+      <data key="d0">AnatomicalLocation</data>
+    </node>
+    <node id="erosions">
+      <data key="d0">Symptom</data>
+    </node>
+    <node id="fever">
+      <data key="d0">Symptom</data>
+    </node>
+    <node id="nails">
+      <data key="d0">AnatomicalLocation</data>
+    </node>
+    <node id="il-17 inhibitors">
+      <data key="d0">Treatment</data>
+    </node>
+    <node id="wet wrap therapy">
+      <data key="d0">Treatment</data>
+    </node>
+    <edge source="actinic keratosis" target="photodynamic therapy" id="TREATED_WITH">
+      <data key="d1">TREATED_WITH</data>
+      <data key="d2">24</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_photodynamic_therapy_guideline_2019_v4_sentence_0003|edf_photodynamic_therapy_guideline_2019_v4_sentence_0096|edf_photodynamic_therapy_guideline_2019_v4_sentence_0099|edf_photodynamic_therapy_guideline_2019_v4_sentence_0101|edf_photodynamic_therapy_guideline_2019_v4_sentence_0105|edf_photodynamic_therapy_guideline_2019_v4_sentence_0106|edf_photodynamic_therapy_guideline_2019_v4_sentence_0107|edf_photodynamic_therapy_guideline_2019_v4_sentence_0108|edf_photodynamic_therapy_guideline_2019_v4_sentence_0109|edf_photodynamic_therapy_guideline_2019_v4_sentence_0110|edf_photodynamic_therapy_guideline_2019_v4_sentence_0112|edf_photodynamic_therapy_guideline_2019_v4_sentence_0113|edf_photodynamic_therapy_guideline_2019_v4_sentence_0116|edf_photodynamic_therapy_guideline_2019_v4_sentence_0129|edf_photodynamic_therapy_guideline_2019_v4_sentence_0130|edf_photodynamic_therapy_guideline_2019_v4_sentence_0132|edf_photodynamic_therapy_guideline_2019_v4_sentence_0151|edf_photodynamic_therapy_guideline_2019_v4_sentence_0162</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="actinic keratosis" target="microscopy" id="DIAGNOSED_WITH">
+      <data key="d1">DIAGNOSED_WITH</data>
+      <data key="d2">2</data>
+      <data key="d3">2</data>
+      <data key="d4">edf_photodynamic_therapy_guideline_2019_v4_sentence_0133|edf_actinic_keratosis_eado_edf_eadv_uems_guideline_2023_v4_sentence_0024</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="actinic keratosis" target="dermoscopy" id="DIAGNOSED_WITH">
+      <data key="d1">DIAGNOSED_WITH</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_actinic_keratosis_eado_edf_eadv_uems_guideline_2023_v4_sentence_0024</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="actinic keratosis" target="imaging" id="DIAGNOSED_WITH">
+      <data key="d1">DIAGNOSED_WITH</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_photodynamic_therapy_guideline_2019_v4_sentence_0133</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="actinic keratosis" target="laser therapy" id="TREATED_WITH">
+      <data key="d1">TREATED_WITH</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_photodynamic_therapy_guideline_2019_v4_sentence_0113</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="photodynamic therapy" target="scarring" id="MAY_CAUSE">
+      <data key="d1">MAY_CAUSE</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_photodynamic_therapy_guideline_2019_v4_sentence_0082</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="acne" target="isotretinoin" id="TREATED_WITH">
+      <data key="d1">TREATED_WITH</data>
+      <data key="d2">19</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_acne_guideline_2025_v4_sentence_0056|edf_acne_guideline_2025_v4_sentence_0058|edf_acne_guideline_2025_v4_sentence_0060|edf_acne_guideline_2025_v4_sentence_0071|edf_acne_guideline_2025_v4_sentence_0073|edf_acne_guideline_2025_v4_sentence_0074|edf_acne_guideline_2025_v4_sentence_0075|edf_acne_guideline_2025_v4_sentence_0076|edf_acne_guideline_2025_v4_sentence_0079|edf_acne_guideline_2025_v4_sentence_0080|edf_acne_guideline_2025_v4_sentence_0082|edf_acne_guideline_2025_v4_sentence_0083|edf_acne_guideline_2025_v4_sentence_0085|edf_acne_guideline_2025_v4_sentence_0087|edf_acne_guideline_2025_v4_sentence_0102|edf_acne_guideline_2025_v4_sentence_0106|edf_acne_guideline_2025_v4_sentence_0139</data>
+      <data key="d5">0.05</data>
+    </edge>
+    <edge source="acne" target="oral antibiotics" id="TREATED_WITH">
+      <data key="d1">TREATED_WITH</data>
+      <data key="d2">14</data>
+      <data key="d3">3</data>
+      <data key="d4">bad_dermatology_handbook_2020_v4_sentence_0081|edf_acne_guideline_2025_v4_sentence_0009|edf_acne_guideline_2025_v4_sentence_0074|edf_acne_guideline_2025_v4_sentence_0075|edf_acne_guideline_2025_v4_sentence_0082|edf_acne_guideline_2025_v4_sentence_0083|edf_acne_guideline_2025_v4_sentence_0097|edf_acne_guideline_2025_v4_sentence_0098|edf_acne_guideline_2025_v4_sentence_0106|edf_acne_guideline_2025_v4_sentence_0113|edf_acne_guideline_2025_v4_sentence_0117|edf_acne_guideline_2025_v4_sentence_0133|edf_photodynamic_therapy_guideline_2019_v4_sentence_0138|edf_photodynamic_therapy_guideline_2019_v4_sentence_0139</data>
+      <data key="d5">0.07</data>
+    </edge>
+    <edge source="acne" target="topical retinoids" id="TREATED_WITH">
+      <data key="d1">TREATED_WITH</data>
+      <data key="d2">10</data>
+      <data key="d3">2</data>
+      <data key="d4">edf_acne_guideline_2025_v4_sentence_0058|edf_acne_guideline_2025_v4_sentence_0060|edf_acne_guideline_2025_v4_sentence_0061|edf_acne_guideline_2025_v4_sentence_0071|edf_acne_guideline_2025_v4_sentence_0073|edf_acne_guideline_2025_v4_sentence_0076|edf_acne_guideline_2025_v4_sentence_0079|edf_acne_guideline_2025_v4_sentence_0080|edf_acne_guideline_2025_v4_sentence_0132|edf_photodynamic_therapy_guideline_2019_v4_sentence_0138</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="acne" target="topical antibiotics" id="TREATED_WITH">
+      <data key="d1">TREATED_WITH</data>
+      <data key="d2">8</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_acne_guideline_2025_v4_sentence_0060|edf_acne_guideline_2025_v4_sentence_0073|edf_acne_guideline_2025_v4_sentence_0074|edf_acne_guideline_2025_v4_sentence_0075|edf_acne_guideline_2025_v4_sentence_0080|edf_acne_guideline_2025_v4_sentence_0082|edf_acne_guideline_2025_v4_sentence_0083|edf_acne_guideline_2025_v4_sentence_0097</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="acne" target="azelaic acid" id="TREATED_WITH">
+      <data key="d1">TREATED_WITH</data>
+      <data key="d2">8</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_acne_guideline_2025_v4_sentence_0058|edf_acne_guideline_2025_v4_sentence_0061|edf_acne_guideline_2025_v4_sentence_0071|edf_acne_guideline_2025_v4_sentence_0076|edf_acne_guideline_2025_v4_sentence_0079|edf_acne_guideline_2025_v4_sentence_0132</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="acne" target="photodynamic therapy" id="TREATED_WITH">
+      <data key="d1">TREATED_WITH</data>
+      <data key="d2">7</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_photodynamic_therapy_guideline_2019_v4_sentence_0064|edf_photodynamic_therapy_guideline_2019_v4_sentence_0097|edf_photodynamic_therapy_guideline_2019_v4_sentence_0100|edf_photodynamic_therapy_guideline_2019_v4_sentence_0137|edf_photodynamic_therapy_guideline_2019_v4_sentence_0138|edf_photodynamic_therapy_guideline_2019_v4_sentence_0139</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="acne" target="hormonal therapy" id="TREATED_WITH">
+      <data key="d1">TREATED_WITH</data>
+      <data key="d2">4</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_acne_guideline_2025_v4_sentence_0010|edf_acne_guideline_2025_v4_sentence_0068|edf_acne_guideline_2025_v4_sentence_0125|edf_acne_guideline_2025_v4_sentence_0127</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="acne" target="benzoyl peroxide" id="TREATED_WITH">
+      <data key="d1">TREATED_WITH</data>
+      <data key="d2">2</data>
+      <data key="d3">2</data>
+      <data key="d4">bad_dermatology_handbook_2020_v4_sentence_0054|edf_acne_guideline_2025_v4_sentence_0094</data>
+      <data key="d5">0.5</data>
+    </edge>
+    <edge source="acne" target="family history" id="HAS_RISK_FACTOR">
+      <data key="d1">HAS_RISK_FACTOR</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_acne_guideline_2025_v4_sentence_0033</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="acne" target="scarring" id="MAY_CAUSE">
+      <data key="d1">MAY_CAUSE</data>
+      <data key="d2">2</data>
+      <data key="d3">2</data>
+      <data key="d4">bad_dermatology_handbook_2020_v4_sentence_0055|edf_acne_guideline_2025_v4_sentence_0018</data>
+      <data key="d5">0.5</data>
+    </edge>
+    <edge source="acne" target="face" id="AFFECTS">
+      <data key="d1">AFFECTS</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_acne_guideline_2025_v4_sentence_0013</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="acne" target="infections" id="HAS_RISK_FACTOR">
+      <data key="d1">HAS_RISK_FACTOR</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_acne_guideline_2025_v4_sentence_0115</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="acne" target="comedones" id="HAS_SYMPTOM">
+      <data key="d1">HAS_SYMPTOM</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_acne_guideline_2025_v4_sentence_0016</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="acne" target="papule" id="HAS_SYMPTOM">
+      <data key="d1">HAS_SYMPTOM</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_acne_guideline_2025_v4_sentence_0016</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="acne" target="post-inflammatory hyperpigmentation" id="MAY_CAUSE">
+      <data key="d1">MAY_CAUSE</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">bad_dermatology_handbook_2020_v4_sentence_0055</data>
+      <data key="d5">1.0</data>
+    </edge>
+    <edge source="acne" target="metronidazole" id="TREATED_WITH">
+      <data key="d1">TREATED_WITH</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">bad_dermatology_handbook_2020_v4_sentence_0081</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="acne" target="trunk" id="AFFECTS">
+      <data key="d1">AFFECTS</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_acne_guideline_2025_v4_sentence_0011</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="isotretinoin" target="psychological distress" id="MAY_CAUSE">
+      <data key="d1">MAY_CAUSE</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_acne_guideline_2025_v4_sentence_0111</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="basal cell carcinoma" target="photodynamic therapy" id="TREATED_WITH">
+      <data key="d1">TREATED_WITH</data>
+      <data key="d2">16</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_photodynamic_therapy_guideline_2019_v4_sentence_0003|edf_photodynamic_therapy_guideline_2019_v4_sentence_0048|edf_photodynamic_therapy_guideline_2019_v4_sentence_0049|edf_photodynamic_therapy_guideline_2019_v4_sentence_0051|edf_photodynamic_therapy_guideline_2019_v4_sentence_0052|edf_photodynamic_therapy_guideline_2019_v4_sentence_0122|edf_photodynamic_therapy_guideline_2019_v4_sentence_0125|edf_photodynamic_therapy_guideline_2019_v4_sentence_0126|edf_photodynamic_therapy_guideline_2019_v4_sentence_0127|edf_photodynamic_therapy_guideline_2019_v4_sentence_0128|edf_photodynamic_therapy_guideline_2019_v4_sentence_0163</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="basal cell carcinoma" target="laser therapy" id="TREATED_WITH">
+      <data key="d1">TREATED_WITH</data>
+      <data key="d2">6</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_photodynamic_therapy_guideline_2019_v4_sentence_0048|edf_photodynamic_therapy_guideline_2019_v4_sentence_0049|edf_photodynamic_therapy_guideline_2019_v4_sentence_0054|edf_photodynamic_therapy_guideline_2019_v4_sentence_0125|edf_photodynamic_therapy_guideline_2019_v4_sentence_0126</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="basal cell carcinoma" target="imiquimod" id="TREATED_WITH">
+      <data key="d1">TREATED_WITH</data>
+      <data key="d2">6</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_photodynamic_therapy_guideline_2019_v4_sentence_0122|edf_photodynamic_therapy_guideline_2019_v4_sentence_0127|edf_photodynamic_therapy_guideline_2019_v4_sentence_0163</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="basal cell carcinoma" target="surgical excision" id="TREATED_WITH">
+      <data key="d1">TREATED_WITH</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_photodynamic_therapy_guideline_2019_v4_sentence_0101|edf_photodynamic_therapy_guideline_2019_v4_sentence_0123|edf_photodynamic_therapy_guideline_2019_v4_sentence_0163</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="basal cell carcinoma" target="5-fluorouracil" id="TREATED_WITH">
+      <data key="d1">TREATED_WITH</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_photodynamic_therapy_guideline_2019_v4_sentence_0124|edf_photodynamic_therapy_guideline_2019_v4_sentence_0163</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="basal cell carcinoma" target="clinical examination" id="DIAGNOSED_WITH">
+      <data key="d1">DIAGNOSED_WITH</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_actinic_keratosis_eado_edf_eadv_uems_guideline_2023_v4_sentence_0020</data>
+      <data key="d5">1.0</data>
+    </edge>
+    <edge source="squamous cell carcinoma" target="surgical excision" id="TREATED_WITH">
+      <data key="d1">TREATED_WITH</data>
+      <data key="d2">15</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_squamous_cell_carcinoma_eado_guideline_part_ii_treatment_2026_v4_sentence_0005|edf_squamous_cell_carcinoma_eado_guideline_part_ii_treatment_2026_v4_sentence_0006|edf_squamous_cell_carcinoma_eado_guideline_part_ii_treatment_2026_v4_sentence_0010|edf_squamous_cell_carcinoma_eado_guideline_part_ii_treatment_2026_v4_sentence_0013|edf_squamous_cell_carcinoma_eado_guideline_part_ii_treatment_2026_v4_sentence_0014|edf_squamous_cell_carcinoma_eado_guideline_part_ii_treatment_2026_v4_sentence_0026|edf_squamous_cell_carcinoma_eado_guideline_part_ii_treatment_2026_v4_sentence_0027|edf_squamous_cell_carcinoma_eado_guideline_part_ii_treatment_2026_v4_sentence_0028|edf_squamous_cell_carcinoma_eado_guideline_part_ii_treatment_2026_v4_sentence_0031|edf_squamous_cell_carcinoma_eado_guideline_part_ii_treatment_2026_v4_sentence_0058|edf_squamous_cell_carcinoma_eado_guideline_part_ii_treatment_2026_v4_sentence_0078|edf_squamous_cell_carcinoma_eado_guideline_part_ii_treatment_2026_v4_sentence_0079|edf_squamous_cell_carcinoma_eado_guideline_part_ii_treatment_2026_v4_sentence_0098</data>
+      <data key="d5">0.07</data>
+    </edge>
+    <edge source="squamous cell carcinoma" target="immune checkpoint inhibitors" id="TREATED_WITH">
+      <data key="d1">TREATED_WITH</data>
+      <data key="d2">7</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_squamous_cell_carcinoma_eado_guideline_part_ii_treatment_2026_v4_sentence_0005|edf_squamous_cell_carcinoma_eado_guideline_part_ii_treatment_2026_v4_sentence_0006|edf_squamous_cell_carcinoma_eado_guideline_part_ii_treatment_2026_v4_sentence_0007|edf_squamous_cell_carcinoma_eado_guideline_part_ii_treatment_2026_v4_sentence_0011|edf_squamous_cell_carcinoma_eado_guideline_part_ii_treatment_2026_v4_sentence_0021|edf_squamous_cell_carcinoma_eado_guideline_part_ii_treatment_2026_v4_sentence_0046|edf_squamous_cell_carcinoma_eado_guideline_part_ii_treatment_2026_v4_sentence_0052</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="squamous cell carcinoma" target="metastasis" id="MAY_CAUSE">
+      <data key="d1">MAY_CAUSE</data>
+      <data key="d2">7</data>
+      <data key="d3">3</data>
+      <data key="d4">edf_actinic_keratosis_eado_edf_eadv_uems_guideline_2023_v4_sentence_0077|edf_squamous_cell_carcinoma_eado_guideline_part_i_epidemiology_diagnostics_and_preve_2026_v4_sentence_0006|edf_squamous_cell_carcinoma_eado_guideline_part_i_epidemiology_diagnostics_and_preve_2026_v4_sentence_0023|edf_squamous_cell_carcinoma_eado_guideline_part_i_epidemiology_diagnostics_and_preve_2026_v4_sentence_0041|edf_squamous_cell_carcinoma_eado_guideline_part_ii_treatment_2026_v4_sentence_0092|edf_squamous_cell_carcinoma_eado_guideline_part_ii_treatment_2026_v4_sentence_0097</data>
+      <data key="d5">0.29</data>
+    </edge>
+    <edge source="squamous cell carcinoma" target="photodynamic therapy" id="TREATED_WITH">
+      <data key="d1">TREATED_WITH</data>
+      <data key="d2">5</data>
+      <data key="d3">3</data>
+      <data key="d4">edf_photodynamic_therapy_guideline_2019_v4_sentence_0003|edf_photodynamic_therapy_guideline_2019_v4_sentence_0131|edf_photodynamic_therapy_guideline_2019_v4_sentence_0132|edf_actinic_keratosis_eado_edf_eadv_uems_guideline_2023_v4_sentence_0005|edf_squamous_cell_carcinoma_eado_guideline_part_ii_treatment_2026_v4_sentence_0072</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="squamous cell carcinoma" target="radiotherapy" id="TREATED_WITH">
+      <data key="d1">TREATED_WITH</data>
+      <data key="d2">5</data>
+      <data key="d3">2</data>
+      <data key="d4">edf_squamous_cell_carcinoma_eado_guideline_part_i_epidemiology_diagnostics_and_preve_2026_v4_sentence_0053|edf_squamous_cell_carcinoma_eado_guideline_part_i_epidemiology_diagnostics_and_preve_2026_v4_sentence_0063|edf_squamous_cell_carcinoma_eado_guideline_part_ii_treatment_2026_v4_sentence_0005|edf_squamous_cell_carcinoma_eado_guideline_part_ii_treatment_2026_v4_sentence_0007|edf_squamous_cell_carcinoma_eado_guideline_part_ii_treatment_2026_v4_sentence_0058</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="squamous cell carcinoma" target="imaging" id="DIAGNOSED_WITH">
+      <data key="d1">DIAGNOSED_WITH</data>
+      <data key="d2">4</data>
+      <data key="d3">2</data>
+      <data key="d4">edf_squamous_cell_carcinoma_eado_guideline_part_i_epidemiology_diagnostics_and_preve_2026_v4_sentence_0005|edf_squamous_cell_carcinoma_eado_guideline_part_i_epidemiology_diagnostics_and_preve_2026_v4_sentence_0006|edf_squamous_cell_carcinoma_eado_guideline_part_i_epidemiology_diagnostics_and_preve_2026_v4_sentence_0064|edf_squamous_cell_carcinoma_eado_guideline_part_ii_treatment_2026_v4_sentence_0096</data>
+      <data key="d5">0.25</data>
+    </edge>
+    <edge source="squamous cell carcinoma" target="immunosuppression" id="HAS_RISK_FACTOR">
+      <data key="d1">HAS_RISK_FACTOR</data>
+      <data key="d2">3</data>
+      <data key="d3">2</data>
+      <data key="d4">edf_squamous_cell_carcinoma_eado_guideline_part_i_epidemiology_diagnostics_and_preve_2026_v4_sentence_0023|edf_squamous_cell_carcinoma_eado_guideline_part_ii_treatment_2026_v4_sentence_0077|edf_squamous_cell_carcinoma_eado_guideline_part_ii_treatment_2026_v4_sentence_0088</data>
+      <data key="d5">0.67</data>
+    </edge>
+    <edge source="squamous cell carcinoma" target="imiquimod" id="TREATED_WITH">
+      <data key="d1">TREATED_WITH</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_actinic_keratosis_eado_edf_eadv_uems_guideline_2023_v4_sentence_0054|edf_actinic_keratosis_eado_edf_eadv_uems_guideline_2023_v4_sentence_0069</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="squamous cell carcinoma" target="sunscreen" id="TREATED_WITH">
+      <data key="d1">TREATED_WITH</data>
+      <data key="d2">3</data>
+      <data key="d3">2</data>
+      <data key="d4">edf_actinic_keratosis_eado_edf_eadv_uems_guideline_2023_v4_sentence_0069|edf_squamous_cell_carcinoma_eado_guideline_part_i_epidemiology_diagnostics_and_preve_2026_v4_sentence_0070|edf_squamous_cell_carcinoma_eado_guideline_part_i_epidemiology_diagnostics_and_preve_2026_v4_sentence_0075</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="squamous cell carcinoma" target="acitretin" id="TREATED_WITH">
+      <data key="d1">TREATED_WITH</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_squamous_cell_carcinoma_eado_guideline_part_i_epidemiology_diagnostics_and_preve_2026_v4_sentence_0073|edf_squamous_cell_carcinoma_eado_guideline_part_i_epidemiology_diagnostics_and_preve_2026_v4_sentence_0081</data>
+      <data key="d5">0.5</data>
+    </edge>
+    <edge source="squamous cell carcinoma" target="scarring" id="MAY_CAUSE">
+      <data key="d1">MAY_CAUSE</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_squamous_cell_carcinoma_eado_guideline_part_i_epidemiology_diagnostics_and_preve_2026_v4_sentence_0023|edf_squamous_cell_carcinoma_eado_guideline_part_i_epidemiology_diagnostics_and_preve_2026_v4_sentence_0024</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="squamous cell carcinoma" target="clinical examination" id="DIAGNOSED_WITH">
+      <data key="d1">DIAGNOSED_WITH</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_squamous_cell_carcinoma_eado_guideline_part_i_epidemiology_diagnostics_and_preve_2026_v4_sentence_0054|edf_squamous_cell_carcinoma_eado_guideline_part_i_epidemiology_diagnostics_and_preve_2026_v4_sentence_0064</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="squamous cell carcinoma" target="scalp" id="AFFECTS">
+      <data key="d1">AFFECTS</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_squamous_cell_carcinoma_eado_guideline_part_ii_treatment_2026_v4_sentence_0033</data>
+      <data key="d5">1.0</data>
+    </edge>
+    <edge source="squamous cell carcinoma" target="face" id="AFFECTS">
+      <data key="d1">AFFECTS</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_squamous_cell_carcinoma_eado_guideline_part_ii_treatment_2026_v4_sentence_0033</data>
+      <data key="d5">1.0</data>
+    </edge>
+    <edge source="squamous cell carcinoma" target="isotretinoin" id="TREATED_WITH">
+      <data key="d1">TREATED_WITH</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_squamous_cell_carcinoma_eado_guideline_part_i_epidemiology_diagnostics_and_preve_2026_v4_sentence_0073</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="squamous cell carcinoma" target="5-fluorouracil" id="TREATED_WITH">
+      <data key="d1">TREATED_WITH</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_squamous_cell_carcinoma_eado_guideline_part_i_epidemiology_diagnostics_and_preve_2026_v4_sentence_0074</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="squamous cell carcinoma" target="teratogenicity" id="MAY_CAUSE">
+      <data key="d1">MAY_CAUSE</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_squamous_cell_carcinoma_eado_guideline_part_i_epidemiology_diagnostics_and_preve_2026_v4_sentence_0076</data>
+      <data key="d5">1.0</data>
+    </edge>
+    <edge source="squamous cell carcinoma" target="hpv infection" id="HAS_RISK_FACTOR">
+      <data key="d1">HAS_RISK_FACTOR</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_actinic_keratosis_eado_edf_eadv_uems_guideline_2023_v4_sentence_0016</data>
+      <data key="d5">1.0</data>
+    </edge>
+    <edge source="squamous cell carcinoma" target="skin biopsy" id="DIAGNOSED_WITH">
+      <data key="d1">DIAGNOSED_WITH</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_squamous_cell_carcinoma_eado_guideline_part_i_epidemiology_diagnostics_and_preve_2026_v4_sentence_0037</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="squamous cell carcinoma" target="lichen sclerosus" id="ASSOCIATED_WITH">
+      <data key="d1">ASSOCIATED_WITH</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_lichen_sclerosus_guideline_2023_v4_sentence_0244</data>
+      <data key="d5">1.0</data>
+    </edge>
+    <edge source="surgical excision" target="metastasis" id="MAY_CAUSE">
+      <data key="d1">MAY_CAUSE</data>
+      <data key="d2">2</data>
+      <data key="d3">2</data>
+      <data key="d4">edf_squamous_cell_carcinoma_eado_guideline_part_i_epidemiology_diagnostics_and_preve_2026_v4_sentence_0063|edf_squamous_cell_carcinoma_eado_guideline_part_ii_treatment_2026_v4_sentence_0029</data>
+      <data key="d5">1.0</data>
+    </edge>
+    <edge source="surgical excision" target="scarring" id="MAY_CAUSE">
+      <data key="d1">MAY_CAUSE</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">bad_dermatology_handbook_2020_v4_sentence_0077</data>
+      <data key="d5">1.0</data>
+    </edge>
+    <edge source="lichen sclerosus" target="topical calcineurin inhibitors" id="TREATED_WITH">
+      <data key="d1">TREATED_WITH</data>
+      <data key="d2">14</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_lichen_sclerosus_guideline_2023_v4_sentence_0093|edf_lichen_sclerosus_guideline_2023_v4_sentence_0094|edf_lichen_sclerosus_guideline_2023_v4_sentence_0101|edf_lichen_sclerosus_guideline_2023_v4_sentence_0283_part00|edf_lichen_sclerosus_guideline_2023_v4_sentence_0283_part01|edf_lichen_sclerosus_guideline_2023_v4_sentence_0284_part00|edf_lichen_sclerosus_guideline_2023_v4_sentence_0284_part01|edf_lichen_sclerosus_guideline_2023_v4_sentence_0285_part01|edf_lichen_sclerosus_guideline_2023_v4_sentence_0286_part00|edf_lichen_sclerosus_guideline_2023_v4_sentence_0286_part01|edf_lichen_sclerosus_guideline_2023_v4_sentence_0287</data>
+      <data key="d5">0.07</data>
+    </edge>
+    <edge source="lichen sclerosus" target="topical corticosteroids" id="TREATED_WITH">
+      <data key="d1">TREATED_WITH</data>
+      <data key="d2">9</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_lichen_sclerosus_guideline_2023_v4_sentence_0011|edf_lichen_sclerosus_guideline_2023_v4_sentence_0013|edf_lichen_sclerosus_guideline_2023_v4_sentence_0014|edf_lichen_sclerosus_guideline_2023_v4_sentence_0015|edf_lichen_sclerosus_guideline_2023_v4_sentence_0016|edf_lichen_sclerosus_guideline_2023_v4_sentence_0077|edf_lichen_sclerosus_guideline_2023_v4_sentence_0080|edf_lichen_sclerosus_guideline_2023_v4_sentence_0093|edf_lichen_sclerosus_guideline_2023_v4_sentence_0288_part00</data>
+      <data key="d5">0.89</data>
+    </edge>
+    <edge source="lichen sclerosus" target="methotrexate" id="TREATED_WITH">
+      <data key="d1">TREATED_WITH</data>
+      <data key="d2">5</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_lichen_sclerosus_guideline_2023_v4_sentence_0016|edf_lichen_sclerosus_guideline_2023_v4_sentence_0304_part01|edf_lichen_sclerosus_guideline_2023_v4_sentence_0305_part00</data>
+      <data key="d5">0.2</data>
+    </edge>
+    <edge source="lichen sclerosus" target="laser therapy" id="TREATED_WITH">
+      <data key="d1">TREATED_WITH</data>
+      <data key="d2">4</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_lichen_sclerosus_guideline_2023_v4_sentence_0139|edf_lichen_sclerosus_guideline_2023_v4_sentence_0140|edf_lichen_sclerosus_guideline_2023_v4_sentence_0302|edf_lichen_sclerosus_guideline_2023_v4_sentence_0303_part01</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="lichen sclerosus" target="emollients" id="TREATED_WITH">
+      <data key="d1">TREATED_WITH</data>
+      <data key="d2">4</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_lichen_sclerosus_guideline_2023_v4_sentence_0014|edf_lichen_sclerosus_guideline_2023_v4_sentence_0015|edf_lichen_sclerosus_guideline_2023_v4_sentence_0016|edf_lichen_sclerosus_guideline_2023_v4_sentence_0077</data>
+      <data key="d5">1.0</data>
+    </edge>
+    <edge source="lichen sclerosus" target="photodynamic therapy" id="TREATED_WITH">
+      <data key="d1">TREATED_WITH</data>
+      <data key="d2">3</data>
+      <data key="d3">2</data>
+      <data key="d4">edf_lichen_sclerosus_guideline_2023_v4_sentence_0136|edf_lichen_sclerosus_guideline_2023_v4_sentence_0301_part01|edf_photodynamic_therapy_guideline_2019_v4_sentence_0083</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="lichen sclerosus" target="pruritus" id="HAS_SYMPTOM">
+      <data key="d1">HAS_SYMPTOM</data>
+      <data key="d2">2</data>
+      <data key="d3">2</data>
+      <data key="d4">edf_lichen_sclerosus_guideline_2023_v4_sentence_0017|edf_photodynamic_therapy_guideline_2019_v4_sentence_0083</data>
+      <data key="d5">0.5</data>
+    </edge>
+    <edge source="lichen sclerosus" target="topical retinoids" id="TREATED_WITH">
+      <data key="d1">TREATED_WITH</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_lichen_sclerosus_guideline_2023_v4_sentence_0288_part01|edf_lichen_sclerosus_guideline_2023_v4_sentence_0289_part00</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="lichen sclerosus" target="mucous membranes" id="AFFECTS">
+      <data key="d1">AFFECTS</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_lichen_sclerosus_guideline_2023_v4_sentence_0257_part00|edf_lichen_sclerosus_guideline_2023_v4_sentence_0257_part01</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="lichen sclerosus" target="systemic corticosteroids" id="TREATED_WITH">
+      <data key="d1">TREATED_WITH</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_lichen_sclerosus_guideline_2023_v4_sentence_0082|edf_lichen_sclerosus_guideline_2023_v4_sentence_0305_part00</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="lichen sclerosus" target="phototherapy" id="TREATED_WITH">
+      <data key="d1">TREATED_WITH</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_lichen_sclerosus_guideline_2023_v4_sentence_0300_part00</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="lichen sclerosus" target="acitretin" id="TREATED_WITH">
+      <data key="d1">TREATED_WITH</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_lichen_sclerosus_guideline_2023_v4_sentence_0013|edf_lichen_sclerosus_guideline_2023_v4_sentence_0304_part01</data>
+      <data key="d5">0.5</data>
+    </edge>
+    <edge source="lichen sclerosus" target="systemic sclerosis" id="ASSOCIATED_WITH">
+      <data key="d1">ASSOCIATED_WITH</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_lichen_sclerosus_guideline_2023_v4_sentence_0257_part01|edf_lichen_sclerosus_guideline_2023_v4_sentence_0258</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="lichen sclerosus" target="tnf inhibitors" id="TREATED_WITH">
+      <data key="d1">TREATED_WITH</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_lichen_sclerosus_guideline_2023_v4_sentence_0306_part00</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="lichen sclerosus" target="il-17 inhibitors" id="TREATED_WITH">
+      <data key="d1">TREATED_WITH</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_lichen_sclerosus_guideline_2023_v4_sentence_0305_part01</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="lichen sclerosus" target="genital area" id="AFFECTS">
+      <data key="d1">AFFECTS</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_lichen_sclerosus_guideline_2023_v4_sentence_0017</data>
+      <data key="d5">1.0</data>
+    </edge>
+    <edge source="lichen sclerosus" target="scalp" id="AFFECTS">
+      <data key="d1">AFFECTS</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_lichen_sclerosus_guideline_2023_v4_sentence_0043</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="lichen sclerosus" target="diabetes mellitus" id="ASSOCIATED_WITH">
+      <data key="d1">ASSOCIATED_WITH</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_lichen_sclerosus_guideline_2023_v4_sentence_0251_part01</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="lichen sclerosus" target="psoriasis" id="ASSOCIATED_WITH">
+      <data key="d1">ASSOCIATED_WITH</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_lichen_sclerosus_guideline_2023_v4_sentence_0250_part01</data>
+      <data key="d5">1.0</data>
+    </edge>
+    <edge source="lichen sclerosus" target="microscopy" id="DIAGNOSED_WITH">
+      <data key="d1">DIAGNOSED_WITH</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_lichen_sclerosus_guideline_2023_v4_sentence_0052</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="lichen sclerosus" target="pain" id="HAS_SYMPTOM">
+      <data key="d1">HAS_SYMPTOM</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_lichen_sclerosus_guideline_2023_v4_sentence_0194</data>
+      <data key="d5">1.0</data>
+    </edge>
+    <edge source="lichen sclerosus" target="cryotherapy" id="TREATED_WITH">
+      <data key="d1">TREATED_WITH</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_lichen_sclerosus_guideline_2023_v4_sentence_0149</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="topical calcineurin inhibitors" target="skin atrophy" id="MAY_CAUSE">
+      <data key="d1">MAY_CAUSE</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_lichen_sclerosus_guideline_2023_v4_sentence_0095</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="oral antibiotics" target="hepatotoxicity" id="MAY_CAUSE">
+      <data key="d1">MAY_CAUSE</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_hidradenitis_suppurativa_guideline_2014_v4_sentence_0044</data>
+      <data key="d5">1.0</data>
+    </edge>
+    <edge source="oral antibiotics" target="post-inflammatory hyperpigmentation" id="MAY_CAUSE">
+      <data key="d1">MAY_CAUSE</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">bad_dermatology_handbook_2020_v4_sentence_0055</data>
+      <data key="d5">1.0</data>
+    </edge>
+    <edge source="urticaria" target="antihistamines" id="TREATED_WITH">
+      <data key="d1">TREATED_WITH</data>
+      <data key="d2">12</data>
+      <data key="d3">2</data>
+      <data key="d4">edf_pruritus_guideline_2019_v4_sentence_0070|edf_pruritus_guideline_2019_v4_sentence_0073|edf_pruritus_guideline_2019_v4_sentence_0126|edf_pruritus_guideline_2019_v4_sentence_0127|edf_urticaria_chronic_inducible_urticarias_consensus_panel_recommendations_2016_v4_sentence_0040|edf_urticaria_chronic_inducible_urticarias_consensus_panel_recommendations_2016_v4_sentence_0041|edf_urticaria_chronic_inducible_urticarias_consensus_panel_recommendations_2016_v4_sentence_0043_part00|edf_urticaria_chronic_inducible_urticarias_consensus_panel_recommendations_2016_v4_sentence_0049|edf_urticaria_chronic_inducible_urticarias_consensus_panel_recommendations_2016_v4_sentence_0051|edf_urticaria_chronic_inducible_urticarias_consensus_panel_recommendations_2016_v4_sentence_0055_part00|edf_urticaria_chronic_inducible_urticarias_consensus_panel_recommendations_2016_v4_sentence_0057_part00|edf_urticaria_chronic_inducible_urticarias_consensus_panel_recommendations_2016_v4_sentence_0057_part01</data>
+      <data key="d5">0.08</data>
+    </edge>
+    <edge source="urticaria" target="omalizumab" id="TREATED_WITH">
+      <data key="d1">TREATED_WITH</data>
+      <data key="d2">7</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_urticaria_chronic_inducible_urticarias_consensus_panel_recommendations_2016_v4_sentence_0040|edf_urticaria_chronic_inducible_urticarias_consensus_panel_recommendations_2016_v4_sentence_0041|edf_urticaria_chronic_inducible_urticarias_consensus_panel_recommendations_2016_v4_sentence_0053|edf_urticaria_chronic_inducible_urticarias_consensus_panel_recommendations_2016_v4_sentence_0056</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="urticaria" target="wheals" id="HAS_SYMPTOM">
+      <data key="d1">HAS_SYMPTOM</data>
+      <data key="d2">6</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_urticaria_chronic_inducible_urticarias_consensus_panel_recommendations_2016_v4_sentence_0000|edf_urticaria_chronic_inducible_urticarias_consensus_panel_recommendations_2016_v4_sentence_0001|edf_urticaria_chronic_inducible_urticarias_consensus_panel_recommendations_2016_v4_sentence_0005|edf_urticaria_chronic_inducible_urticarias_consensus_panel_recommendations_2016_v4_sentence_0006|edf_urticaria_chronic_inducible_urticarias_consensus_panel_recommendations_2016_v4_sentence_0010|edf_urticaria_chronic_inducible_urticarias_consensus_panel_recommendations_2016_v4_sentence_0042</data>
+      <data key="d5">0.17</data>
+    </edge>
+    <edge source="urticaria" target="ciclosporin" id="TREATED_WITH">
+      <data key="d1">TREATED_WITH</data>
+      <data key="d2">5</data>
+      <data key="d3">2</data>
+      <data key="d4">edf_pruritus_guideline_2019_v4_sentence_0093|edf_pruritus_guideline_2019_v4_sentence_0094|edf_urticaria_chronic_inducible_urticarias_consensus_panel_recommendations_2016_v4_sentence_0040|edf_urticaria_chronic_inducible_urticarias_consensus_panel_recommendations_2016_v4_sentence_0044_part01|edf_urticaria_chronic_inducible_urticarias_consensus_panel_recommendations_2016_v4_sentence_0045</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="urticaria" target="trunk" id="AFFECTS">
+      <data key="d1">AFFECTS</data>
+      <data key="d2">4</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_urticaria_chronic_inducible_urticarias_consensus_panel_recommendations_2016_v4_sentence_0059|edf_urticaria_chronic_inducible_urticarias_consensus_panel_recommendations_2016_v4_sentence_0060|edf_urticaria_chronic_inducible_urticarias_consensus_panel_recommendations_2016_v4_sentence_0062|edf_urticaria_chronic_inducible_urticarias_consensus_panel_recommendations_2016_v4_sentence_0063</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="urticaria" target="pruritus" id="HAS_SYMPTOM">
+      <data key="d1">HAS_SYMPTOM</data>
+      <data key="d2">4</data>
+      <data key="d3">2</data>
+      <data key="d4">edf_pruritus_guideline_2019_v4_sentence_0012|edf_pruritus_guideline_2019_v4_sentence_0040|edf_urticaria_chronic_inducible_urticarias_consensus_panel_recommendations_2016_v4_sentence_0000|edf_urticaria_chronic_inducible_urticarias_consensus_panel_recommendations_2016_v4_sentence_0010</data>
+      <data key="d5">0.25</data>
+    </edge>
+    <edge source="urticaria" target="intravenous immunoglobulin" id="TREATED_WITH">
+      <data key="d1">TREATED_WITH</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_urticaria_chronic_inducible_urticarias_consensus_panel_recommendations_2016_v4_sentence_0050|edf_urticaria_chronic_inducible_urticarias_consensus_panel_recommendations_2016_v4_sentence_0052_part00</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="urticaria" target="phototherapy" id="TREATED_WITH">
+      <data key="d1">TREATED_WITH</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_urticaria_chronic_inducible_urticarias_consensus_panel_recommendations_2016_v4_sentence_0050|edf_urticaria_chronic_inducible_urticarias_consensus_panel_recommendations_2016_v4_sentence_0057_part01</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="urticaria" target="systemic corticosteroids" id="TREATED_WITH">
+      <data key="d1">TREATED_WITH</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_urticaria_chronic_inducible_urticarias_consensus_panel_recommendations_2016_v4_sentence_0040</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="urticaria" target="dermis" id="AFFECTS">
+      <data key="d1">AFFECTS</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">bad_dermatology_handbook_2020_v4_sentence_0029</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="urticaria" target="epidermis" id="AFFECTS">
+      <data key="d1">AFFECTS</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">bad_dermatology_handbook_2020_v4_sentence_0029</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="urticaria" target="burning sensation" id="HAS_SYMPTOM">
+      <data key="d1">HAS_SYMPTOM</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_urticaria_chronic_inducible_urticarias_consensus_panel_recommendations_2016_v4_sentence_0010</data>
+      <data key="d5">1.0</data>
+    </edge>
+    <edge source="urticaria" target="botulinum toxin" id="TREATED_WITH">
+      <data key="d1">TREATED_WITH</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_urticaria_chronic_inducible_urticarias_consensus_panel_recommendations_2016_v4_sentence_0055_part01</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="antihistamines" target="contact sensitization" id="MAY_CAUSE">
+      <data key="d1">MAY_CAUSE</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_lichen_sclerosus_guideline_2023_v4_sentence_0069</data>
+      <data key="d5">1.0</data>
+    </edge>
+    <edge source="antihistamines" target="sleep disturbance" id="MAY_CAUSE">
+      <data key="d1">MAY_CAUSE</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_lichen_planus_guideline_2019_v4_sentence_0030</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="cutaneous leishmaniasis" target="photodynamic therapy" id="TREATED_WITH">
+      <data key="d1">TREATED_WITH</data>
+      <data key="d2">10</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_photodynamic_therapy_guideline_2019_v4_sentence_0070|edf_photodynamic_therapy_guideline_2019_v4_sentence_0071|edf_photodynamic_therapy_guideline_2019_v4_sentence_0072|edf_photodynamic_therapy_guideline_2019_v4_sentence_0073|edf_photodynamic_therapy_guideline_2019_v4_sentence_0143|edf_photodynamic_therapy_guideline_2019_v4_sentence_0144|edf_photodynamic_therapy_guideline_2019_v4_sentence_0145</data>
+      <data key="d5">0.1</data>
+    </edge>
+    <edge source="cutaneous leishmaniasis" target="cryotherapy" id="TREATED_WITH">
+      <data key="d1">TREATED_WITH</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_photodynamic_therapy_guideline_2019_v4_sentence_0144</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="topical retinoids" target="post-inflammatory hyperpigmentation" id="MAY_CAUSE">
+      <data key="d1">MAY_CAUSE</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">bad_dermatology_handbook_2020_v4_sentence_0055</data>
+      <data key="d5">1.0</data>
+    </edge>
+    <edge source="topical retinoids" target="scarring" id="MAY_CAUSE">
+      <data key="d1">MAY_CAUSE</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">bad_dermatology_handbook_2020_v4_sentence_0055</data>
+      <data key="d5">1.0</data>
+    </edge>
+    <edge source="topical corticosteroids" target="secondary bacterial infection" id="MAY_CAUSE">
+      <data key="d1">MAY_CAUSE</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">bad_dermatology_handbook_2020_v4_sentence_0034</data>
+      <data key="d5">1.0</data>
+    </edge>
+    <edge source="topical corticosteroids" target="skin atrophy" id="MAY_CAUSE">
+      <data key="d1">MAY_CAUSE</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_lichen_sclerosus_guideline_2023_v4_sentence_0083</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="topical corticosteroids" target="teratogenicity" id="MAY_CAUSE">
+      <data key="d1">MAY_CAUSE</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_pregnancy_use_of_topical_corticosteroids_guideline_2016_v4_sentence_0008</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="cutaneous lymphoma" target="phototherapy" id="TREATED_WITH">
+      <data key="d1">TREATED_WITH</data>
+      <data key="d2">8</data>
+      <data key="d3">2</data>
+      <data key="d4">edf_extracorporeal_photopheresis_guideline_2020_v4_sentence_0186_part00|edf_extracorporeal_photopheresis_guideline_2020_v4_sentence_0189|edf_extracorporeal_photopheresis_guideline_2020_v4_sentence_0199|edf_extracorporeal_photopheresis_guideline_2020_v4_sentence_0254|edf_extracorporeal_photopheresis_guideline_2020_v4_sentence_0255|edf_extracorporeal_photopheresis_guideline_2020_v4_sentence_0256|edf_pruritus_guideline_2019_v4_sentence_0132</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="cutaneous lymphoma" target="photodynamic therapy" id="TREATED_WITH">
+      <data key="d1">TREATED_WITH</data>
+      <data key="d2">3</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_photodynamic_therapy_guideline_2019_v4_sentence_0098|edf_photodynamic_therapy_guideline_2019_v4_sentence_0135|edf_photodynamic_therapy_guideline_2019_v4_sentence_0136</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="phototherapy" target="hepatotoxicity" id="MAY_CAUSE">
+      <data key="d1">MAY_CAUSE</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_vitiligo_guideline_2011_v4_sentence_0018|edf_vitiligo_guideline_2011_v4_sentence_0019</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="laser therapy" target="post-inflammatory hyperpigmentation" id="MAY_CAUSE">
+      <data key="d1">MAY_CAUSE</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">bad_dermatology_handbook_2020_v4_sentence_0063</data>
+      <data key="d5">1.0</data>
+    </edge>
+    <edge source="laser therapy" target="scarring" id="MAY_CAUSE">
+      <data key="d1">MAY_CAUSE</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_actinic_keratosis_eado_edf_eadv_uems_guideline_2023_v4_sentence_0036</data>
+      <data key="d5">1.0</data>
+    </edge>
+    <edge source="warts" target="photodynamic therapy" id="TREATED_WITH">
+      <data key="d1">TREATED_WITH</data>
+      <data key="d2">6</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_photodynamic_therapy_guideline_2019_v4_sentence_0068|edf_photodynamic_therapy_guideline_2019_v4_sentence_0139|edf_photodynamic_therapy_guideline_2019_v4_sentence_0140</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="warts" target="laser therapy" id="TREATED_WITH">
+      <data key="d1">TREATED_WITH</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_photodynamic_therapy_guideline_2019_v4_sentence_0140</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="methotrexate" target="secondary bacterial infection" id="MAY_CAUSE">
+      <data key="d1">MAY_CAUSE</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">bad_dermatology_handbook_2020_v4_sentence_0053</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="ciclosporin" target="secondary bacterial infection" id="MAY_CAUSE">
+      <data key="d1">MAY_CAUSE</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">bad_dermatology_handbook_2020_v4_sentence_0053</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="radiotherapy" target="metastasis" id="MAY_CAUSE">
+      <data key="d1">MAY_CAUSE</data>
+      <data key="d2">2</data>
+      <data key="d3">2</data>
+      <data key="d4">edf_squamous_cell_carcinoma_eado_guideline_part_i_epidemiology_diagnostics_and_preve_2026_v4_sentence_0063|edf_squamous_cell_carcinoma_eado_guideline_part_ii_treatment_2026_v4_sentence_0029</data>
+      <data key="d5">1.0</data>
+    </edge>
+    <edge source="hormonal therapy" target="psychological distress" id="MAY_CAUSE">
+      <data key="d1">MAY_CAUSE</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_acne_guideline_2025_v4_sentence_0125</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="emollients" target="secondary bacterial infection" id="MAY_CAUSE">
+      <data key="d1">MAY_CAUSE</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">bad_dermatology_handbook_2020_v4_sentence_0034</data>
+      <data key="d5">1.0</data>
+    </edge>
+    <edge source="tinea" target="photodynamic therapy" id="TREATED_WITH">
+      <data key="d1">TREATED_WITH</data>
+      <data key="d2">4</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_photodynamic_therapy_guideline_2019_v4_sentence_0079|edf_photodynamic_therapy_guideline_2019_v4_sentence_0153|edf_photodynamic_therapy_guideline_2019_v4_sentence_0154</data>
+      <data key="d5">0.25</data>
+    </edge>
+    <edge source="tinea" target="systemic corticosteroids" id="TREATED_WITH">
+      <data key="d1">TREATED_WITH</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">bad_dermatology_handbook_2020_v4_sentence_0040|bad_dermatology_handbook_2020_v4_sentence_0041</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="tinea" target="immunosuppression" id="HAS_RISK_FACTOR">
+      <data key="d1">HAS_RISK_FACTOR</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">bad_dermatology_handbook_2020_v4_sentence_0042</data>
+      <data key="d5">1.0</data>
+    </edge>
+    <edge source="lichen planus" target="scarring" id="MAY_CAUSE">
+      <data key="d1">MAY_CAUSE</data>
+      <data key="d2">4</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_lichen_planus_guideline_2019_v4_sentence_0026|edf_lichen_planus_guideline_2019_v4_sentence_0027</data>
+      <data key="d5">0.5</data>
+    </edge>
+    <edge source="lichen planus" target="uv exposure" id="HAS_RISK_FACTOR">
+      <data key="d1">HAS_RISK_FACTOR</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_photodermatoses_guideline_section_ii_photoaggravated_dermatoses_2010_v4_sentence_0010|edf_photodermatoses_guideline_section_ii_photoaggravated_dermatoses_2010_v4_sentence_0011</data>
+      <data key="d5">1.0</data>
+    </edge>
+    <edge source="lichen planus" target="il-23 inhibitors" id="TREATED_WITH">
+      <data key="d1">TREATED_WITH</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_lichen_sclerosus_guideline_2023_v4_sentence_0233|edf_lichen_sclerosus_guideline_2023_v4_sentence_0234</data>
+      <data key="d5">1.0</data>
+    </edge>
+    <edge source="lichen planus" target="apremilast" id="TREATED_WITH">
+      <data key="d1">TREATED_WITH</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_lichen_sclerosus_guideline_2023_v4_sentence_0233|edf_lichen_sclerosus_guideline_2023_v4_sentence_0234</data>
+      <data key="d5">1.0</data>
+    </edge>
+    <edge source="lichen planus" target="papule" id="HAS_SYMPTOM">
+      <data key="d1">HAS_SYMPTOM</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_lichen_planus_guideline_2019_v4_sentence_0007</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="lichen planus" target="mucous membranes" id="AFFECTS">
+      <data key="d1">AFFECTS</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_lichen_planus_guideline_2019_v4_sentence_0002</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="lichen planus" target="nails" id="AFFECTS">
+      <data key="d1">AFFECTS</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_lichen_planus_guideline_2019_v4_sentence_0002</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="lichen planus" target="direct immunofluorescence" id="DIAGNOSED_WITH">
+      <data key="d1">DIAGNOSED_WITH</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_lichen_planus_guideline_2019_v4_sentence_0016</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="lichen planus" target="skin biopsy" id="DIAGNOSED_WITH">
+      <data key="d1">DIAGNOSED_WITH</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_lichen_planus_guideline_2019_v4_sentence_0016</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="lichen planus" target="infections" id="HAS_RISK_FACTOR">
+      <data key="d1">HAS_RISK_FACTOR</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_lichen_planus_guideline_2019_v4_sentence_0026</data>
+      <data key="d5">1.0</data>
+    </edge>
+    <edge source="lichen planus" target="phototherapy" id="TREATED_WITH">
+      <data key="d1">TREATED_WITH</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_extracorporeal_photopheresis_guideline_2020_v4_sentence_0249</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="lichen planus" target="topical corticosteroids" id="TREATED_WITH">
+      <data key="d1">TREATED_WITH</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_lichen_planus_guideline_2019_v4_sentence_0042</data>
+      <data key="d5">1.0</data>
+    </edge>
+    <edge source="vitiligo" target="phototherapy" id="TREATED_WITH">
+      <data key="d1">TREATED_WITH</data>
+      <data key="d2">4</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_vitiligo_guideline_2011_v4_sentence_0016|edf_vitiligo_guideline_2011_v4_sentence_0017|edf_vitiligo_guideline_2011_v4_sentence_0024|edf_vitiligo_guideline_2011_v4_sentence_0036</data>
+      <data key="d5">0.25</data>
+    </edge>
+    <edge source="vitiligo" target="topical corticosteroids" id="TREATED_WITH">
+      <data key="d1">TREATED_WITH</data>
+      <data key="d2">3</data>
+      <data key="d3">2</data>
+      <data key="d4">bad_dermatology_handbook_2020_v4_sentence_0062|edf_vitiligo_guideline_2011_v4_sentence_0009|edf_vitiligo_guideline_2011_v4_sentence_0034</data>
+      <data key="d5">0.33</data>
+    </edge>
+    <edge source="vitiligo" target="depigmentation" id="HAS_SYMPTOM">
+      <data key="d1">HAS_SYMPTOM</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_vitiligo_guideline_2011_v4_sentence_0004|edf_vitiligo_guideline_2011_v4_sentence_0049</data>
+      <data key="d5">0.5</data>
+    </edge>
+    <edge source="vitiligo" target="topical calcineurin inhibitors" id="TREATED_WITH">
+      <data key="d1">TREATED_WITH</data>
+      <data key="d2">2</data>
+      <data key="d3">2</data>
+      <data key="d4">bad_dermatology_handbook_2020_v4_sentence_0062|edf_vitiligo_guideline_2011_v4_sentence_0012</data>
+      <data key="d5">0.5</data>
+    </edge>
+    <edge source="vitiligo" target="biologics" id="TREATED_WITH">
+      <data key="d1">TREATED_WITH</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_vitiligo_guideline_2011_v4_sentence_0039</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="vitiligo" target="laser therapy" id="TREATED_WITH">
+      <data key="d1">TREATED_WITH</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_vitiligo_guideline_2011_v4_sentence_0025</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="vitiligo" target="surgical excision" id="TREATED_WITH">
+      <data key="d1">TREATED_WITH</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_vitiligo_guideline_2011_v4_sentence_0045</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="vitiligo" target="hair follicles" id="AFFECTS">
+      <data key="d1">AFFECTS</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_vitiligo_guideline_2011_v4_sentence_0007</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="vitiligo" target="sunburn" id="HAS_RISK_FACTOR">
+      <data key="d1">HAS_RISK_FACTOR</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">bad_dermatology_handbook_2020_v4_sentence_0062</data>
+      <data key="d5">1.0</data>
+    </edge>
+    <edge source="systemic sclerosis" target="phototherapy" id="TREATED_WITH">
+      <data key="d1">TREATED_WITH</data>
+      <data key="d2">3</data>
+      <data key="d3">3</data>
+      <data key="d4">edf_extracorporeal_photopheresis_guideline_2020_v4_sentence_0223|edf_lichen_sclerosus_guideline_2023_v4_sentence_0301_part00|edf_scleroderma_morphea_guideline_2016_v4_sentence_0045</data>
+      <data key="d5">0.33</data>
+    </edge>
+    <edge source="systemic sclerosis" target="extremities" id="AFFECTS">
+      <data key="d1">AFFECTS</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_scleroderma_morphea_guideline_2016_v4_sentence_0012|edf_scleroderma_morphea_guideline_2016_v4_sentence_0041</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="systemic sclerosis" target="dermis" id="AFFECTS">
+      <data key="d1">AFFECTS</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_scleroderma_morphea_guideline_2016_v4_sentence_0044</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="systemic sclerosis" target="face" id="AFFECTS">
+      <data key="d1">AFFECTS</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_scleroderma_morphea_guideline_2016_v4_sentence_0041</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="systemic sclerosis" target="trunk" id="AFFECTS">
+      <data key="d1">AFFECTS</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_scleroderma_morphea_guideline_2016_v4_sentence_0008</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="systemic sclerosis" target="plaque" id="HAS_SYMPTOM">
+      <data key="d1">HAS_SYMPTOM</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_scleroderma_morphea_guideline_2016_v4_sentence_0041</data>
+      <data key="d5">1.0</data>
+    </edge>
+    <edge source="leg ulcer" target="obesity" id="HAS_RISK_FACTOR">
+      <data key="d1">HAS_RISK_FACTOR</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_venous_legs_ulcers_guideline_2014_v4_sentence_0022|edf_venous_legs_ulcers_guideline_2014_v4_sentence_0023</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="leg ulcer" target="surgical excision" id="TREATED_WITH">
+      <data key="d1">TREATED_WITH</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_venous_legs_ulcers_guideline_2014_v4_sentence_0113</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="pemphigus vulgaris" target="intravenous immunoglobulin" id="TREATED_WITH">
+      <data key="d1">TREATED_WITH</data>
+      <data key="d2">2</data>
+      <data key="d3">2</data>
+      <data key="d4">edf_extracorporeal_photopheresis_guideline_2020_v4_sentence_0146|edf_immunoglobulins_guideline_2019_v4_sentence_0016</data>
+      <data key="d5">0.5</data>
+    </edge>
+    <edge source="pemphigus vulgaris" target="direct immunofluorescence" id="DIAGNOSED_WITH">
+      <data key="d1">DIAGNOSED_WITH</data>
+      <data key="d2">2</data>
+      <data key="d3">2</data>
+      <data key="d4">edf_lichen_planus_guideline_2019_v4_sentence_0011|edf_pemphigus_guideline_2013_v4_sentence_0013</data>
+      <data key="d5">0.5</data>
+    </edge>
+    <edge source="pemphigus vulgaris" target="rituximab" id="TREATED_WITH">
+      <data key="d1">TREATED_WITH</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_extracorporeal_photopheresis_guideline_2020_v4_sentence_0146</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="pemphigus vulgaris" target="face" id="AFFECTS">
+      <data key="d1">AFFECTS</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_photodermatoses_guideline_section_ii_photoaggravated_dermatoses_2010_v4_sentence_0013</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="pemphigus vulgaris" target="genital area" id="AFFECTS">
+      <data key="d1">AFFECTS</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_pemphigus_guideline_2013_v4_sentence_0031</data>
+      <data key="d5">1.0</data>
+    </edge>
+    <edge source="pemphigus vulgaris" target="mucous membranes" id="AFFECTS">
+      <data key="d1">AFFECTS</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">bad_dermatology_handbook_2020_v4_sentence_0060</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="pemphigus vulgaris" target="clinical examination" id="DIAGNOSED_WITH">
+      <data key="d1">DIAGNOSED_WITH</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_pemphigus_guideline_2013_v4_sentence_0005</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="pemphigus vulgaris" target="erosions" id="HAS_SYMPTOM">
+      <data key="d1">HAS_SYMPTOM</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_pemphigus_guideline_2013_v4_sentence_0001</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="pemphigus vulgaris" target="vesicle" id="HAS_SYMPTOM">
+      <data key="d1">HAS_SYMPTOM</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_pemphigus_guideline_2013_v4_sentence_0001</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="pemphigus vulgaris" target="phototherapy" id="TREATED_WITH">
+      <data key="d1">TREATED_WITH</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_extracorporeal_photopheresis_guideline_2020_v4_sentence_0247</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="psoriasis" target="pruritus" id="HAS_SYMPTOM">
+      <data key="d1">HAS_SYMPTOM</data>
+      <data key="d2">2</data>
+      <data key="d3">2</data>
+      <data key="d4">bad_dermatology_handbook_2020_v4_sentence_0055|edf_pruritus_guideline_2019_v4_sentence_0072</data>
+      <data key="d5">0.5</data>
+    </edge>
+    <edge source="psoriasis" target="apremilast" id="TREATED_WITH">
+      <data key="d1">TREATED_WITH</data>
+      <data key="d2">2</data>
+      <data key="d3">2</data>
+      <data key="d4">edf_lichen_sclerosus_guideline_2023_v4_sentence_0233|edf_pruritus_guideline_2019_v4_sentence_0102</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="psoriasis" target="phototherapy" id="TREATED_WITH">
+      <data key="d1">TREATED_WITH</data>
+      <data key="d2">2</data>
+      <data key="d3">2</data>
+      <data key="d4">edf_extracorporeal_photopheresis_guideline_2020_v4_sentence_0162|edf_photodermatoses_guideline_section_ii_photoaggravated_dermatoses_2010_v4_sentence_0019</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="psoriasis" target="methotrexate" id="TREATED_WITH">
+      <data key="d1">TREATED_WITH</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_pruritus_guideline_2019_v4_sentence_0094</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="psoriasis" target="tnf inhibitors" id="TREATED_WITH">
+      <data key="d1">TREATED_WITH</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_pruritus_guideline_2019_v4_sentence_0102</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="psoriasis" target="photodynamic therapy" id="TREATED_WITH">
+      <data key="d1">TREATED_WITH</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_photodynamic_therapy_guideline_2019_v4_sentence_0098</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="psoriasis" target="jak inhibitors" id="TREATED_WITH">
+      <data key="d1">TREATED_WITH</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_pruritus_guideline_2019_v4_sentence_0102</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="psoriasis" target="biologics" id="TREATED_WITH">
+      <data key="d1">TREATED_WITH</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_hidradenitis_suppurativa_guideline_2014_v4_sentence_0021</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="psoriasis" target="antihistamines" id="TREATED_WITH">
+      <data key="d1">TREATED_WITH</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_pruritus_guideline_2019_v4_sentence_0072</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="psoriasis" target="plaque" id="HAS_SYMPTOM">
+      <data key="d1">HAS_SYMPTOM</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">bad_dermatology_handbook_2020_v4_sentence_0055</data>
+      <data key="d5">1.0</data>
+    </edge>
+    <edge source="psoriasis" target="pain" id="HAS_SYMPTOM">
+      <data key="d1">HAS_SYMPTOM</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">bad_dermatology_handbook_2020_v4_sentence_0055</data>
+      <data key="d5">1.0</data>
+    </edge>
+    <edge source="psoriasis" target="burning sensation" id="HAS_SYMPTOM">
+      <data key="d1">HAS_SYMPTOM</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">bad_dermatology_handbook_2020_v4_sentence_0055</data>
+      <data key="d5">1.0</data>
+    </edge>
+    <edge source="psoriasis" target="hands" id="AFFECTS">
+      <data key="d1">AFFECTS</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_photodermatoses_guideline_section_ii_photoaggravated_dermatoses_2010_v4_sentence_0018</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="systemic corticosteroids" target="scarring" id="MAY_CAUSE">
+      <data key="d1">MAY_CAUSE</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_lichen_planus_guideline_2019_v4_sentence_0042</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="systemic corticosteroids" target="skin atrophy" id="MAY_CAUSE">
+      <data key="d1">MAY_CAUSE</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_lichen_sclerosus_guideline_2023_v4_sentence_0095</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="impetigo" target="angioedema" id="ASSOCIATED_WITH">
+      <data key="d1">ASSOCIATED_WITH</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">bad_dermatology_handbook_2020_v4_sentence_0069|bad_dermatology_handbook_2020_v4_sentence_0070</data>
+      <data key="d5">1.0</data>
+    </edge>
+    <edge source="angioedema" target="dermis" id="AFFECTS">
+      <data key="d1">AFFECTS</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">bad_dermatology_handbook_2020_v4_sentence_0029</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="herpes zoster" target="pruritus" id="HAS_SYMPTOM">
+      <data key="d1">HAS_SYMPTOM</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_pruritus_guideline_2019_v4_sentence_0023|edf_pruritus_guideline_2019_v4_sentence_0024</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="herpes zoster" target="pain" id="HAS_SYMPTOM">
+      <data key="d1">HAS_SYMPTOM</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_herpes_zoster_guideline_part_i_diagnosis_2017_v4_sentence_0020</data>
+      <data key="d5">1.0</data>
+    </edge>
+    <edge source="atopic dermatitis" target="topical calcineurin inhibitors" id="TREATED_WITH">
+      <data key="d1">TREATED_WITH</data>
+      <data key="d2">2</data>
+      <data key="d3">2</data>
+      <data key="d4">edf_cutaneous_lupus_erythematosus_cle_guideline_part_ii_treatment_2018_v4_sentence_0016|edf_lichen_sclerosus_guideline_2023_v4_sentence_0094</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="atopic dermatitis" target="immunosuppression" id="HAS_RISK_FACTOR">
+      <data key="d1">HAS_RISK_FACTOR</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_herpes_zoster_guideline_part_ii_treatment_2017_v4_sentence_0011|edf_herpes_zoster_guideline_part_ii_treatment_2017_v4_sentence_0012</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="atopic dermatitis" target="pruritus" id="HAS_SYMPTOM">
+      <data key="d1">HAS_SYMPTOM</data>
+      <data key="d2">2</data>
+      <data key="d3">2</data>
+      <data key="d4">edf_extracorporeal_photopheresis_guideline_2020_v4_sentence_0127|edf_pruritus_guideline_2019_v4_sentence_0041</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="atopic dermatitis" target="phototherapy" id="TREATED_WITH">
+      <data key="d1">TREATED_WITH</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_extracorporeal_photopheresis_guideline_2020_v4_sentence_0239|edf_extracorporeal_photopheresis_guideline_2020_v4_sentence_0240</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="atopic dermatitis" target="angioedema" id="ASSOCIATED_WITH">
+      <data key="d1">ASSOCIATED_WITH</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">bad_dermatology_handbook_2020_v4_sentence_0069</data>
+      <data key="d5">1.0</data>
+    </edge>
+    <edge source="atopic dermatitis" target="lichenification" id="HAS_SYMPTOM">
+      <data key="d1">HAS_SYMPTOM</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">bad_dermatology_handbook_2020_v4_sentence_0051</data>
+      <data key="d5">1.0</data>
+    </edge>
+    <edge source="atopic dermatitis" target="apremilast" id="TREATED_WITH">
+      <data key="d1">TREATED_WITH</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_lichen_sclerosus_guideline_2023_v4_sentence_0233</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="atopic dermatitis" target="systemic corticosteroids" id="TREATED_WITH">
+      <data key="d1">TREATED_WITH</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_herpes_zoster_guideline_part_ii_treatment_2017_v4_sentence_0012</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="atopic dermatitis" target="topical corticosteroids" id="TREATED_WITH">
+      <data key="d1">TREATED_WITH</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_extracorporeal_photopheresis_guideline_2020_v4_sentence_0175</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="herpes simplex" target="pruritus" id="HAS_SYMPTOM">
+      <data key="d1">HAS_SYMPTOM</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_pruritus_guideline_2019_v4_sentence_0023|edf_pruritus_guideline_2019_v4_sentence_0024</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="herpes simplex" target="pcr" id="DIAGNOSED_WITH">
+      <data key="d1">DIAGNOSED_WITH</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_herpes_zoster_guideline_part_i_diagnosis_2017_v4_sentence_0013</data>
+      <data key="d5">1.0</data>
+    </edge>
+    <edge source="herpes simplex" target="topical calcineurin inhibitors" id="TREATED_WITH">
+      <data key="d1">TREATED_WITH</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_lichen_sclerosus_guideline_2023_v4_sentence_0103</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="diabetes mellitus" target="systemic corticosteroids" id="TREATED_WITH">
+      <data key="d1">TREATED_WITH</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_pruritus_guideline_2019_v4_sentence_0076|edf_pruritus_guideline_2019_v4_sentence_0077</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="diabetes mellitus" target="ciclosporin" id="TREATED_WITH">
+      <data key="d1">TREATED_WITH</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_extracorporeal_photopheresis_guideline_2020_v4_sentence_0244</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="dermatomyositis" target="intravenous immunoglobulin" id="TREATED_WITH">
+      <data key="d1">TREATED_WITH</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_immunoglobulins_guideline_2019_v4_sentence_0009|edf_immunoglobulins_guideline_2019_v4_sentence_0014</data>
+      <data key="d5">0.5</data>
+    </edge>
+    <edge source="dermatomyositis" target="atopic dermatitis" id="ASSOCIATED_WITH">
+      <data key="d1">ASSOCIATED_WITH</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_photodermatoses_guideline_section_ii_photoaggravated_dermatoses_2010_v4_sentence_0001</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="dermatomyositis" target="erythema multiforme" id="ASSOCIATED_WITH">
+      <data key="d1">ASSOCIATED_WITH</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_photodermatoses_guideline_section_ii_photoaggravated_dermatoses_2010_v4_sentence_0001</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="dermatomyositis" target="psoriasis" id="ASSOCIATED_WITH">
+      <data key="d1">ASSOCIATED_WITH</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_photodermatoses_guideline_section_ii_photoaggravated_dermatoses_2010_v4_sentence_0001</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="photodermatosis" target="phototherapy" id="TREATED_WITH">
+      <data key="d1">TREATED_WITH</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_urticaria_chronic_inducible_urticarias_consensus_panel_recommendations_2016_v4_sentence_0050</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="photodermatosis" target="vesicle" id="HAS_SYMPTOM">
+      <data key="d1">HAS_SYMPTOM</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_photodermatoses_guideline_section_i_autoimmune_photodermatoses_2010_v4_sentence_0017</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="rosacea" target="psoriasis" id="ASSOCIATED_WITH">
+      <data key="d1">ASSOCIATED_WITH</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_photodermatoses_guideline_section_ii_photoaggravated_dermatoses_2010_v4_sentence_0001</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="rosacea" target="atopic dermatitis" id="ASSOCIATED_WITH">
+      <data key="d1">ASSOCIATED_WITH</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_photodermatoses_guideline_section_ii_photoaggravated_dermatoses_2010_v4_sentence_0001</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="biologics" target="secondary bacterial infection" id="MAY_CAUSE">
+      <data key="d1">MAY_CAUSE</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">bad_dermatology_handbook_2020_v4_sentence_0053</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="scabies" target="trunk" id="AFFECTS">
+      <data key="d1">AFFECTS</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_scabies_iusti_guideline_2017_v4_sentence_0004</data>
+      <data key="d5">1.0</data>
+    </edge>
+    <edge source="scabies" target="ivermectin" id="TREATED_WITH">
+      <data key="d1">TREATED_WITH</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_scabies_iusti_guideline_2017_v4_sentence_0000</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="pyoderma gangrenosum" target="ciclosporin" id="TREATED_WITH">
+      <data key="d1">TREATED_WITH</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_hidradenitis_suppurativa_guideline_2014_v4_sentence_0058</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="pyoderma gangrenosum" target="ulceration" id="HAS_SYMPTOM">
+      <data key="d1">HAS_SYMPTOM</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_immunoglobulins_guideline_2019_v4_sentence_0035</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="stevens-johnson syndrome" target="intravenous immunoglobulin" id="TREATED_WITH">
+      <data key="d1">TREATED_WITH</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_immunoglobulins_guideline_2019_v4_sentence_0008</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="cellulitis" target="dermis" id="AFFECTS">
+      <data key="d1">AFFECTS</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">bad_dermatology_handbook_2020_v4_sentence_0038</data>
+      <data key="d5">1.0</data>
+    </edge>
+    <edge source="chronic pruritus" target="emollients" id="TREATED_WITH">
+      <data key="d1">TREATED_WITH</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_pruritus_guideline_2019_v4_sentence_0152</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="contact dermatitis" target="patch testing" id="DIAGNOSED_WITH">
+      <data key="d1">DIAGNOSED_WITH</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_androgenetic_alopecia_guideline_2017_v4_sentence_0043</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="contact dermatitis" target="pruritus" id="HAS_SYMPTOM">
+      <data key="d1">HAS_SYMPTOM</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_lichen_sclerosus_guideline_2023_v4_sentence_0075</data>
+      <data key="d5">1.0</data>
+    </edge>
+    <edge source="drug eruption" target="oral antibiotics" id="TREATED_WITH">
+      <data key="d1">TREATED_WITH</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_acne_guideline_2025_v4_sentence_0097</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="epidermolysis bullosa" target="direct immunofluorescence" id="DIAGNOSED_WITH">
+      <data key="d1">DIAGNOSED_WITH</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_pemphigoid_guideline_2012_v4_sentence_0007</data>
+      <data key="d5">1.0</data>
+    </edge>
+    <edge source="epidermolysis bullosa" target="skin biopsy" id="DIAGNOSED_WITH">
+      <data key="d1">DIAGNOSED_WITH</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_pemphigoid_guideline_2012_v4_sentence_0007</data>
+      <data key="d5">1.0</data>
+    </edge>
+    <edge source="hiv infection" target="pruritus" id="HAS_SYMPTOM">
+      <data key="d1">HAS_SYMPTOM</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_pruritus_guideline_2019_v4_sentence_0115</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="hiv infection" target="metastasis" id="MAY_CAUSE">
+      <data key="d1">MAY_CAUSE</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_squamous_cell_carcinoma_eado_guideline_part_i_epidemiology_diagnostics_and_preve_2026_v4_sentence_0050</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="hiv infection" target="phototherapy" id="TREATED_WITH">
+      <data key="d1">TREATED_WITH</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_pruritus_guideline_2019_v4_sentence_0115</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="candidiasis" target="topical calcineurin inhibitors" id="TREATED_WITH">
+      <data key="d1">TREATED_WITH</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_lichen_sclerosus_guideline_2023_v4_sentence_0103</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="bullous pemphigoid" target="intravenous immunoglobulin" id="TREATED_WITH">
+      <data key="d1">TREATED_WITH</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_immunoglobulins_guideline_2019_v4_sentence_0016</data>
+      <data key="d5">1.0</data>
+    </edge>
+    <edge source="androgenetic alopecia" target="psychological distress" id="MAY_CAUSE">
+      <data key="d1">MAY_CAUSE</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_androgenetic_alopecia_guideline_2017_v4_sentence_0011</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="androgenetic alopecia" target="surgical excision" id="TREATED_WITH">
+      <data key="d1">TREATED_WITH</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_androgenetic_alopecia_guideline_2017_v4_sentence_0106</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="inflammatory bowel disease" target="phototherapy" id="TREATED_WITH">
+      <data key="d1">TREATED_WITH</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_extracorporeal_photopheresis_guideline_2020_v4_sentence_0195</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="lupus erythematosus" target="nodules" id="HAS_SYMPTOM">
+      <data key="d1">HAS_SYMPTOM</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_cutaneous_lupus_erythematosus_cle_guideline_part_i_diagnosis_and_monitoring_2018_v4_sentence_0014</data>
+      <data key="d5">1.0</data>
+    </edge>
+    <edge source="lupus erythematosus" target="plaque" id="HAS_SYMPTOM">
+      <data key="d1">HAS_SYMPTOM</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_cutaneous_lupus_erythematosus_cle_guideline_part_i_diagnosis_and_monitoring_2018_v4_sentence_0014</data>
+      <data key="d5">1.0</data>
+    </edge>
+    <edge source="lupus erythematosus" target="dapsone" id="TREATED_WITH">
+      <data key="d1">TREATED_WITH</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_cutaneous_lupus_erythematosus_cle_guideline_part_ii_treatment_2018_v4_sentence_0033</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="lupus erythematosus" target="intravenous immunoglobulin" id="TREATED_WITH">
+      <data key="d1">TREATED_WITH</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_immunoglobulins_guideline_2019_v4_sentence_0024</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="lupus erythematosus" target="phototherapy" id="TREATED_WITH">
+      <data key="d1">TREATED_WITH</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_extracorporeal_photopheresis_guideline_2020_v4_sentence_0250_part00</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="lupus erythematosus" target="systemic corticosteroids" id="TREATED_WITH">
+      <data key="d1">TREATED_WITH</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_cutaneous_lupus_erythematosus_cle_guideline_part_ii_treatment_2018_v4_sentence_0033</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="lupus erythematosus" target="fever" id="HAS_SYMPTOM">
+      <data key="d1">HAS_SYMPTOM</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_cutaneous_lupus_erythematosus_cle_guideline_part_ii_treatment_2018_v4_sentence_0010</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="melanoma" target="lichen sclerosus" id="ASSOCIATED_WITH">
+      <data key="d1">ASSOCIATED_WITH</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_lichen_sclerosus_guideline_2023_v4_sentence_0252_part01</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="merkel cell carcinoma" target="radiotherapy" id="TREATED_WITH">
+      <data key="d1">TREATED_WITH</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">edf_merkel_cell_carcinoma_eado_guideline_2015_v4_sentence_0003</data>
+      <data key="d5">0.0</data>
+    </edge>
+    <edge source="wet wrap therapy" target="secondary bacterial infection" id="MAY_CAUSE">
+      <data key="d1">MAY_CAUSE</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+      <data key="d4">bad_dermatology_handbook_2020_v4_sentence_0034</data>
+      <data key="d5">1.0</data>
+    </edge>
+  </graph>
+</graphml>

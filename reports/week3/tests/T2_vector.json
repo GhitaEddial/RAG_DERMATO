@@ -1,0 +1,111 @@
+{
+  "test_id": "T2",
+  "type": "Clinical features",
+  "question": "What are the clinical features of bullous pemphigoid?",
+  "config": "vector",
+  "best_score": 0.803608775138855,
+  "graph_relations": [],
+  "attempts": 1,
+  "answer": "Bullous pemphigoid (BP) is a chronic, acquired, autoimmune bullous disease characterized by subepidermal bullae. [S1]\nClinically, it is characterized by large, tense blisters that can occur on normal skin or erythematous base with a predilection of flexural aspects of the limbs, abdomen, groin, and axillae. [S2]",
+  "raw_answer": "{\"items\": [\n    {\"text\": \"Bullous pemphigoid (BP) is a chronic, acquired, autoimmune bullous disease characterized by subepidermal bullae [S1].\", \"source\": \"S1\"},\n    {\"text\": \"It is usually seen in the elderly, but may also be seen in children [S1, S2].\", \"source\": \"S1\"},\n    {\"text\": \"Clinically, it is characterized by large, tense blisters that can occur on normal skin or erythematous base with a predilection of flexural aspects of the limbs, abdomen, groin, and axillae [S2].\", \"source\": \"S2\"}\n]}",
+  "discarded_items": [
+    {
+      "text": "It is usually seen in the elderly, but may also be seen in children [S1, S2].",
+      "source": "S1"
+    }
+  ],
+  "status": "answered_partial_unverified",
+  "response_time": 24.15,
+  "citations": [
+    "S1",
+    "S2"
+  ],
+  "citations_valid": true,
+  "sources": [
+    {
+      "reference": "S1",
+      "passage_id": "intechopen_59076_v4_sentence_0001",
+      "document_id": "intechopen_59076",
+      "title": "Bullous Pemphigoid",
+      "source": "IntechOpen",
+      "source_url": "https://www.intechopen.com/chapters/59076",
+      "page": null,
+      "section": "1. Introduction",
+      "origin": "vector",
+      "score": 0.803608775138855,
+      "rrf_score": null,
+      "vector_rank": null,
+      "graph_rank": null,
+      "graph_relations": null,
+      "text": "Bullous pemphigoid (BP) is a chronic, acquired, autoimmune bullous disease characterized by subepidermal bullae [ 1 – 4 ]. It is the most common bullous disease, and its incidence has been gradually increasing [ 2 , 5 ]. It is usually seen in the elderly, but rarely may also be seen in children [ 2 , 6 , 7 ]. In general, the clinical manifestations are tense bullae, urticarial lesions and intense pruritus [ 3 , 5 , 7 ]. Although mucosal findings are not common, oral findings are observed in 10–25% of cases [ 4 , 5 ]. Autoantibodies against hemidesmosomal proteins BP230 (BPAG1) and BP180 (BPAG2 or type XVII collagen) are blamed for the pathogenesis [ 2 ]."
+    },
+    {
+      "reference": "S2",
+      "passage_id": "intechopen_59076_v4_sentence_0000",
+      "document_id": "intechopen_59076",
+      "title": "Bullous Pemphigoid",
+      "source": "IntechOpen",
+      "source_url": "https://www.intechopen.com/chapters/59076",
+      "page": null,
+      "section": "Abstract",
+      "origin": "vector",
+      "score": 0.7892882227897644,
+      "rrf_score": null,
+      "vector_rank": null,
+      "graph_rank": null,
+      "graph_relations": null,
+      "text": "Bullous pemphigoid (BP) is a chronic, acquired, autoimmune bullous disease characterized by subepidermal bullae. It is usually seen in the elderly but, rarely, may also be seen in children. Autoantibodies against hemidesmosomal proteins BP230 (BPAG1) and BP180 (BPAG2 or type XVII collagen) are blamed for the pathogenesis. Clinically, it is characterized by large, tense blisters. Blisters can occur on normal skin or erythematous base with a predilection of flexural aspects of the limbs, abdomen, groin and axillae. Mucous membrane involvement is seen in about 10–35% of the patients. For treatment, general maintenance of BP patients is the first step. Systemic steroids are the common treatment agents. But localized disease can be treated successfully with topical corticosteroids. The common immunosuppressive agents are azathioprine, mycophenolate mofetil, methotrexate, chlorambucil and less often cyclophosphamide. In a minority of resistant cases, intravenous immunoglobulins, plasma exchange, anti-CD20 immunotherapy (rituximab), leflunomide, chlorambucil and methotrexate may be effective."
+    },
+    {
+      "reference": "S3",
+      "passage_id": "edf_pemphigoid_guideline_2012_v4_sentence_0000",
+      "document_id": "edf_pemphigoid_guideline_2012",
+      "title": "European guideline: Pemphigoid",
+      "source": "European Dermatology Forum",
+      "source_url": "https://www.guidelines.edf.one/files/guideline-8.pdf",
+      "page": 3,
+      "section": null,
+      "origin": "vector",
+      "score": 0.7832461595535278,
+      "rrf_score": null,
+      "vector_rank": null,
+      "graph_rank": null,
+      "graph_relations": null,
+      "text": "Abstract Bullous pemphigoid is the most common autoimmune subepidermal blistering disease of the skin and mucous membranes. This disease typically affects the elderly and presents with itch and localised or generalised bullous lesions. In up to 20% of affected patients bullae may be completely absent, and only excoriations, prurigo-like lesions, eczematous lesions, urticated lesions, and/or infiltrated plaques are observed. The disease is significantly associated with neurological disorders. The morbidity of bullous pemphigoid and its impact on the quality of life are significant. So far, a limited number of national treatment guidelines have been proposed, but no common European consensus has emerged. This guideline for the treatment of bullous pemphigoid has been developed under the guidance of the European Dermatology Forum (EDF) in collaboration with the European Academy of Dermatology and Venereology (EADV). It summarises evidence-based and expert-based recommendations (S2 level)."
+    },
+    {
+      "reference": "S4",
+      "passage_id": "intechopen_58481_v4_sentence_0023",
+      "document_id": "intechopen_58481",
+      "title": "Wound Care in Immunobullous Disease",
+      "source": "IntechOpen",
+      "source_url": "https://www.intechopen.com/chapters/58481",
+      "page": null,
+      "section": "6.3. Wounds in bullous pemphigoid",
+      "origin": "vector",
+      "score": 0.7820071578025818,
+      "rrf_score": null,
+      "vector_rank": null,
+      "graph_rank": null,
+      "graph_relations": null,
+      "text": "Bullous pemphigoid has many different forms of its cutaneous presentation. There is a non-bullous, prodromal phase of the disease, the signs and symptoms are not always specific to bullous pemphigoid. For example, there can be mild to severe intractable pruritus alone or in association with excoriated, eczematous, papular and/or urticarial lesions that may remain for several weeks or months. At this phase, the only sign of the disease may be these nonspecific cutaneous findings [ 12 ]. At the bullous stage of bullous pemphigoid, the patient develops vesicles and bullae on an urticarial base. They commonly also have urticarial and infiltrated papules and plaques, which can present in an annular or figurate pattern. Unlike in pemphigus, these blisters are tense. They range from 1 to 4 cm in diameter, are filled with a clear fluid and persist for several days ( Figure 2 ). After they pop, they become eroded and crusted areas. Sometimes, the blister fluid becomes blood-tinged. Commonly, the lesions have symmetrical distribution patterns and they often present on the flexural aspects of the limbs and lower trunk, including the abdomen [ 12 ]. There are residual post inflammatory changes ranging from hyper- to hypopigmentation."
+    },
+    {
+      "reference": "S5",
+      "passage_id": "intechopen_58481_v4_sentence_0009",
+      "document_id": "intechopen_58481",
+      "title": "Wound Care in Immunobullous Disease",
+      "source": "IntechOpen",
+      "source_url": "https://www.intechopen.com/chapters/58481",
+      "page": null,
+      "section": "Figure 2.",
+      "origin": "vector",
+      "score": 0.7797632217407227,
+      "rrf_score": null,
+      "vector_rank": null,
+      "graph_rank": null,
+      "graph_relations": null,
+      "text": "Patient with bullous pemphigoid with intact bulla on lower leg. Mucous membrane pemphigoid is a very rare autoimmune subepithelial blistering disorder that has several notable features. It typically involves the mucosae, follows a sustained course, and tends to scar the affected areas. This disorder is a “disease phenotype” that encompasses a heterogeneous group of blistering disease, which tend to affect mucosal surfaces. Most patients have linear deposits of immunoglobulins and/or complement components along the epithelial basement membrane zone of the skin and mucosae. There are classically low levels of circulating anti-basement membrane autoantibodies detected in the serum of some patients, at a low titer. This disease is recurrent and progressive and can have serious complications. If atrophic scarring and fibrosis affect the conjunctivae, it can ultimately lead to blindness [ 7 ]. Epidermolysis bullosa acquisita (EBA) is also a very rare disease. It is an acquired subepidermal bullous disease in which the patient has autoimmunity to type VIII collagen, which is the major component of the anchoring fibrils of the dermal-epidermal junction."
+    }
+  ]
+}

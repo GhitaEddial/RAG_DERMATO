@@ -234,3 +234,101 @@ etre verifies separement.
 Ce projet constitue un prototype academique d'assistance
 documentaire en dermatologie, et non un outil de diagnostic
 ou de prescription medicale.
+
+---
+
+## Semaine 3 — Knowledge Graph, Hybrid RAG et Corrective RAG
+
+### Architecture
+
+```text
+Question ──► BGE-small + FAISS (top-20) ──┐
+        │                                  ├─► RRF (k=60) ─► top-5 ─► [Corrective : évaluation
+        └─► entités ─► Knowledge Graph ────┘                         cosinus + couverture d'entités
+             (lexique)  BFS 1-2 niveaux                              → 1 reformulation max → abstention]
+                        (top-20 passages justificatifs)                       │
+                                                                             ▼
+                                         Qwen2.5-3B (Ollama, JSON, T=0, 4096 ctx) ─► réponse + citations [S1..S5]
+```
+
+Trois configurations partagent le même code (`rag_core.py`) :
+
+| Configuration | Description |
+|---|---|
+| Vector RAG — baseline Week 2 | identique au `rag_final` du notebook 13 (top-5, seuil cosinus 0,62) |
+| Hybrid RAG — Vector + Graph | fusion RRF des listes vectorielle et graphe, même budget top-5 |
+| Hybrid Corrective RAG | variante corrective inspirée de CRAG : évaluation à règles, 1 correction max, abstention |
+
+### Nouveaux notebooks
+
+| Notebook | Rôle |
+|---|---|
+| `14_knowledge_graph.ipynb` | schéma, extraction par règles (négation / incertitude), normalisation, graphe NetworkX, PyVis, inspection d'un échantillon |
+| `15_graph_retrieval.ipynb` | détection d'entités, BFS limité à 1–2 niveaux, classement des passages justificatifs |
+| `16_hybrid_retrieval.ipynb` | Reciprocal Rank Fusion, origine des passages, contrôle du budget de 4 096 tokens |
+| `17_corrective_rag.ipynb` | critères de décision, correction, abstention, traces, différences avec CRAG |
+| `18_week3_tests.ipynb` | 8 questions × 3 configurations (24 exécutions), tableau comparatif, traces |
+
+### Choix technologiques
+
+- **NetworkX `MultiDiGraph`** + GraphML : suffisant pour ~100 entités, aucun serveur (pas de Neo4j / GraphRAG).
+- **Extraction à règles** (lexique de synonymes + déclencheurs entre deux entités d'une même phrase) plutôt que
+  Qwen : instantanée, déterministe, chaque triplet est vérifiable dans sa phrase source.
+- **RRF** : combine des rangs, donc pas besoin de comparer un cosinus et un score de graphe.
+- **Évaluateur à règles** : pas d'appel LLM supplémentaire ; le seuil 0,62 est appliqué au cosinus, jamais au score RRF.
+
+### Installation et lancement
+
+```bash
+conda activate ri-tp2
+pip install -r requirements.txt
+
+# 1. Artefacts finaux de la semaine 2 (dossier .cache non versionné) — une seule fois, ~10 min
+python rebuild_week2_index.py
+
+# 2. LLM local
+ollama serve              # si Ollama n'est pas déjà lancé
+ollama pull qwen2.5:3b
+
+# 3. Notebooks de la semaine 3 (dans l'ordre)
+jupyter nbconvert --to notebook --execute --inplace --ExecutePreprocessor.kernel_name=ri-tp2 \
+  notebooks/14_knowledge_graph.ipynb notebooks/15_graph_retrieval.ipynb \
+  notebooks/16_hybrid_retrieval.ipynb notebooks/17_corrective_rag.ipynb notebooks/18_week3_tests.ipynb
+
+# 4. Interface
+streamlit run app.py
+```
+
+Sous macOS, `rag_core.py` fixe `OMP_NUM_THREADS=1` et `KMP_DUPLICATE_LIB_OK=TRUE` pour éviter
+un crash silencieux dû au conflit OpenMP entre faiss et torch.
+
+### Fichiers générés
+
+| Fichier | Contenu |
+|---|---|
+| `rag_core.py` | code commun (retrieval vectoriel, graphe, RRF, corrective, génération) |
+| `app.py` | interface Streamlit |
+| `rebuild_week2_index.py` | reconstruction des passages sentence V4 et de l'index FAISS (code des notebooks 09–10) |
+| `data/kg/lexicon.json` | schéma : 7 types d'entités, synonymes, 7 relations |
+| `data/kg/dermatology_kg.graphml` | Knowledge Graph |
+| `data/kg/entities.csv`, `relations.csv`, `relation_evidence.jsonl` | entités, relations fusionnées, preuves (passage, document, source, URL, section, page, phrase) |
+| `data/kg/graph_stats.json` | statistiques |
+| `reports/week3/kg_subgraph.html` | visualisation interactive PyVis |
+| `reports/week3/kg_validation_grid.csv` | grille d'inspection (colonne `verdict_humain` à remplir) |
+| `reports/week3/tests/*.json` | 24 résultats de tests avec traces |
+| `reports/week3/week3_tests_table.csv`, `week3_tests_summary.csv` | tableaux comparatifs |
+| `reports/Etat_avancement_RAG_Semaine_3.pdf` | rapport d'avancement (2 pages) |
+
+### Principales observations (résultats réels, `notebooks/18_week3_tests.ipynb`)
+
+- Graphe : 131 entités, 225 relations, 526 preuves, sur 2 712 passages cliniques (EDF + BAD).
+- 24 exécutions : les 3 configurations répondent aux 7 questions médicales, s'abstiennent sur T6, aucune citation invalide.
+- La correction s'est déclenchée une fois (T6, 2 tentatives puis abstention).
+- Échec observé (N1, Hybrid) : des relations mal extraites ont injecté des passages hors sujet (Herpes Zoster, Lupus).
+
+### Limitations
+
+- Graphe dépendant du lexique, incomplet (2 relations seulement pour la gale) et bruité (tableaux, références).
+- Inspection documentaire d'un échantillon uniquement : aucune validation clinique.
+- 8 questions seulement : l'évaluation quantitative est prévue en semaine 4.
+- `rebuild_week2_index.py` réexécute aussi le nettoyage du notebook 09, qui écrit `data/processed/documents_cleaned_v2.jsonl`.

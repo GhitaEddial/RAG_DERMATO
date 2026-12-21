@@ -1,0 +1,132 @@
+entity,entity_type,degree,synonyms
+lichen sclerosus,Disease,24,
+squamous cell carcinoma,Disease,20,cutaneous squamous cell carcinoma; cscc
+acne,Disease,17,acne vulgaris
+psoriasis,Disease,16,plaque psoriasis; psoriasis vulgaris
+phototherapy,Treatment,14,nb-uvb; narrowband uvb; puva; uvb phototherapy; photochemotherapy
+urticaria,Disease,13,chronic spontaneous urticaria; hives
+lichen planus,Disease,12,
+photodynamic therapy,Treatment,11,pdt
+atopic dermatitis,Disease,11,atopic eczema; eczema
+pemphigus vulgaris,Disease,10,pemphigus
+vitiligo,Disease,9,
+pruritus,Symptom,8,itch; itching; itchy; nocturnal itch
+systemic corticosteroids,Treatment,8,oral corticosteroids; prednisolone; prednisone; corticosteroids
+scarring,Complication,8,scars; scar; atrophic scars
+topical corticosteroids,Treatment,7,topical corticosteroid; topical steroids; corticosteroid creams
+lupus erythematosus,Disease,7,cutaneous lupus erythematosus; systemic lupus erythematosus; discoid lupus
+surgical excision,Treatment,7,excision; surgery; mohs surgery; mohs micrographic surgery
+systemic sclerosis,Disease,7,scleroderma; morphea
+laser therapy,Treatment,7,laser; lasers
+intravenous immunoglobulin,Treatment,6,ivig
+secondary bacterial infection,Complication,6,secondary infection; bacterial superinfection; impetiginization
+basal cell carcinoma,Disease,6,basal cell carcinomas; bcc
+topical calcineurin inhibitors,Treatment,6,tacrolimus; pimecrolimus
+actinic keratosis,Disease,5,actinic keratoses; solar keratosis
+topical retinoids,Treatment,4,adapalene; tretinoin; retinoids; topical retinoid
+post-inflammatory hyperpigmentation,Complication,4,post-inflammatory pigmentation
+dermis,AnatomicalLocation,4,
+dermatomyositis,Disease,4,
+oral antibiotics,Treatment,4,doxycycline; minocycline; tetracyclines; lymecycline; antibiotics
+antihistamines,Treatment,4,h1-antihistamines; antihistamine
+face,AnatomicalLocation,4,facial; cheeks; forehead
+metastasis,Complication,4,metastases; metastatic disease
+trunk,AnatomicalLocation,4,chest; back
+ciclosporin,Treatment,4,cyclosporine; cyclosporin
+skin atrophy,Complication,3,atrophy
+diabetes mellitus,Disease,3,diabetes
+herpes simplex,Disease,3,genital herpes
+mucous membranes,AnatomicalLocation,3,mucosa; oral mucosa; mucosal
+apremilast,Treatment,3,
+plaque,Symptom,3,plaques; scaly plaques
+clinical examination,DiagnosticMethod,3,clinical diagnosis; physical examination; clinical inspection
+angioedema,Disease,3,
+pain,Symptom,3,painful; tenderness
+direct immunofluorescence,DiagnosticMethod,3,dif; immunofluorescence
+tinea,Disease,3,dermatophytosis; onychomycosis; ringworm
+biologics,Treatment,3,biologic therapy; biological therapy
+psychological distress,Complication,3,depression; anxiety; impaired quality of life; reduced quality of life
+immunosuppression,RiskFactor,3,immunocompromised; immunosuppressed; organ transplant recipients
+isotretinoin,Treatment,3,
+emollients,Treatment,3,emollient; moisturizers; moisturisers
+radiotherapy,Treatment,3,radiation therapy
+methotrexate,Treatment,3,
+skin biopsy,DiagnosticMethod,3,biopsy; histopathology; histology; histological examination
+hiv infection,Disease,3,hiv
+genital area,AnatomicalLocation,2,genitals; genitalia; anogenital
+papule,Symptom,2,papules
+scabies,Disease,2,crusted scabies; classical scabies
+infections,RiskFactor,2,streptococcal infection; infection
+pyoderma gangrenosum,Disease,2,
+tnf inhibitors,Treatment,2,adalimumab; infliximab; etanercept; anti-tnf
+teratogenicity,Complication,2,birth defects; teratogenic
+androgenetic alopecia,Disease,2,
+epidermolysis bullosa,Disease,2,
+scalp,AnatomicalLocation,2,
+cryotherapy,Treatment,2,
+contact dermatitis,Disease,2,allergic contact dermatitis; irritant contact dermatitis
+vesicle,Symptom,2,vesicles; blisters; blister; bullae
+rosacea,Disease,2,
+burning sensation,Symptom,2,burning
+microscopy,DiagnosticMethod,2,light microscopy; potassium hydroxide; koh
+photodermatosis,Disease,2,polymorphic light eruption
+herpes zoster,Disease,2,shingles
+warts,Disease,2,verruca; anogenital warts; genital warts
+5-fluorouracil,Treatment,2,fluorouracil
+imaging,DiagnosticMethod,2,ultrasound; ct scan; mri; pet-ct
+hormonal therapy,Treatment,2,oral contraceptives; combined oral contraceptive; spironolactone
+cutaneous lymphoma,Disease,2,mycosis fungoides; cutaneous t-cell lymphoma
+acitretin,Treatment,2,
+imiquimod,Treatment,2,
+hepatotoxicity,Complication,2,liver toxicity
+leg ulcer,Disease,2,venous leg ulcer; chronic wound
+cutaneous leishmaniasis,Disease,2,leishmaniasis
+comedones,Symptom,1,blackheads; whiteheads; comedone
+il-17 inhibitors,Treatment,1,secukinumab; ixekizumab; brodalumab; bimekizumab
+candidiasis,Disease,1,candidosis
+nails,AnatomicalLocation,1,nail
+fever,Symptom,1,
+bullous pemphigoid,Disease,1,
+immune checkpoint inhibitors,Treatment,1,pembrolizumab; nivolumab; ipilimumab; anti-pd-1
+omalizumab,Treatment,1,
+erosions,Symptom,1,erosion
+azelaic acid,Treatment,1,
+nodules,Symptom,1,nodule
+topical antibiotics,Treatment,1,clindamycin; erythromycin; fusidic acid; mupirocin
+metronidazole,Treatment,1,
+dermoscopy,DiagnosticMethod,1,dermatoscopy; dermoscopic
+contact sensitization,Complication,1,sensitization
+merkel cell carcinoma,Disease,1,
+melanoma,Disease,1,cutaneous melanoma; malignant melanoma
+sleep disturbance,Complication,1,sleep loss; sleep disturbances; insomnia
+lichenification,Symptom,1,
+dapsone,Treatment,1,
+inflammatory bowel disease,Disease,1,crohn's disease; ulcerative colitis
+pcr,DiagnosticMethod,1,polymerase chain reaction; naat; nucleic acid amplification
+patch testing,DiagnosticMethod,1,patch test; patch tests
+drug eruption,Disease,1,drug reaction; cutaneous adverse drug reaction
+erythema multiforme,Disease,1,
+extremities,AnatomicalLocation,1,limbs; arms; legs
+ivermectin,Treatment,1,
+ulceration,Symptom,1,ulcer; ulcers
+depigmentation,Symptom,1,depigmented macules; white patches; hypopigmentation
+hair follicles,AnatomicalLocation,1,pilosebaceous unit; hair follicle
+jak inhibitors,Treatment,1,baricitinib; upadacitinib; abrocitinib; ruxolitinib; jak inhibitor
+family history,RiskFactor,1,genetic predisposition; heredity
+benzoyl peroxide,Treatment,1,
+hands,AnatomicalLocation,1,hand; fingers; interdigital spaces; finger webs
+sunburn,RiskFactor,1,sunburns
+impetigo,Disease,1,
+obesity,RiskFactor,1,overweight
+stevens-johnson syndrome,Disease,1,toxic epidermal necrolysis
+il-23 inhibitors,Treatment,1,guselkumab; risankizumab; tildrakizumab; ustekinumab
+uv exposure,RiskFactor,1,ultraviolet radiation; uv radiation; sun exposure; sunlight exposure; ultraviolet exposure
+epidermis,AnatomicalLocation,1,
+hpv infection,RiskFactor,1,human papillomavirus; hpv
+sunscreen,Treatment,1,sunscreens; photoprotection
+botulinum toxin,Treatment,1,
+rituximab,Treatment,1,
+cellulitis,Disease,1,
+chronic pruritus,Disease,1,prurigo nodularis
+wheals,Symptom,1,wheal
+wet wrap therapy,Treatment,1,wet wraps

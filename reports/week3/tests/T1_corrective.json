@@ -1,0 +1,148 @@
+{
+  "test_id": "T1",
+  "type": "Definition",
+  "question": "What is vitiligo?",
+  "config": "corrective",
+  "best_score": 0.8401666879653931,
+  "graph_entities": [
+    "vitiligo"
+  ],
+  "graph_relations": [
+    "vitiligo —HAS_RISK_FACTOR→ sunburn",
+    "vitiligo —HAS_SYMPTOM→ depigmentation",
+    "vitiligo —TREATED_WITH→ phototherapy",
+    "vitiligo —TREATED_WITH→ topical calcineurin inhibitors",
+    "vitiligo —TREATED_WITH→ topical corticosteroids"
+  ],
+  "attempts": 1,
+  "final_query": "What is vitiligo?",
+  "trace": [
+    {
+      "step": "attempt_1",
+      "query": "What is vitiligo?",
+      "graph_depth": 1,
+      "decision": "CORRECT",
+      "best_cosine": 0.84,
+      "n_relevant": 5,
+      "question_entities": [
+        "vitiligo"
+      ],
+      "entity_coverage": 1.0,
+      "graph_supported": 3,
+      "reasons": []
+    },
+    {
+      "step": "refine",
+      "removed_passages": 0,
+      "kept": 5
+    },
+    {
+      "step": "generate"
+    }
+  ],
+  "answer": "Vitiligo is an acquired depigmenting disorder affecting 0.5% of the world population, without sex or racial differences, and can occur at any age. [S1]\nVitiligo is characterized by white patches, often symmetrical, which usually increase in size with time, corresponding to a substantial loss of functioning epidermal and sometimes hair follicle melanocytes. [S1]\nVitiligo is a psychologically devastating skin disease, associated with depression, stress, fear, shame, insecurity, sadness, and low self-esteem, which could lead to social isolation or even suicidal ideation. [S2]",
+  "raw_answer": "{\"items\": [\n    {\"text\": \"Vitiligo is an acquired depigmenting disorder affecting 0.5% of the world population, without sex or racial differences, and can occur at any age.\", \"source\": \"S1\"},\n    {\"text\": \"Vitiligo is characterized by white patches, often symmetrical, which usually increase in size with time, corresponding to a substantial loss of functioning epidermal and sometimes hair follicle melanocytes.\", \"source\": \"S1\"},\n    {\"text\": \"Vitiligo is a psychologically devastating skin disease, associated with depression, stress, fear, shame, insecurity, sadness, and low self-esteem, which could lead to social isolation or even suicidal ideation.\", \"source\": \"S2\"}\n]}",
+  "discarded_items": [],
+  "status": "answered_unverified",
+  "response_time": 12.5,
+  "citations": [
+    "S1",
+    "S2"
+  ],
+  "citations_valid": true,
+  "sources": [
+    {
+      "reference": "S1",
+      "passage_id": "edf_vitiligo_guideline_2011_v4_sentence_0004",
+      "document_id": "edf_vitiligo_guideline_2011",
+      "title": "European guideline: Vitiligo",
+      "source": "European Dermatology Forum",
+      "source_url": "https://www.guidelines.edf.one/files/guidelin-4.pdf",
+      "page": 6,
+      "section": null,
+      "origin": "both",
+      "score": 0.8121207356452942,
+      "rrf_score": 0.03058,
+      "vector_rank": 3,
+      "graph_rank": 8,
+      "graph_relations": [
+        "vitiligo —HAS_SYMPTOM→ depigmentation"
+      ],
+      "text": "Introduction Vitiligo is an acquired depigmenting disorder affecting 0.5% of the world population, without sex or racial differences. It affects all age groups (1,2). The etiopathogenic mechanisms of the disease are still poorly understood, and this has held back progress in diagnosis and treatment. Up until now, treatment guidelines have existed at national levels, but no common European viewpoint has emerged. This guideline for the treatment of segmental (SV) and non segmental (NSV) vitiligo has been developed by the members of the Vitiligo European Task Force (VETF) and other colleagues. It summarizes evidencebased and expert-based recommendations (S1 level). The consensus definition given to generalized/vulgaris or NSV by the VETF is the following (1): vitiligo vulgaris/NSV is an acquired chronic pigmentation disorder characterized by white patches, often symmetrical, which usually increase in size with time, corresponding to a substantial loss of functioning epidermal and sometimes hair follicle melanocytes. As it, the definition is not specific enough; thus, it needs to be completed by a list of disorders which may clinically overlap with NSV (the acquired generalised hypomelanoses), but which are clearly attributable to known etiologic factors."
+    },
+    {
+      "reference": "S2",
+      "passage_id": "intechopen_83589_v4_sentence_0001",
+      "document_id": "intechopen_83589",
+      "title": "Vitiligo: Pathogenesis, Clinical Features, and Treatment",
+      "source": "IntechOpen",
+      "source_url": "https://www.intechopen.com/chapters/83589",
+      "page": null,
+      "section": "1. Introduction",
+      "origin": "vector",
+      "score": 0.8401666879653931,
+      "rrf_score": 0.01639,
+      "vector_rank": 1,
+      "graph_rank": null,
+      "graph_relations": [],
+      "text": "Vitiligo is a pigmentation disorder characterized by depigmented macules and patches on the skin. The prevalence of vitiligo ranges from 0.4 to 2.0% worldwide. Vitiligo has no predilection for age, gender, racial background, or skin types [ 1 , 2 ]. The peak period of onset is between 10–30 years, although it can develop at any age [ 3 , 4 , 5 , 6 ]. Vitiligo is classified as an autoimmune disease having a genetic basis and an association with environmental factors, including chemical triggers, skin injury, sunburn, and virus infection. Vitiligo is considered to develop as a result of metabolic, oxidative stress, and cell detachment abnormalities [ 7 , 8 ]. Vitiligo is classified into two major forms: nonsegmental vitiligo (NSV) and segmental vitiligo (SV) [ 2 ]. Nonsegmental vitiligo includes acrofacial, mucosal, generalized, universal, mixed, and rare variants. Generalized vitiligo is the most common subtype which often involves the face and acral regions [ 9 ]. Vitiligo is a psychologically devastating skin disease, and it is associated with depression, stress, fear, shame, insecurity, sadness, and low self-esteem, which could lead to social isolation or even suicidal ideation [ 10 , 11 , 12 , 13 ]."
+    },
+    {
+      "reference": "S3",
+      "passage_id": "bad_dermatology_handbook_2020_v4_sentence_0062",
+      "document_id": "bad_dermatology_handbook_2020",
+      "title": "Dermatology: Handbook for Medical Students & Junior Doctors",
+      "source": "British Association of Dermatologists",
+      "source_url": "https://cdn.bad.org.uk/uploads/2021/12/29200247/Derm_Handbook_3rd-Edition-_Nov_2020-FINAL.pdf",
+      "page": 56,
+      "section": null,
+      "origin": "graph",
+      "score": 0.7142536640167236,
+      "rrf_score": 0.01639,
+      "vector_rank": null,
+      "graph_rank": 1,
+      "graph_relations": [
+        "vitiligo —TREATED_WITH→ topical corticosteroids",
+        "vitiligo —TREATED_WITH→ topical calcineurin inhibitors",
+        "vitiligo —HAS_RISK_FACTOR→ sunburn"
+      ],
+      "text": "Below are some of the common pigmentary disorders which can cause significant embarrassment and distress especially in the darker skin types. Vitiligo Description ● An acquired depigmenting disorder, where there is complete loss of pigment cells (melanocytes) Cause ● Thought to be an autoimmune disorder, where the innate immune system causes destruction or loss of melanocytes, leading to loss of pigment formation in the skin Presentation ● Presentation at any age A single patch or multiple patches of depigmentation (complete loss of pigment), often symmetrical ● Common sites are exposed areas such as face, hands, feet, as well as body folds and genitalia ● Favours sites of injury and this phenomenon is called the Koebner phenomenon ● Minimise skin injury as a cut, graze, or sunburn can potentially trigger a new patch of vitiligo ● Topical treatments such as topical steroids and calcineurin inhibitors (such as topical tacrolimus and pimecrolimus) Learning objectives: 1. Ability to formulate a differential diagnosis, describe the investigation and discuss the management in patients with: - vitiligo - melasma Pigmentary Disorders – Vitiligo"
+    },
+    {
+      "reference": "S4",
+      "passage_id": "intechopen_83589_v4_sentence_0002",
+      "document_id": "intechopen_83589",
+      "title": "Vitiligo: Pathogenesis, Clinical Features, and Treatment",
+      "source": "IntechOpen",
+      "source_url": "https://www.intechopen.com/chapters/83589",
+      "page": null,
+      "section": "1. Introduction",
+      "origin": "vector",
+      "score": 0.8186122179031372,
+      "rrf_score": 0.01613,
+      "vector_rank": 2,
+      "graph_rank": null,
+      "graph_relations": [],
+      "text": "Vitiligo is a psychologically devastating skin disease, and it is associated with depression, stress, fear, shame, insecurity, sadness, and low self-esteem, which could lead to social isolation or even suicidal ideation [ 10 , 11 , 12 , 13 ]. Therefore, vitiligo has considerable psychological and social effects on daily life [ 3 ]."
+    },
+    {
+      "reference": "S5",
+      "passage_id": "edf_vitiligo_guideline_2011_v4_sentence_0016",
+      "document_id": "edf_vitiligo_guideline_2011",
+      "title": "European guideline: Vitiligo",
+      "source": "European Dermatology Forum",
+      "source_url": "https://www.guidelines.edf.one/files/guidelin-4.pdf",
+      "page": 12,
+      "section": null,
+      "origin": "graph",
+      "score": 0.6268228888511658,
+      "rrf_score": 0.01613,
+      "vector_rank": null,
+      "graph_rank": 2,
+      "graph_relations": [
+        "vitiligo —TREATED_WITH→ phototherapy"
+      ],
+      "text": "Phototherapies Photochemotherapies (PUVA, KUVA) Photochemotherapy (PUVA) combines the use of psoralens with long wave (320-340 nm) ultraviolet A (UVA) radiation, producing a beneficial effect that cannot be achieved by the two components separately. Psoralens can be given orally or topically (solutions, creams or bath formulations) followed by exposure to UVA. PUVA-induced stimulation of melanogenesis involves the photoconjugation of psoralens to DNA in melanocytes followed by proliferation of melanocytes, increased formation and melanization of melanosomes, increased transfer of melanosomes to keratinocytes, and activation and increased synthesis of tyrosinase via stimulation of cAMP (31,32,33). NB-UVB and targeted phototherapies The introduction of narrowband 311 nanometer UVB (NB UVB) in the early eighties of the last century has evolved into one of the major accomplishments in the field of phototherapy. NB UVB currently represents the phototherapy of choice for active and/or widespread vitiligo. Side effects are less frequent than in PUVA therapy and efficacy is at least equivalent (34,35). Targeted phototherapy devices (Excimer laser or lamp) deliver light in the UVB range (peak at 308 nm) and are particularly suitable to treat localized disease (36)."
+    }
+  ]
+}

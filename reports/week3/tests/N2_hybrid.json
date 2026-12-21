@@ -1,0 +1,126 @@
+{
+  "test_id": "N2",
+  "type": "Multi-hop",
+  "question": "What are the risk factors for squamous cell carcinoma and how is it diagnosed?",
+  "config": "hybrid",
+  "best_score": 0.825472891330719,
+  "graph_entities": [
+    "squamous cell carcinoma"
+  ],
+  "graph_relations": [
+    "squamous cell carcinoma —DIAGNOSED_WITH→ imaging",
+    "squamous cell carcinoma —HAS_RISK_FACTOR→ immunosuppression",
+    "squamous cell carcinoma —MAY_CAUSE→ metastasis",
+    "squamous cell carcinoma —MAY_CAUSE→ scarring"
+  ],
+  "attempts": 1,
+  "answer": "Diagnosis involves a keratotic, ill-defined nodule that may ulcerate. Treatment of choice is surgical excision, with Mohs micrographic surgery for ill-defined, large, recurrent tumours and radiotherapy for large, non-resectable tumours. [S5]",
+  "raw_answer": "{\"items\": [\n    {\"text\": \"Squamous cell carcinoma (SCC) risk factors include excessive UV exposure, pre-malignant skin conditions, chronic inflammation, immunosuppression, and genetic predisposition [S1, S4].\", \"source\": \"S1\"},\n    {\"text\": \"Diagnosis involves a keratotic, ill-defined nodule that may ulcerate [S5]. Treatment of choice is surgical excision, with Mohs micrographic surgery for ill-defined, large, recurrent tumours and radiotherapy for large, non-resectable tumours [S5].\", \"source\": \"S5\"}\n]}",
+  "discarded_items": [
+    {
+      "text": "Squamous cell carcinoma (SCC) risk factors include excessive UV exposure, pre-malignant skin conditions, chronic inflammation, immunosuppression, and genetic predisposition [S1, S4].",
+      "source": "S1"
+    }
+  ],
+  "status": "answered_partial_unverified",
+  "response_time": 18.27,
+  "citations": [
+    "S5"
+  ],
+  "citations_valid": true,
+  "sources": [
+    {
+      "reference": "S1",
+      "passage_id": "edf_squamous_cell_carcinoma_eado_guideline_part_i_epidemiology_diagnostics_and_preve_2026_v4_sentence_0005",
+      "document_id": "edf_squamous_cell_carcinoma_eado_guideline_part_i_epidemiology_diagnostics_and_preve_2026",
+      "title": "European guideline: Squamous cell carcinoma — Guideline Part I: Epidemiology, diagnostics and prevention",
+      "source": "European Dermatology Forum",
+      "source_url": "https://www.guidelines.edf.one/files/guideline-part-i-epidemiology-diagnostics-and-prevention.pdf",
+      "page": 2,
+      "section": null,
+      "origin": "both",
+      "score": 0.7533796429634094,
+      "rrf_score": 0.02699,
+      "vector_rank": 20,
+      "graph_rank": 9,
+      "graph_relations": [
+        "squamous cell carcinoma —DIAGNOSED_WITH→ imaging"
+      ],
+      "text": "ad Coimbra Hospital and University Centre, Coimbra, Portugal ae Department of Dermatology, University of Trieste, Italy af Department of Dermatovenereology, Third Faculty of Medicine, Charles University, Prague, Czech Republic ag Department of Melanoma and Surgical Oncology, Institute of Academic Surgery, Royal Prince Alfred Hospital, Sydney, New South Wales, Australia ah Faculty of Medicine & Health, University of Sydney, Sydney, New South Wales, Australia ai Melanoma Institute Australia, Sydney, New South Wales, Australia aj University Medical Center Utrecht & Princess M´axima Center, Utrecht 3584 CS, the Netherlands ak Comprehensive Cancer Center Munich, Technical University Munich & Ludwig Maximilian University, Munich, Germany al Division of Cancer Sciences, University of Manchester; Department of Medical Oncology, Christie NHS Foundation Trust, Manchester, University of Manchester, United Kingdom am University of Perugia, Perugia, Italy an Dermatology Department of Hospital Clinic of Barcelona, University of Barcelona, IDIBAPS, CIBER de enfermedades raras, Instituto Carlos III, Spain A R T I C L E I N F O Key words: Invasive cutaneous squamous cell carcinoma Advanced Low-risk High-risk Common primary CSCC Locally advanced CSCC Metastatic CSCC Diagnosis Prognosis Staging Imaging Prevention Chemoprevention Immunosuppression A B S T R A C T Invasive cutaneous squamous cell carcinoma (CSCC) is one"
+    },
+    {
+      "reference": "S2",
+      "passage_id": "edf_squamous_cell_carcinoma_eado_guideline_part_ii_treatment_2026_v4_sentence_0088",
+      "document_id": "edf_squamous_cell_carcinoma_eado_guideline_part_ii_treatment_2026",
+      "title": "European guideline: Squamous cell carcinoma — Guideline Part II: Treatment",
+      "source": "European Dermatology Forum",
+      "source_url": "https://www.guidelines.edf.one/files/guideline-part-ii-treatment0.pdf",
+      "page": 18,
+      "section": null,
+      "origin": "both",
+      "score": 0.7560521364212036,
+      "rrf_score": 0.02671,
+      "vector_rank": 18,
+      "graph_rank": 12,
+      "graph_relations": [
+        "squamous cell carcinoma —HAS_RISK_FACTOR→ immunosuppression"
+      ],
+      "text": "Risk assessment for multiple tumors: Patients with multiple CSCCs are at higher risk for nodal disease and local recurrence. Thus, patients with multiple tumors (> 2–10 tumors) would benefit form close surveillance programs, especially when asso ciated with immunosuppression [230]. The development of new sec ondary primary CSCCs is a common problem, especially in high-risk patients. These include patients with field cancerization of the face, hands and capillitium as well as chronic immunosuppression. The aim here is to detect and treat secondary PEK at an early stage. Secondary prevention of PEK also includes early treatment of precursor lesions such as AK. Risk assessment for immunocompromised patients: Solid organ transplant recipients (SOTRs) have a 100-fold increased risk of squamous cell carcinoma (SCC), and they may develop more aggressive SCCs compared with immunocompetent individuals. It has been shown that close dermatological surveillance along with field related treatments may reduce an aggressive course of disease [231]. Further patients at high risk of further primary tumors are those with hemato logical comorbidities, genetic predisposition, previous multiple PEK."
+    },
+    {
+      "reference": "S3",
+      "passage_id": "edf_squamous_cell_carcinoma_eado_guideline_part_ii_treatment_2026_v4_sentence_0095",
+      "document_id": "edf_squamous_cell_carcinoma_eado_guideline_part_ii_treatment_2026",
+      "title": "European guideline: Squamous cell carcinoma — Guideline Part II: Treatment",
+      "source": "European Dermatology Forum",
+      "source_url": "https://www.guidelines.edf.one/files/guideline-part-ii-treatment0.pdf",
+      "page": 19,
+      "section": null,
+      "origin": "vector",
+      "score": 0.825472891330719,
+      "rrf_score": 0.01639,
+      "vector_rank": 1,
+      "graph_rank": null,
+      "graph_relations": [],
+      "text": "As the independent prognostic effect of risk factors has not been consistently studied, an individual risk assessment is advised to guide follow-up decisions. The more the risk factors the higher the risk. ** based on individual risk factor profile *** OTR, hematologic diseases associated with immunosuppression or genetic disorders prone to develop cSCC (xeroderma pigmentosum, dysplasia verruciformis) 1 Lymph node ultrasonography should be performed in patients with a risk factor(s)*-or with unclear palpation findings and in cases of locally advanced and metastatic squamous cell carcinoma of the skin."
+    },
+    {
+      "reference": "S4",
+      "passage_id": "edf_squamous_cell_carcinoma_eado_guideline_part_i_epidemiology_diagnostics_and_preve_2026_v4_sentence_0023",
+      "document_id": "edf_squamous_cell_carcinoma_eado_guideline_part_i_epidemiology_diagnostics_and_preve_2026",
+      "title": "European guideline: Squamous cell carcinoma — Guideline Part I: Epidemiology, diagnostics and prevention",
+      "source": "European Dermatology Forum",
+      "source_url": "https://www.guidelines.edf.one/files/guideline-part-i-epidemiology-diagnostics-and-prevention.pdf",
+      "page": 6,
+      "section": null,
+      "origin": "graph",
+      "score": 0.7101604342460632,
+      "rrf_score": 0.01639,
+      "vector_rank": null,
+      "graph_rank": 1,
+      "graph_relations": [
+        "squamous cell carcinoma —HAS_RISK_FACTOR→ immunosuppression",
+        "squamous cell carcinoma —MAY_CAUSE→ metastasis",
+        "squamous cell carcinoma —MAY_CAUSE→ scarring"
+      ],
+      "text": "years from the primary CSCC and the usual site of metastasis was the head and neck or parotid lymph nodes (73.6%). [37] The risk of metastasis is higher for tumors with multiple risk factors. [41] Of note, disease-specific death has been reported to occur not only as a result from metastasis but also due to local complications and underlying tis sue destruction in laCSCC. [42] In addition, several studies have shown worse outcomes for CSCC in immunosuppressed patients compared to immunocompetent patients. [34,43–46] In immunosuppressed patients, loco-regional recurrence was more common [43], the risk of metastatic CSCC at least doubled [37] and outcomes for advanced disease were significantly worse [47]. Patients with epidermolysis bullosa also have a high risk of early-onset, aggressive and often multiple CSCCs developing at sites of chronic skin blistering and scarring and a particularly high rate of disease-specific death. [48] 3.2."
+    },
+    {
+      "reference": "S5",
+      "passage_id": "bad_dermatology_handbook_2020_v4_sentence_0046",
+      "document_id": "bad_dermatology_handbook_2020",
+      "title": "Dermatology: Handbook for Medical Students & Junior Doctors",
+      "source": "British Association of Dermatologists",
+      "source_url": "https://cdn.bad.org.uk/uploads/2021/12/29200247/Derm_Handbook_3rd-Edition-_Nov_2020-FINAL.pdf",
+      "page": 44,
+      "section": null,
+      "origin": "vector",
+      "score": 0.7931395173072815,
+      "rrf_score": 0.01613,
+      "vector_rank": 2,
+      "graph_rank": null,
+      "graph_relations": [],
+      "text": "Squamous cell carcinoma Description ● A locally invasive malignant tumour of the epidermal keratinocytes or its appendages, which has the potential to metastasise Causes ● Risk factors include excessive UV exposure, pre-malignant skin conditions (e.g. actinic keratoses), chronic inflammation (e.g. leg ulcers, wound scars), immunosuppression and genetic predisposition Presentation ● Keratotic (e.g. scaly, crusty), ill-defined nodule which may ulcerate ● Surgical excision - treatment of choice ● Mohs micrographic surgery – may be necessary for ill-defined, large, recurrent tumours ● Radiotherapy - for large, non-resectable tumours Prognosis ● Depends on tumour size, site, histological pattern, depth of invasion, perineural involvement, and immunosuppression Squamous cell carcinoma – adjacent to ear (left) and glans penis (right) Skin Cancer – Squamous cell carcinoma"
+    }
+  ]
+}

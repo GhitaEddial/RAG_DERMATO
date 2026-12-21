@@ -1,0 +1,142 @@
+{
+  "test_id": "N1",
+  "type": "Multi-hop",
+  "question": "What complications can occur in atopic dermatitis and how are they treated?",
+  "config": "corrective",
+  "best_score": 0.7972797155380249,
+  "graph_entities": [
+    "atopic dermatitis"
+  ],
+  "graph_relations": [
+    "atopic dermatitis —HAS_RISK_FACTOR→ immunosuppression",
+    "atopic dermatitis —TREATED_WITH→ systemic corticosteroids",
+    "atopic dermatitis —TREATED_WITH→ topical calcineurin inhibitors"
+  ],
+  "attempts": 1,
+  "final_query": "What complications can occur in atopic dermatitis and how are they treated?",
+  "trace": [
+    {
+      "step": "attempt_1",
+      "query": "What complications can occur in atopic dermatitis and how are they treated?",
+      "graph_depth": 1,
+      "decision": "CORRECT",
+      "best_cosine": 0.797,
+      "n_relevant": 5,
+      "question_entities": [
+        "atopic dermatitis"
+      ],
+      "entity_coverage": 1.0,
+      "graph_supported": 2,
+      "reasons": []
+    },
+    {
+      "step": "refine",
+      "removed_passages": 0,
+      "kept": 5
+    },
+    {
+      "step": "generate"
+    }
+  ],
+  "answer": "Atopic dermatitis can lead to microorganisms infections, particularly Staphylococcus aureus, and skin infections such as bacterial infections and acute inflammatory responses. [S1]\nEyelid dermatitis and chronic blepharitis can result in visual impairment from corneal scarring and other ocular complications like atopic keratoconjunctivitis, vernal conjunctivitis, and keratoconus. [S1]\nManagement of atopic dermatitis is important to prevent these complications, and patient education is a key factor in improving health outcomes. [S1]",
+  "raw_answer": "{\"items\": [\n    {\"text\": \"Atopic dermatitis can lead to microorganisms infections, particularly Staphylococcus aureus, and skin infections such as bacterial infections and acute inflammatory responses.\", \"source\": \"S1\"},\n    {\"text\": \"Eyelid dermatitis and chronic blepharitis can result in visual impairment from corneal scarring and other ocular complications like atopic keratoconjunctivitis, vernal conjunctivitis, and keratoconus.\", \"source\": \"S1\"},\n    {\"text\": \"Management of atopic dermatitis is important to prevent these complications, and patient education is a key factor in improving health outcomes.\", \"source\": \"S1\"}\n]}",
+  "discarded_items": [],
+  "status": "answered_unverified",
+  "response_time": 12.12,
+  "citations": [
+    "S1"
+  ],
+  "citations_valid": true,
+  "sources": [
+    {
+      "reference": "S1",
+      "passage_id": "intechopen_29042_v4_sentence_0001",
+      "document_id": "intechopen_29042",
+      "title": "Thinking Atopic Dermatitis Treatment Differently: Specific Immunotherapy as an Option",
+      "source": "IntechOpen",
+      "source_url": "https://www.intechopen.com/chapters/29042",
+      "page": 1,
+      "section": null,
+      "origin": "vector",
+      "score": 0.7972797155380249,
+      "rrf_score": 0.01639,
+      "vector_rank": 1,
+      "graph_rank": null,
+      "graph_relations": [],
+      "text": "Itching is the most relevant and common symptom of atopic dermatitis. Scratching and rubbing in response to itching irritates the skin, increases inflammation, and actually increases itchiness. Itching is a particular problem during sleep when conscious control of scratching is lost. The appearance of the skin that is affected by atopic dermatitis depends on the amount of scratching and the presence of secondary skin infections. The skin may be red and scaly, be thick and leathery, contain small raised bumps, or leak fluid and become crusty and infected. These features can also be found in people who do not have atopic dermatitis or who have other types of skin disorders. Atopic dermatitis may also affect the skin around the eyes, the eyelids, and the eyebrows and lashes. Scratching and rubbing the eye area can cause the skin to redden and swell. Some people with atopic dermatitis develop an extra fold of skin under their eyes. Patchy loss of eyebrows and eyelashes may also result from scratching or rubbing. In addition clinically unaffected skin in AD is not normal. It is frequently dry and has a greater irritant skin response than normal healthy skin7."
+    },
+    {
+      "reference": "S2",
+      "passage_id": "edf_herpes_zoster_guideline_part_ii_treatment_2017_v4_sentence_0012",
+      "document_id": "edf_herpes_zoster_guideline_part_ii_treatment_2017",
+      "title": "European guideline: Herpes Zoster — Guideline Part II: Treatment",
+      "source": "European Dermatology Forum",
+      "source_url": "https://www.guidelines.edf.one/files/guideline-part-ii-treatment-2.pdf",
+      "page": 3,
+      "section": null,
+      "origin": "graph",
+      "score": 0.6864518523216248,
+      "rrf_score": 0.01639,
+      "vector_rank": null,
+      "graph_rank": 1,
+      "graph_relations": [
+        "atopic dermatitis —TREATED_WITH→ systemic corticosteroids",
+        "atopic dermatitis —HAS_RISK_FACTOR→ immunosuppression"
+      ],
+      "text": "with \u0001 moderate to severe zoster-associated pain \u0001 haemorrhagic or necrotizing lesions \u0001 >1 segment involved \u0001 aberrant vesicles/satellite lesions \u0001 involvement of mucous membranes -HZ in immunocompromised patients -HZ in patients with severe predisposing skin diseases (e.g. atopic dermatitis) -HZ in children and adolescents under long-term treatment with salicylic acid or corticosteroids Clinical consensus; Tyring et al. 19957; McKendrick et al. 19863; Huff et al. 19884; Wood et al. 19885; Beutner et al. 19959; Lin et al. 200110; Shen et al. 200411; Shafran et al. 200412; Wassilew et al. 200313; Tyring et al. 200014; Degreef et al. 199415; Ono et al. 201216; Balfour et al. 198323; Wutzler et al. 199524; Shepp et al. 198625 #19 In patients younger than 50 years of age who present with HZ of the trunk or extremities, without being at risk of or displaying signs of a complicated course, we suggest initiating an antiviral medication."
+    },
+    {
+      "reference": "S3",
+      "passage_id": "intechopen_29039_v4_sentence_0018",
+      "document_id": "intechopen_29039",
+      "title": "Clinical Management of Atopic Dermatitis",
+      "source": "IntechOpen",
+      "source_url": "https://www.intechopen.com/chapters/29039",
+      "page": 7,
+      "section": null,
+      "origin": "vector",
+      "score": 0.7903052568435669,
+      "rrf_score": 0.01613,
+      "vector_rank": 2,
+      "graph_rank": null,
+      "graph_relations": [],
+      "text": "Comparison studies with PUVA are limited. Short-term adverse events of UV phototherapy are mild and include: erythema, pruritis, and pigmentation. Potential long-term adverse effects include: premature skin aging, and cutaneous malignancies (Leung, et al. 2004). UV phototherapy is proven to be an effective method of therapy, because of this it is usually used as a second or third line of treatment. 7.1.5 Psychological approaches Patients with atopic dermatitis are shown to have significant issues with anxiety, anger, and emotional stress (Bender 2002). They usually respond to embarrassment, frustration, anxiety, or other upsetting events with increased pruritis and scratching (Kodama, et al. 1999). Although emotional factors do not cause atopic dermatitis, studies show that psychological techniques, such as stress reduction approaches, behavior modifications, and group counseling sessions may reduce the exacerbation of atopic dermatitis, particularly those prone to habitual scratching (Melin, et al. 1986). 7.2 Pharmacological therapies 7.2.1 Nonprescription therapies 7.2.1.1 Antihistamines Oral antihistamines are usually recommended for pruritis. However, a recent study of 16 trials showed no little evidence associated with the relief of pruritis with sedating or nonsedating antihistamines (Klein & Clark, 1999). These observations, however, do not exclude the possibility that individual patients may benefit from antihistamines."
+    },
+    {
+      "reference": "S4",
+      "passage_id": "edf_cutaneous_lupus_erythematosus_cle_guideline_part_ii_treatment_2018_v4_sentence_0016",
+      "document_id": "edf_cutaneous_lupus_erythematosus_cle_guideline_part_ii_treatment_2018",
+      "title": "European guideline: Cutaneous Lupus erythematosus — Guideline Part II: Treatment",
+      "source": "European Dermatology Forum",
+      "source_url": "https://www.guidelines.edf.one/files/guideline-part-ii-treatment.pdf",
+      "page": 11,
+      "section": null,
+      "origin": "graph",
+      "score": 0.6667507290840149,
+      "rrf_score": 0.01613,
+      "vector_rank": null,
+      "graph_rank": 2,
+      "graph_relations": [
+        "atopic dermatitis —TREATED_WITH→ topical calcineurin inhibitors"
+      ],
+      "text": "telangiectasia, and steroid-induced rosacea-like dermatitis, treatment with topical corticosteroids should be intermittent and not exceed an application of more than a few weeks. Recommendations  We recommend topical corticosteroids as first-line treatment for a time limited up to some weeks in all CLE lesions.  In patients with widespread disease and/or the risk of scarring, we recommend concomitant treatment with antimalarials. Calcineurin Inhibitors Currently available topical calcineurin inhibitors (0.03% and 0.1% tacrolimus ointment, 1% pimecrolimus cream) have been licensed for the use in patients with atopic dermatitis. In addition, several studies documented the efficacy of topical calcineurin inhibitors in other inflammatory skin conditions including CLE [36, 37]. The major advantage of these agents is their better safety profile if compared with topical corticosteroids – these compounds do not cause any skin atrophy, purpura, or telangiectasia. A multicenter, randomized, double-blind, vehicle-controlled trial by Kuhn and co-workers [38] included 30 patients with various CLE subtypes. Significant improvement was observed for edema and erythema of CLE lesions using 0.1% tacrolimus ointment compared to the vehicle, while no effect was seen on desquamation and hypertrophy as well as on subjective symptoms, such as dysesthesia."
+    },
+    {
+      "reference": "S5",
+      "passage_id": "intechopen_29039_v4_sentence_0034",
+      "document_id": "intechopen_29039",
+      "title": "Clinical Management of Atopic Dermatitis",
+      "source": "IntechOpen",
+      "source_url": "https://www.intechopen.com/chapters/29039",
+      "page": 13,
+      "section": null,
+      "origin": "vector",
+      "score": 0.7887405157089233,
+      "rrf_score": 0.01587,
+      "vector_rank": 3,
+      "graph_rank": null,
+      "graph_relations": [],
+      "text": "of inhibition of IL-4; synthesis inhibitors, binding site inhibitors, and inhibiting intracellular signal transduction. Suplatast tosylate is an example of a synthesis inhibitor developed in Japan and may prove useful for steroid resistant asthma, but data about possible effects in atopic dermatitis are lacking. There are several compounds being studied as therapeutic agents inhibiting the binding site and signal transduction (Hennekes & Asadullah 2002). 8. Complications If AD is not appropriately treated there can be several complications that can arise. It is shown that patients with atopic dermatitis are more susceptible to microorganisms, particularly S. aureus. Untreated lesions can result in bacterial infections, and acute inflammatory responses of the skin. Patients with atopic dermatitis can also present with eyelid dermatitis, nipple dermatitis, and cheilitis of the lips. Eyelid dermatitis and chronic blepharitis can result in visual impairment from corneal scarring. Other ocular complications include atopic keratoconjunctivitis, vernal conjunctivitis, and keratoconus (Leung, et al. 2003). Management of AD is important in the prevention of other conditions. 9. Role of a clinician Patient education, in addition to treatment, is a factor that can drastically help improve the health of any patient."
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "test_id": "T3",
+  "type": "Pathophysiology",
+  "question": "What is the role of the immune system in psoriasis?",
+  "config": "hybrid",
+  "best_score": 0.8615515828132629,
+  "graph_entities": [
+    "psoriasis"
+  ],
+  "graph_relations": [
+    "psoriasis —HAS_SYMPTOM→ burning sensation",
+    "psoriasis —HAS_SYMPTOM→ pain",
+    "psoriasis —HAS_SYMPTOM→ plaque",
+    "psoriasis —HAS_SYMPTOM→ pruritus",
+    "psoriasis —TREATED_WITH→ apremilast",
+    "psoriasis —TREATED_WITH→ jak inhibitors",
+    "psoriasis —TREATED_WITH→ tnf inhibitors"
+  ],
+  "attempts": 1,
+  "answer": "The immune system plays a crucial role in psoriasis, with complex interactions between an altered immune system, genetic factors, autoantigens, lifestyle, and environmental factors leading to a chronic inflammatory skin disorder. [S5]\nIn psoriasis, the immune system is T-cell mediated autoimmune condition, involving both innate and specific immune cells in the pathogenesis of the disease. [S5]\nThe immune system is involved in the pathogenesis of psoriasis through aberrant interactions between immune cells and resident hyper-proliferative keratinocytes, mediated by immune and non-immune related molecules. [S5]",
+  "raw_answer": "{\"items\": [\n    {\"text\": \"The immune system plays a crucial role in psoriasis, with complex interactions between an altered immune system, genetic factors, autoantigens, lifestyle, and environmental factors leading to a chronic inflammatory skin disorder.\", \"source\": \"S5\"},\n    {\"text\": \"In psoriasis, the immune system is T-cell mediated autoimmune condition, involving both innate and specific immune cells in the pathogenesis of the disease.\", \"source\": \"S5\"},\n    {\"text\": \"The immune system is involved in the pathogenesis of psoriasis through aberrant interactions between immune cells and resident hyper-proliferative keratinocytes, mediated by immune and non-immune related molecules.\", \"source\": \"S5\"}\n]}",
+  "discarded_items": [],
+  "status": "answered_unverified",
+  "response_time": 18.26,
+  "citations": [
+    "S5"
+  ],
+  "citations_valid": true,
+  "sources": [
+    {
+      "reference": "S1",
+      "passage_id": "intechopen_44173_v4_sentence_0032",
+      "document_id": "intechopen_44173",
+      "title": "Psoriasis — Types, Causes and Medication",
+      "source": "IntechOpen",
+      "source_url": "https://www.intechopen.com/chapters/44173",
+      "page": null,
+      "section": "3. Pesoriasis causes",
+      "origin": "vector",
+      "score": 0.8615515828132629,
+      "rrf_score": 0.01639,
+      "vector_rank": 1,
+      "graph_rank": null,
+      "graph_relations": [],
+      "text": "The inflammatory cytokines such as tumor necrosis factor (TNF) are likely to play major pathogenic roles in this disease and that other types of inflammatory leucocytes may also serve key pathogenic functions. Here we will review some recent works on psoriasis that advances our overall understanding of disease pathophysiology regarding neuroendocrine immunology. The concept of Psoriasis & Supersystems considers site of recognition, skin barrier in the sympathetic nervous (beta2 adenoceptors) and immune systems. Psoriasis & supersystems The brain and the immune system, or the “supersystems”, a term recently coined by Tada (1997), are the two major adaptive systems of the body [ 36 ]. Although the immune system has been often regarded as autonomous, the last two to three decades provided strong evidence that the central nervous system (CNS) receives messages from the immune system and vice versa messages from the brain modulate immune functions. Thus, the brain and the immune system are involved in functionally relevant cross-talk, whose main function is to maintain homeostasis [ 37 ]. In psoriasis it seems that the most important components of these supersystems are ß2 adenoceptors and tumor necrosis factor alpha (TNFα)."
+    },
+    {
+      "reference": "S2",
+      "passage_id": "bad_dermatology_handbook_2020_v4_sentence_0055",
+      "document_id": "bad_dermatology_handbook_2020",
+      "title": "Dermatology: Handbook for Medical Students & Junior Doctors",
+      "source": "British Association of Dermatologists",
+      "source_url": "https://cdn.bad.org.uk/uploads/2021/12/29200247/Derm_Handbook_3rd-Edition-_Nov_2020-FINAL.pdf",
+      "page": 51,
+      "section": null,
+      "origin": "graph",
+      "score": 0.7075358629226685,
+      "rrf_score": 0.01639,
+      "vector_rank": null,
+      "graph_rank": 1,
+      "graph_relations": [
+        "psoriasis —HAS_SYMPTOM→ pruritus",
+        "psoriasis —HAS_SYMPTOM→ plaque",
+        "psoriasis —HAS_SYMPTOM→ pain",
+        "psoriasis —HAS_SYMPTOM→ burning sensation"
+      ],
+      "text": "(comedolytic and anti-inflammatory properties) ● Oral therapies (for moderate to severe acne) - oral antibiotics, and anti-androgens (in females) ● Oral retinoids (for severe acne) Complications ● Post-inflammatory hyperpigmentation, scarring, deformity, psychological and social effects Psoriasis Description ● A chronic inflammatory skin disease due to hyperproliferation of keratinocytes and inflammatory cell infiltration Types ● Chronic plaque psoriasis is the most common type ● Other types include guttate (raindrop lesions), seborrhoeic (naso-labial and retro-auricular), flexural (body folds), pustular (palmar-plantar), and erythrodermic (total body redness) Epidemiology ● Affects about 2% of the population in the UK Causes ● Complex interaction between genetic, immunological and environmental factors ● Precipitating factors include trauma (which may produce a Köebner phenomenon), infection (e.g. tonsillitis), drugs, stress, and alcohol Presentation ● Well-demarcated erythematous scaly plaques ● in richly pigmented skin psoriasis can present as dark brown, grey or purple patches or plaques ● Lesions can sometimes be itchy, burning or painful ● Common on the extensor surfaces of the body and over scalp ● Auspitz sign (scratch and gentle removal of scales cause capillary bleeding) ● 50% have associated nail changes (e.g. pitting, onycholysis) ● 5-8% suffer from associated psoriatic arthropathy - symmetrical polyarthritis, asymmetrical oligomonoarthritis, lone"
+    },
+    {
+      "reference": "S3",
+      "passage_id": "intechopen_55538_v4_sentence_0000",
+      "document_id": "intechopen_55538",
+      "title": "Immune System Links Psoriasis-Mediated Inflammation to Cardiovascular Diseases via Traditional and Non-Traditional Cardiovascular Risk Factors",
+      "source": "IntechOpen",
+      "source_url": "https://www.intechopen.com/chapters/55538",
+      "page": null,
+      "section": "Abstract",
+      "origin": "vector",
+      "score": 0.8451050519943237,
+      "rrf_score": 0.01613,
+      "vector_rank": 2,
+      "graph_rank": null,
+      "graph_relations": [],
+      "text": "Background. Cutaneous psoriasis and psoriatic arthritis increase the risk of cardiovascular diseases though the reasons are not clear. Here we discuss the role of the immune system in atherosclerosis and of the proinflammatory status in psoriasis and psoriatic arthritis diseases."
+    },
+    {
+      "reference": "S4",
+      "passage_id": "edf_pruritus_guideline_2019_v4_sentence_0102",
+      "document_id": "edf_pruritus_guideline_2019",
+      "title": "European guideline: Pruritus",
+      "source": "European Dermatology Forum",
+      "source_url": "https://www.guidelines.edf.one/files/guideline-12.pdf",
+      "page": 44,
+      "section": null,
+      "origin": "graph",
+      "score": 0.677574098110199,
+      "rrf_score": 0.01613,
+      "vector_rank": null,
+      "graph_rank": 2,
+      "graph_relations": [
+        "psoriasis —TREATED_WITH→ apremilast",
+        "psoriasis —TREATED_WITH→ tnf inhibitors",
+        "psoriasis —TREATED_WITH→ jak inhibitors"
+      ],
+      "text": "One single report of cases referred to persistent CP (Shibuya. T, Honma et al. 2018). Secukinumab significantly improved CP in a phase 3 study (Strober, Sigurgeirsson et al. 2016). Ixekizumab showed long-term effects on CP in psoriasis in a phase 3 clinical trial and maintenance therapy sustained improvements in psoriasis severity over more than 1 year (Kimball, Luger et al. 2016, Kimball, Luger et al. 2018). According to a systematic review anti-IL 17, JAK inhibitors, adalimumab, and apremilast are effective in reducing CP in psoriasis, with anti-IL-17 showing the largest effect in reducing psoriasis (Théréné, Brenaut et al. 2018). According to the different pathogenic mechanisms involved in pruritus, potential new monoclonal antibodies will be developed that, e.g. target Na V1.7, a voltage sensor for pain and itch relief (Lee, Park et al. 2014). However, these developments lie in the future. Expert recommendation: We suggest omalizumab for refractory CP in CSU and dupilumab for refractory CP in AD. We cannot make a recommendation with respect to the use of monoclonal antibodies in CP of other origin."
+    },
+    {
+      "reference": "S5",
+      "passage_id": "intechopen_80408_v4_sentence_0000",
+      "document_id": "intechopen_80408",
+      "title": "Immune Markers in Psoriasis",
+      "source": "IntechOpen",
+      "source_url": "https://www.intechopen.com/chapters/80408",
+      "page": null,
+      "section": "Abstract",
+      "origin": "vector",
+      "score": 0.8438000679016113,
+      "rrf_score": 0.01587,
+      "vector_rank": 3,
+      "graph_rank": null,
+      "graph_relations": [],
+      "text": "Psoriasis is a chronic inflammatory skin disorder with high immunological background caused by a complex interplay between an altered immune system, genetic factors, autoantigens, lifestyle, and environmental factors. Extensive literature in recent years highlighted the crucial role played by the immune system in the pathogenesis of this pathology. Although it is unequivocally accepted that psoriasis is a T-cell mediated autoimmune condition, both innate and specific immune cells are highly involved in the pathogenesis of psoriasis. The aberrant interactions between immune cells and resident hyper-proliferative keratinocytes are mediated by immune and non-immune related molecules which lead to amplification of the local immune responses, that maintain the chronic inflammatory status. In this chapter, we will highlight the immune molecules resident in the psoriatic tissue or appending to the blood circulation that can indicate the prognosis of this systemic autoimmune disease. Moreover, we will focus on immune cells resident or circulating ones that can pinpoint the clinical evolution of the psoriatic disease. All these data can be developed in immune markers patterns that aid psoriasis diagnosis and/or future (immune)therapies."
+    }
+  ]
+}

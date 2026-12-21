@@ -1,0 +1,4 @@
+config,answered,abstentions,invalid_citations,corrections,mean_graph_passages,mean_time_s
+vector,7,1,0,0,0.0,20.81
+hybrid,7,1,0,0,1.88,14.04
+corrective,7,1,0,1,1.88,12.36
