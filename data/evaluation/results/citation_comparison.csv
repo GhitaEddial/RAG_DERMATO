@@ -1,0 +1,4 @@
+architecture,Citation_Validity,Citation_Presence,Answers
+Hybrid Corrective RAG,1.0,1.0,23
+Hybrid RAG — Vector + Graph,1.0,1.0,22
+Vector RAG — baseline Week 2,1.0,1.0,21

@@ -1,0 +1,4 @@
+architecture,Mean_Latency,Median_Latency,Max_Latency,Mean_Attempts,Corrections
+Hybrid Corrective RAG,19.687037037037037,20.93,38.99,1.037037037037037,1
+Hybrid RAG — Vector + Graph,39.595925925925926,42.69,74.17,1.0,0
+Vector RAG — baseline Week 2,55.62851851851852,55.36,89.02,1.0,0

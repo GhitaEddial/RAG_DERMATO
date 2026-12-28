@@ -1,0 +1,10 @@
+{
+    "corpus_version": "V4",
+    "document_count": 327,
+    "passage_count": 15530,
+    "chunking": "sentence-based",
+    "embedding_model": "BAAI/bge-small-en-v1.5",
+    "embedding_dimension": 384,
+    "top_k": 5,
+    "sha256": "ccd29d5b4183d80e992bfee82a800583d9bcccdeefe6a9aa01f1aa263fdd5204"
+}

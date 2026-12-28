@@ -1,0 +1,244 @@
+question,origin
+What types of skin lesions are typically seen in occupational acne?,test_questions.jsonl
+Which clinical findings help distinguish coal-tar acne from oil acne and chloracne?,test_questions.jsonl
+What microscopic hair-shaft abnormality is characteristic of monilethrix?,test_questions.jsonl
+Which signaling molecules are described as important for embryonic hair follicle development?,test_questions.jsonl
+Why can brown or black henna be problematic when used to camouflage vitiligo?,test_questions.jsonl
+"What mechanisms have been proposed, but not clearly established, for complementary therapies in vitiligo?",test_questions.jsonl
+How does the chapter distinguish the two phases of local anesthesia in hair transplantation?,test_questions.jsonl
+Why may local vasoconstriction prolong anesthetic action and reduce bleeding during hair transplantation?,test_questions.jsonl
+What mechanisms can lead to drug-induced skin pigmentation?,test_questions.jsonl
+What medication history should be collected when investigating suspected drug-induced pigmentation?,test_questions.jsonl
+What roles can machine learning models play in skin cancer detection and risk assessment?,test_questions.jsonl
+Why may diagnostic criteria for pigmented skin lesions need to account for Fitzpatrick skin types IV–VI?,test_questions.jsonl
+Which immunosuppressed patient populations are described as having increased risk of non-melanoma skin cancer?,test_questions.jsonl
+Which symptoms does the chapter identify as indications for considering phototherapy for geographic tongue?,test_questions.jsonl
+How does the clinical classification distinguish active geographic tongue from passive or atypical geographic tongue?,test_questions.jsonl
+What selective antimicrobial activity was reported for 7-oxaheptadecanoic acid against skin-associated microorganisms?,test_questions.jsonl
+Why is preparation of the wound bed important before applying a skin substitute to a burn or chronic wound?,test_questions.jsonl
+How can an amniotic membrane dressing reduce pain in a burn wound?,test_questions.jsonl
+"Which microorganism has frequently been implicated in the infectious hypothesis of SAPHO syndrome, despite conflicting culture results?",test_questions.jsonl
+What proportion of children with vitiligo reported stress involvement in the study?,train_questions.jsonl
+How did the authors explain differences in demographic findings between their pediatric vitiligo cohort and other studies?,train_questions.jsonl
+How does visible depigmentation affect the risk of stigmatization in vitiligo?,train_questions.jsonl
+Which psychological factors were associated with the degree of disturbance experienced by patients with vitiligo?,train_questions.jsonl
+What conflicting findings have studies reported about stressful life events before vitiligo onset?,train_questions.jsonl
+Which psychosocial factors have been proposed to impair stress coping in people with vitiligo?,train_questions.jsonl
+What symptoms and distribution characterize atopic eczema?,train_questions.jsonl
+Which three conditions make up the atopic triad?,train_questions.jsonl
+How does filaggrin deficiency compromise the epidermal barrier in atopic dermatitis?,train_questions.jsonl
+What evidence from twin studies supports a genetic predisposition to atopic dermatitis?,train_questions.jsonl
+What does radioallergosorbent testing measure when investigating suspected allergy?,train_questions.jsonl
+Why does serum-based RAST avoid some of the risks of in vivo allergy testing?,train_questions.jsonl
+Which cytokines and JAK targets are discussed as targets for personalized atopic dermatitis therapy?,train_questions.jsonl
+How might inhibition of RNase 7 promote Staphylococcus aureus overgrowth in atopic dermatitis?,train_questions.jsonl
+How does an impaired skin barrier initiate a Th2 response in atopic dermatitis?,train_questions.jsonl
+"How do IL-4, IL-5 and IL-13 contribute to the cycle of barrier dysfunction in atopic eczema?",train_questions.jsonl
+What happens to leptin levels and energy balance responses during fasting?,train_questions.jsonl
+What observation in obesity led researchers to propose leptin resistance?,train_questions.jsonl
+What changes in weight and BMI were reported in studies of infliximab in psoriasis?,train_questions.jsonl
+How does etanercept bind and inactivate TNF-alpha?,train_questions.jsonl
+"Which skin, immune and adipose cells produce TNF-alpha?",train_questions.jsonl
+How is membrane-bound TNF-alpha converted into its soluble biologically active form?,train_questions.jsonl
+How might endothelin-1 contribute to hypertension in people with psoriasis?,train_questions.jsonl
+Which circulating markers are associated with the prothrombotic state described in psoriasis and metabolic syndrome?,train_questions.jsonl
+How does allergic contact dermatitis develop following skin exposure to an antigen?,train_questions.jsonl
+"What test is used to diagnose contact allergy, including in children?",train_questions.jsonl
+Which topical products commonly expose children to fragrance allergens?,train_questions.jsonl
+What patch-test screening mixtures are used to investigate fragrance allergy?,train_questions.jsonl
+Why is Balsam of Peru used to screen for fragrance allergy?,train_questions.jsonl
+What proportion of children reacted to preservatives in the pediatric sensitization study described in the chapter?,train_questions.jsonl
+How do melanosomes protect the nucleus of a keratinocyte from UV damage?,train_questions.jsonl
+How does the intracellular distribution of melanosomes differ between light and dark skin?,train_questions.jsonl
+What mechanisms have been proposed for melanosome transfer from melanocytes to keratinocytes?,train_questions.jsonl
+How does the supranuclear melanosome cap help protect skin cells?,train_questions.jsonl
+Which KRT5 mutation was reported in rare familial cases of epidermolysis bullosa simplex with mottled pigmentation?,train_questions.jsonl
+What distribution and pattern of hyperpigmentation were described in the father and daughter with EBS-MP?,train_questions.jsonl
+How might a KRT5 mutation interfere with melanosome degradation in keratinocytes?,train_questions.jsonl
+Which chaperone protein interacts with the KRT5 head domain in organelle transport and autophagy?,train_questions.jsonl
+What cutaneous manifestations characterize the acantholytic genodermatosis GGD?,train_questions.jsonl
+Which genes are associated with autosomal dominant GGD?,train_questions.jsonl
+How does excimer laser light differ physically from narrowband UVB light?,train_questions.jsonl
+Why is targeted excimer laser therapy considered for localized or segmental vitiligo in the chapter?,train_questions.jsonl
+Which ablative procedures have been studied in combination therapy for vitiligo?,train_questions.jsonl
+How might fractional CO2 resurfacing improve the absorption of topical vitiligo therapies?,train_questions.jsonl
+What mechanism was proposed for the enhanced repigmentation after dermabrasion in refractory vitiligo?,train_questions.jsonl
+Which topical agents were combined with Er:YAG ablation in the cited studies of resistant vitiligo?,train_questions.jsonl
+Which body sites tend to repigment faster than acral areas during excimer treatment for vitiligo?,train_questions.jsonl
+Why is excimer laser therapy less suitable for vitiligo covering a large body surface area?,train_questions.jsonl
+Why might leukotrichia be associated with a poor response to excimer laser treatment for vitiligo?,train_questions.jsonl
+What outcomes were reported for split-skin grafting combined with excimer laser in stable vitiligo?,train_questions.jsonl
+In which decades of life did vitiligo incidence peak in the Nigerian cohort?,train_questions.jsonl
+What associated skin and thyroid conditions were reported in the Martinique vitiligo cohort?,train_questions.jsonl
+How frequent was a family history of vitiligo in the Tunisian outpatient study?,train_questions.jsonl
+Which age decade had the highest frequency of vitiligo in the Tunisian cohort?,train_questions.jsonl
+How did the frequency of segmental vitiligo differ between children and adults in the cited study?,train_questions.jsonl
+How did combined autoimmune and endocrine conditions differ between pediatric and adult vitiligo patients in that study?,train_questions.jsonl
+Which genetic linkage loci have been associated with generalized vitiligo in genome-wide analyses?,train_questions.jsonl
+How did linkage evidence for AIS3 differ from that for AIS1 and AIS2 with respect to familial autoimmunity?,train_questions.jsonl
+What practical disadvantages of excimer laser equipment are described for targeted phototherapy?,train_questions.jsonl
+"How do nonlaser targeted phototherapy devices compare with excimer lasers in size, maintenance and treatment surface?",train_questions.jsonl
+Which patient and lesion characteristics are considered when estimating UV exposure during monochromatic excimer therapy?,train_questions.jsonl
+What mild skin reaction was reported after the initial monochromatic excimer light sessions?,train_questions.jsonl
+What wavelength of UVB radiation does an excimer lamp deliver to localized skin lesions?,train_questions.jsonl
+How does targeted phototherapy limit exposure of surrounding healthy skin?,train_questions.jsonl
+What effect on T cells is proposed for 308 nm excimer therapy in alopecia areata?,train_questions.jsonl
+What advantages of excimer therapy are described relative to broader UV exposure?,train_questions.jsonl
+For which genetic hair shaft defects can trichoscopy be an alternative to light microscopy?,train_questions.jsonl
+Why is polarized microscopy still needed for diagnosing trichothiodystrophy?,train_questions.jsonl
+What perifollicular abnormalities distinguish androgenetic alopecia from some forms of fibrosing alopecia on trichoscopy?,train_questions.jsonl
+What causes the hidden hair appearance seen in scalp psoriasis and seborrheic dermatitis?,train_questions.jsonl
+How do yellow dots in active discoid lupus erythematosus differ from those in alopecia areata?,train_questions.jsonl
+Which trichoscopic findings characterize long-standing inactive discoid lupus lesions?,train_questions.jsonl
+Which noninvasive methods can be used to evaluate hair loss?,train_questions.jsonl
+How are biopsy and trichogram classified by invasiveness in the evaluation of alopecia?,train_questions.jsonl
+What does the V-sign look like in trichotillomania on trichoscopy?,train_questions.jsonl
+How are tulip hairs described in trichotillomania and alopecia areata?,train_questions.jsonl
+What oxidative stress markers have been reported in patients with psoriasis?,train_questions.jsonl
+How might omega-3-rich fish oil influence inflammatory processes in psoriasis through eicosanoid metabolism?,train_questions.jsonl
+What limitations and conflicting results are reported for oral omega-3 supplementation in psoriasis?,train_questions.jsonl
+How did fish oil affect EPA relative to arachidonic acid and leukotriene B4 synthesis in the studies described?,train_questions.jsonl
+What shared immunological mechanism has been proposed to link psoriasis and celiac disease?,train_questions.jsonl
+Why is the association between psoriasis and celiac disease described as controversial?,train_questions.jsonl
+How does methotrexate suppress inflammation and cell division?,train_questions.jsonl
+What serious adverse effects and pregnancy-related contraindication are discussed for methotrexate in psoriasis?,train_questions.jsonl
+What skin findings characterize plaque psoriasis?,train_questions.jsonl
+How can psoriasis affect self-esteem and social functioning beyond its physical symptoms?,train_questions.jsonl
+What is the distinction between social stigma and self-stigma in psoriasis?,train_questions.jsonl
+How can misconceptions about psoriasis being contagious contribute to social isolation?,train_questions.jsonl
+How can psoriasis-related joint symptoms affect occupational productivity?,train_questions.jsonl
+"What educational, psychological and family burdens may accompany psoriasis in children and adolescents?",train_questions.jsonl
+Why may a strictly biomedical approach leave some health needs of psoriasis patients unmet?,train_questions.jsonl
+Which aspects of life should psychosocial management of psoriasis take into account?,train_questions.jsonl
+How does the investigational anti-IgE antibody UB-221 differ from omalizumab in its ability to bind CD23-bound IgE?,train_questions.jsonl
+What properties were being evaluated in the phase I trials of UB-221 in chronic spontaneous urticaria?,train_questions.jsonl
+What changes in basophil Fc-epsilon-RI expression were observed in patients responding to omalizumab?,train_questions.jsonl
+What change in D-dimer levels suggested a possible effect of omalizumab on coagulation and fibrin degradation?,train_questions.jsonl
+How did the use of other medications change during omalizumab treatment in the cited real-world urticaria study?,train_questions.jsonl
+What did the retrospective urticaria study report about the duration and dose adjustment of omalizumab treatment?,train_questions.jsonl
+Why was chronic spontaneous urticaria difficult to manage before omalizumab became available?,train_questions.jsonl
+How did the proportion of patients remaining symptomatic differ between standard and increased doses of H1 antihistamines in the cited analyses?,train_questions.jsonl
+Which immune cells express histamine H4 receptors?,train_questions.jsonl
+Why have histamine H4 receptor antagonists been proposed as a possible approach to chronic spontaneous urticaria?,train_questions.jsonl
+What roles are proposed for FOXN1 target genes in keratinocyte differentiation and neighboring cell proliferation?,train_questions.jsonl
+What does the absence of mHa3 expression in nude mouse hair follicles suggest about FOXN1 function?,train_questions.jsonl
+What keratinization defect has been proposed to explain abnormal hair follicles in nude mice?,train_questions.jsonl
+Which hormonal changes were reported in female nude mice?,train_questions.jsonl
+What did grafting experiments with nude keratinocytes and wild-type dermal papilla cells reveal about the hair follicle defect?,train_questions.jsonl
+How do dermal papilla cells contribute to hair follicle development?,train_questions.jsonl
+What structural deficiency characterizes the nude mouse hair follicle cortex?,train_questions.jsonl
+Why might ex vivo gene delivery to hair follicle cells produce longer-lasting expression than in vivo delivery?,train_questions.jsonl
+What tumor risks have been associated with uncontrolled SHH or beta-catenin activation in experimental hair restoration research?,train_questions.jsonl
+"How can plant-derived polysaccharides, fatty acids and waxes help reduce moisture loss from the skin?",train_questions.jsonl
+Which barrier-related genes and water channel protein are discussed in connection with moisturizing plant formulations?,train_questions.jsonl
+How do antioxidants from plant materials help protect skin against oxidative damage?,train_questions.jsonl
+Which external and internal factors contribute to free radical formation and skin aging?,train_questions.jsonl
+How long does hair shedding generally persist after the triggering factor of telogen effluvium has been eliminated?,train_questions.jsonl
+Why is identification of the underlying cause important in the management of telogen effluvium?,train_questions.jsonl
+What limitations exist in the evidence supporting iron supplementation for telogen effluvium?,train_questions.jsonl
+Which patient history findings may suggest iron deficiency in someone with telogen effluvium?,train_questions.jsonl
+When does postpartum telogen effluvium typically begin after childbirth?,train_questions.jsonl
+How often is an inciting factor not identified in acute telogen effluvium according to the chapter?,train_questions.jsonl
+What disturbance of the hair growth cycle produces diffuse shedding in telogen effluvium?,train_questions.jsonl
+Is telogen effluvium characterized by inflammation or synchronized shedding of telogen hairs?,train_questions.jsonl
+When are further investigations warranted for suspected acute telogen effluvium?,train_questions.jsonl
+Why must other causes of chronic diffuse hair loss be excluded before diagnosing chronic telogen effluvium?,train_questions.jsonl
+How does chronic friction contribute to the development of acne mechanica?,train_questions.jsonl
+What skin findings and exposures characterize cosmetic acne?,train_questions.jsonl
+How can the distribution of Behcet-related papulopustular lesions differ from acne vulgaris?,train_questions.jsonl
+What factors that promote vasodilation may precipitate rosacea according to the chapter?,train_questions.jsonl
+What factors can promote excessive Demodex mite density and clinical demodicosis?,train_questions.jsonl
+What facial findings characterize spinulate demodicosis?,train_questions.jsonl
+What four major processes contribute to the development of acne vulgaris lesions?,train_questions.jsonl
+What types of lesions are commonly seen in acne vulgaris?,train_questions.jsonl
+What clinical features characterize neonatal acne?,train_questions.jsonl
+Which hormonal and microbial factors have been implicated in the development of neonatal acne?,train_questions.jsonl
+Which factors besides psoriasis severity have been associated with worse psychological symptoms or reduced quality of life?,train_questions.jsonl
+What appearance-related and treatment-related challenges were reported by adolescents living with psoriasis?,train_questions.jsonl
+How does the chapter describe the typical cutaneous manifestations of psoriasis?,train_questions.jsonl
+What historical observations motivated research into links between psoriasis severity and psychological factors?,train_questions.jsonl
+What domains of daily functioning contributed to reduced quality of life in a systematic review of psoriasis?,train_questions.jsonl
+Which quality-of-life and disability instruments were used to assess the burden of psoriasis in that review?,train_questions.jsonl
+Why does the chapter advocate incorporating mental health assessment into multidisciplinary psoriasis care?,train_questions.jsonl
+When does the chapter suggest discussing mental health resources with patients who have psoriasis?,train_questions.jsonl
+How should a higher Children's Dermatology Life Quality Index score be interpreted?,train_questions.jsonl
+What weighted mean CDLQI or DLQI score was reported in the cited meta-analysis of children and adolescents with psoriasis?,train_questions.jsonl
+How can anti-drug antibodies affect the efficacy and tolerability of TNF inhibitors in psoriasis?,train_questions.jsonl
+Which autoantibodies have been reported during anti-TNF treatment?,train_questions.jsonl
+Why is placental transfer of some monoclonal biologics greater in late pregnancy?,train_questions.jsonl
+How does the lack of an Fc region affect placental transfer of certolizumab pegol?,train_questions.jsonl
+What did the cited analyses report about overall malignancy risk with IL-17 and IL-23 inhibitors?,train_questions.jsonl
+How did the reported long-term cancer risk of IL-12/23 inhibitors compare with that associated with TNF inhibitors?,train_questions.jsonl
+What cardiovascular risks are reported in patients with severe psoriasis or psoriatic arthritis?,train_questions.jsonl
+What association between TNF inhibitor treatment and major cardiovascular events was reported in observational studies?,train_questions.jsonl
+Which preexisting cardiovascular risk factors are important when assessing JAK inhibitor safety?,train_questions.jsonl
+What lipid changes have been observed with tofacitinib and upadacitinib?,train_questions.jsonl
+Which types of scars can cause cosmetic or functional problems that may warrant revision?,train_questions.jsonl
+Why does the chapter favor a multimodal approach to scar management rather than a single universal treatment?,train_questions.jsonl
+How can negative pressure wound therapy support graft incorporation and wound closure?,train_questions.jsonl
+What difference in wound healing success was reported for artificial skin combined with negative pressure compared with negative pressure alone in the cited review?,train_questions.jsonl
+How was vascularized donor dermis used as a foundation for artificial skin in the reported staged burn reconstruction?,train_questions.jsonl
+Which scar characteristics were assessed in the four-patient reconstruction study?,train_questions.jsonl
+What functional and cosmetic benefits did the authors report from combining dermal substitutes?,train_questions.jsonl
+"How do terminal and vellus hairs differ in thickness, length and bulb location?",train_questions.jsonl
+How do androgens influence the conversion of vellus hair to terminal hair during puberty?,train_questions.jsonl
+What sequence of epithelial and mesenchymal signals initiates hair follicle formation before birth?,train_questions.jsonl
+How does the developing dermal papilla promote maturation of the hair follicle?,train_questions.jsonl
+How does the first lanugo coat differ from the second coat in pigmentation and timing?,train_questions.jsonl
+When does human hair growth shift from synchronized waves to an asynchronous mosaic pattern?,train_questions.jsonl
+How does follicular melanogenesis differ from epidermal melanogenesis over the hair cycle?,train_questions.jsonl
+Where are melanosomes produced and transferred during hair shaft pigmentation?,train_questions.jsonl
+How does the living hair follicle differ from the hair shaft above the skin?,train_questions.jsonl
+What protective and anchoring roles do overlapping hair cuticle cells perform?,train_questions.jsonl
+How do genital ulcers in Behcet disease typically develop and heal?,train_questions.jsonl
+What mucocutaneous manifestations besides genital ulceration are described in Behcet disease?,train_questions.jsonl
+What role has been proposed for granulysin-positive cytotoxic T cells in Behcet-related acneiform lesions?,train_questions.jsonl
+Which SUMO4 polymorphism was associated with increased papulopustular lesion risk in HLA-B51-positive Behcet patients?,train_questions.jsonl
+Why is differentiating true Behcet-related papulopustular lesions from steroid acne important for management?,train_questions.jsonl
+What limitations are noted regarding the evidence for colchicine in mucocutaneous Behcet lesions?,train_questions.jsonl
+What hormonal influence has been proposed to explain papulopustular lesions in male Behcet patients?,train_questions.jsonl
+How did pseudofolliculitis and joint involvement differ between younger and older Behcet patients in the cited study?,train_questions.jsonl
+Which skin lesions are included in the International Study Group diagnostic criteria for Behcet disease?,train_questions.jsonl
+How might histopathological and immunofluorescence evidence of vasculitis help distinguish Behcet lesions from other acneiform eruptions?,train_questions.jsonl
+What relationship between streptococcal sore throat and psoriasis exacerbation was reported in the studies discussed?,train_questions.jsonl
+What proportion of chronic psoriasis patients reported worsening in association with sore throat in the retrospective study?,train_questions.jsonl
+What changes in hair growth and hair diameter were observed in the small PRP study of men with androgenetic alopecia?,train_questions.jsonl
+Which additional interventions accompanied PRP in that androgenetic alopecia study?,train_questions.jsonl
+What benefits did the authors report from combining PRP with Er:YAG resurfacing for atrophic acne scars?,train_questions.jsonl
+Which adverse effect associated with Er:YAG alone was reported to decrease with combined PRP therapy?,train_questions.jsonl
+How does platelet activation initiate growth factor-mediated tissue regeneration?,train_questions.jsonl
+Which types of target cells respond to bioactive proteins released from platelets?,train_questions.jsonl
+Which platelet disorders and systemic conditions are listed as absolute contraindications to PRP?,train_questions.jsonl
+What medications and recent health conditions are listed as relative contraindications to PRP?,train_questions.jsonl
+Why is the biological response to PRP described as dose-dependent?,train_questions.jsonl
+How quickly are presynthesized growth factors released after platelet activation according to the chapter?,train_questions.jsonl
+What outcomes did the historical study report for dexamethasone versus supportive care in toxic epidermal necrolysis?,train_questions.jsonl
+What did the cited EuroSCAR retrospective analysis report about corticosteroids or IVIg compared with supportive care?,train_questions.jsonl
+Which nonmenstrual conditions have been associated with toxic shock syndrome?,train_questions.jsonl
+What clinical and immunopathological features help distinguish autoimmune bullous diseases from Stevens-Johnson syndrome and toxic epidermal necrolysis?,train_questions.jsonl
+Which medication classes have been reported to trigger or worsen psoriasis?,validation_questions.jsonl
+How may excess body weight aggravate psoriasis through the Koebner phenomenon?,validation_questions.jsonl
+How do TNF-alpha levels and receptor expression in psoriatic lesions differ from those in normal-appearing skin?,validation_questions.jsonl
+What difference in ustekinumab efficacy was reported between weight groups in the cited phase III psoriasis trials?,validation_questions.jsonl
+"What is the most frequent nail lesion described in nail psoriasis, and how common is it?",validation_questions.jsonl
+How can the proximal margin of onycholysis help distinguish nail psoriasis from fungal nail disease?,validation_questions.jsonl
+What effects on inflammatory lesions and redness have been reported for sodium sulfacetamide combined with sulfur in papulopustular rosacea?,validation_questions.jsonl
+How do the cutaneous manifestations change from stage I to stage III of rosacea in the classification described?,validation_questions.jsonl
+How might reduced beta-adrenergic receptor responsiveness contribute to keratinocyte proliferation in psoriasis?,validation_questions.jsonl
+Which cardiovascular outcomes are associated with severe psoriasis as a possible independent risk factor?,validation_questions.jsonl
+How can UV-induced epigenetic changes sustain melanin production in solar lentigines after UV exposure ends?,validation_questions.jsonl
+What changes in senescent melanocytes can contribute to uneven skin pigmentation?,validation_questions.jsonl
+What financial and geographic barriers can limit dermatological care for children with atopic dermatitis?,validation_questions.jsonl
+Which other atopic conditions should be considered during long-term management of childhood atopic dermatitis?,validation_questions.jsonl
+What did the cited Beattie and Lewis-Jones trial find when comparing wet wraps with conventional open therapy using hydrocortisone in children with moderate atopic dermatitis?,validation_questions.jsonl
+What difference in local SCORAD improvement was reported after 48–72 hours of prednicarbat treatment with versus without wet wraps?,validation_questions.jsonl
+Which cardiovascular and metabolic conditions were more prevalent in psoriasis and psoriatic arthritis populations in the surveys described?,validation_questions.jsonl
+How might Toll-like receptor signaling contribute to atherosclerosis in patients with psoriasis?,validation_questions.jsonl
+What complications can occur in atopic dermatitis and how are they treated?,N1_corrective.json
+What are the risk factors for squamous cell carcinoma and how is it diagnosed?,N2_corrective.json
+What is vitiligo?,T1_corrective.json
+What are the clinical features of bullous pemphigoid?,T2_corrective.json
+What is the role of the immune system in psoriasis?,T3_corrective.json
+What are the recommended treatments for classical scabies according to European guidelines?,T4_corrective.json
+Which creams or gels are used for a teenager with blackheads and red inflamed spots on the face?,T5_corrective.json
+What were the exact laboratory results of the fictional patient RAG-TEST-001?,T6_corrective.json

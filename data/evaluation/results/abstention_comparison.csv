@@ -1,0 +1,4 @@
+architecture,Answering Rate,Correct Answering Behavior,Correct Abstention Rate,False Abstention Rate,Unsupported Answer Rate,Technical Failure Rate
+Hybrid Corrective RAG,0.8518518518518519,1.0,0.6,0.0,0.2,0.037037037037037035
+Hybrid RAG — Vector + Graph,0.8148148148148148,0.9545454545454546,0.6,0.0,0.2,0.07407407407407407
+Vector RAG — baseline Week 2,0.7777777777777778,0.9090909090909091,0.6,0.0,0.2,0.1111111111111111

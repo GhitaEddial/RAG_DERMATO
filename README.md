@@ -1,5 +1,16 @@
 # Dermatology RAG Assistant
 
+Prototype académique d’assistance documentaire en dermatologie, développé en Python sans framework d’orchestration RAG. Il compare trois configurations : Vector RAG, Hybrid RAG (vecteur + graphe) et Hybrid Corrective RAG. Les réponses sont accompagnées de sources consultables ; le système peut s’abstenir lorsque le contexte est insuffisant.
+
+**Version finale du projet : semaine 4 — évaluation comparative.**
+
+- [Semaine 1 : constitution du corpus](#semaine-1---recherche-de-passages-en-dermatologie)
+- [Semaine 2 : optimisation du retrieval et RAG](#semaine-2---optimisation-et-construction-du-rag)
+- [Semaine 3 : graphe de connaissances et architectures hybrides](#semaine-3--knowledge-graph-hybrid-rag-et-corrective-rag)
+- [Semaine 4 : benchmark et évaluation](#semaine-4--benchmark-et-évaluation-comparative)
+
+Les sections hebdomadaires décrivent les étapes historiques du projet. La configuration V4 et les résultats de la semaine 4 constituent le référentiel final.
+
 ## Semaine 1 - Recherche de passages en dermatologie
 
 Objectif : définir le cas d'usage, constituer un corpus, préparer les passages, construire un index vectoriel et tester les premières recherches.
@@ -287,7 +298,7 @@ pip install -r requirements.txt
 python rebuild_week2_index.py
 
 # 2. LLM local
-ollama serve              # si Ollama n'est pas déjà lancé
+ollama serve              # dans un terminal séparé, si Ollama n'est pas déjà lancé
 ollama pull qwen2.5:3b
 
 # 3. Notebooks de la semaine 3 (dans l'ordre)
@@ -330,5 +341,148 @@ un crash silencieux dû au conflit OpenMP entre faiss et torch.
 
 - Graphe dépendant du lexique, incomplet (2 relations seulement pour la gale) et bruité (tableaux, références).
 - Inspection documentaire d'un échantillon uniquement : aucune validation clinique.
-- 8 questions seulement : l'évaluation quantitative est prévue en semaine 4.
+- 8 questions seulement lors des tests fonctionnels de semaine 3 : l’évaluation comparative est documentée dans la section semaine 4.
 - `rebuild_week2_index.py` réexécute aussi le nettoyage du notebook 09, qui écrit `data/processed/documents_cleaned_v2.jsonl`.
+
+---
+
+## Semaine 4 — Benchmark et évaluation comparative
+
+### Objectif
+
+Évaluer les trois architectures à corpus, LLM et paramètres de génération constants, mesurer la qualité du retrieval et des réponses, analyser les erreurs et documenter la reproductibilité de l'expérimentation. Les pipelines de la semaine 3 ne sont pas modifiés après leur évaluation.
+
+### Notebooks et organisation
+
+| Notebook | Contenu |
+|---|---|
+| `19_benchmark_construction.ipynb` | Gel du corpus V4, constitution de 30 questions, contrôle de redondance, pooling lexical et vectoriel, intégration des jugements initiaux |
+| `20_rag_evaluation.ipynb` | Évaluation des trois pipelines, extension et correction des Qrels, métriques de retrieval, génération, abstention, citations, temps de réponse et graphiques |
+
+```text
+RAG_DERMATO/
+├── app.py
+├── rag_core.py
+├── rebuild_week2_index.py
+├── requirements.txt
+├── notebooks/
+│   ├── 01 à 18 ...                  # semaines 1 à 3
+│   ├── 19_benchmark_construction.ipynb
+│   └── 20_rag_evaluation.ipynb
+├── data/
+│   ├── evaluation/                  # benchmark, annotations et journaux
+│   │   └── results/                 # résultats calculés par le notebook 20
+│   ├── finetuning/
+│   ├── kg/
+│   └── processed/
+├── reports/
+│   └── Etat_avancement_RAG_Semaine_4.pdf
+└── .cache/                          # corpus V4 et index, ressources locales
+```
+
+### Protocole
+
+- Corpus V4 : 327 documents et 15 530 passages ; empreinte SHA-256 pour contrôler l'intégrité.
+- 30 questions : 15 factuelles, 10 combinant plusieurs informations et 5 présumées non répondables. Deux questions sont remplacées après le contrôle sémantique (seuil heuristique 0,85).
+- Pool initial : union des top-10 TF-IDF et top-10 FAISS, soit 557 couples uniques. Ajout de 28 couples issus des résultats hybrides et correction ciblée de trois jugements.
+- Qrels : 585 jugements de pertinence (313 non pertinents, 131 partiellement pertinents, 141 directement pertinents).
+- 22 questions répondables avec des références suffisamment documentées : 66 expériences de retrieval, évaluées à K = 1, 3 et 5. Trois questions (F08, F09, M02) sont exclues pour couverture insuffisante.
+- 27 questions soumises aux trois pipelines pour la génération : 81 expériences, dont 15 concernant des questions présumées non répondables.
+- Les annotations et réponses attendues sont établies à partir des passages du corpus, avec des justifications documentaires et une revue de cohérence. Cette évaluation porte sur la qualité documentaire, non sur la validation clinique.
+
+### Résultats du retrieval (K = 5)
+
+| Architecture | Precision@5 | Recall@5 | MRR@5 | MAP@5 | nDCG@5 | JudgedRate@5 |
+|---|---:|---:|---:|---:|---:|---:|
+| Vector RAG | **0,8455** | **0,3668** | 0,8864 | **0,7659** | **0,6891** | 1,0000 |
+| Hybrid RAG | 0,7455 | 0,3184 | **0,9242** | 0,6918 | 0,6043 | 1,0000 |
+| Hybrid Corrective RAG | 0,7455 | 0,3184 | **0,9242** | 0,6918 | 0,6043 | 1,0000 |
+
+Scores corrigés reproduits sur les passages ordonnés des expériences enregistrées. HitRate@5 = 1 pour les trois configurations. Le JudgedRate indique la couverture des résultats retournés à K = 5, et non celle de l'ensemble du corpus.
+
+| Catégorie | Vector P@5 / nDCG@5 | Hybrid P@5 / nDCG@5 | Corrective P@5 / nDCG@5 |
+|---|---:|---:|---:|
+| Factuelles (13) | 0,8308 / 0,6477 | 0,7538 / 0,5656 | 0,7538 / 0,5656 |
+| Multi-hop (9) | 0,8667 / 0,7489 | 0,7333 / 0,6602 | 0,7333 / 0,6602 |
+
+### Résultats de la génération
+
+| Indicateur | Vector | Hybrid | Corrective |
+|---|---:|---:|---:|
+| Réponses produites / 27 | 21 | 22 | 23 |
+| Abstentions | 3 | 3 | 3 |
+| Rejets techniques | 3 | 2 | 1 |
+| Support documentaire des citations | **0,6587** | 0,6061 | 0,5652 |
+| Taux d'affirmations insuffisamment justifiées | **0,3413** | 0,3939 | 0,4348 |
+| Concordance avec la référence | **0,5714** | 0,4773 | 0,4783 |
+| Pertinence de la réponse | **0,9286** | 0,7955 | 0,8043 |
+| Temps moyen total (s) | 55,63 | 39,60 | 19,69 |
+
+Les mesures qualitatives sont macro-moyennées sur les réponses produites, pas sur l'ensemble des 81 expériences. 118 des 189 affirmations examinées sont jugées justifiées par leur citation ; 71 sont insuffisamment justifiées. La validité structurelle des citations (66 réponses sur 66) ne garantit pas leur fidélité sémantique. Chaque système s'abstient sur 3 des 5 questions présumées non répondables, produit une réponse non justifiée sur U03 et un rejet technique sur U04.
+
+### Analyse comparative
+
+- Le Vector RAG obtient la meilleure qualité documentaire globale sur ce benchmark.
+- Le graphe améliore le MRR, mais introduit également du bruit et réduit la précision et la couverture par rapport à la recherche vectorielle seule.
+- Le mécanisme correctif n'est pas déclenché sur les 22 questions de retrieval ; il intervient sur U05, qui aboutit à une abstention.
+- Les temps moyens observés ne démontrent pas un gain causal de vitesse : ordre fixe, cache et longueur des sorties influencent les durées.
+- Exemples d'échecs : U03 (extrapolation sur un patient fictif), U04 (structure JSON invalide), F04 (réponse tronquée pour Vector et Hybrid).
+
+### Reproduction de l'évaluation
+
+Depuis la racine du projet, installer les dépendances dans l'environnement Python utilisé et disposer du corpus local autorisé ainsi que des artefacts V4 :
+
+```bash
+conda activate ri-tp2  # si cet environnement est utilisé
+pip install -r requirements.txt
+python rebuild_week2_index.py
+```
+
+Si le graphe n'est pas présent, reconstruire les ressources de semaine 3 en exécutant le notebook 14 avant l'évaluation. Voir les instructions de la semaine 3 pour Ollama et l'interface.
+
+Prérequis dans `data/evaluation/` :
+
+| Fichier | Rôle |
+|---|---|
+| `passage_annotations_complete_draft.csv` | Jugements initiaux et justifications |
+| `expected_answers_complete_draft.jsonl` | Questions, éléments de référence et preuves |
+| `additional_annotations_draft.csv` | Jugements complémentaires |
+| `qrels_review_corrections.csv` | Trois corrections ciblées |
+| `generation_annotations_draft.csv` | Évaluation qualitative des réponses |
+| `generation_claims_draft.csv` | Jugements au niveau des affirmations |
+| `generation_runs_draft.jsonl` | Journal des 81 générations, à conserver pour éviter de les relancer |
+| `retrieval_runs_draft.jsonl` | Journal des expériences de retrieval, réutilisable |
+
+Dans Jupyter ou VS Code, sélectionner le noyau de l'environnement et exécuter :
+
+1. `notebooks/19_benchmark_construction.ipynb` : produit notamment `candidate_passages.csv`, `corpus_snapshot.json`, `previous_questions.csv` et `question_replacement_log.csv`.
+2. `notebooks/20_rag_evaluation.ipynb` : vérifie le benchmark et le corpus, enrichit les Qrels, calcule les métriques et exporte les résultats.
+
+Le notebook 20 peut être exécuté dans un nouveau noyau si les fichiers du notebook 19 et les annotations sont présents. Par défaut, `REUSE_RETRIEVAL = True` et `REUSE_GENERATION = True`. Si les journaux complets sont disponibles, les expériences sont réutilisées ; Ollama n'est interrogé que si des générations manquent. De nouvelles réponses exigent de nouveaux jugements qualitatifs correspondants. Ne pas effacer les journaux sans les archiver.
+
+Les résultats finaux sont regroupés dans `data/evaluation/results/` :
+
+- `qrels_reviewed_draft.csv`
+- `retrieval_metrics.csv`, `retrieval_comparison.csv`, `retrieval_by_category.csv`
+- `generation_comparison.csv`, `abstention_comparison.csv`, `citation_comparison.csv`
+- `performance_comparison.csv`, `final_comparison.csv`
+
+### Lancement de l'application
+
+Avec le corpus V4, l'index FAISS et le graphe disponibles, démarrer Ollama (modèle `qwen2.5:3b`) puis :
+
+```bash
+streamlit run app.py
+```
+
+L'interface permet de choisir une configuration, comparer les trois, consulter les réponses et leurs passages sources, et inspecter les décisions du mécanisme correctif. Les métriques de l'évaluation sont séparées de l'application, dans le notebook 20.
+
+### Traçabilité, droits et limites
+
+Le corpus brut, les caches et les index ne sont pas destinés à être publiés. Les journaux de génération, candidats et annotations peuvent contenir des extraits de sources médicales ; ils doivent rester locaux ou être transmis dans un cadre autorisé si les droits de redistribution ne sont pas établis. Un nouveau clone nécessite donc les ressources locales autorisées et les fichiers d'annotation correspondants. Le rapport PDF peut être remis séparément si son extension est ignorée par Git.
+
+Le benchmark reste de taille limitée, les Qrels ne sont pas exhaustifs, et les mesures qualitatives évaluent la qualité documentaire, sans constituer une validation clinique. Le système est un prototype pédagogique et ne constitue ni un outil de diagnostic ni un outil de prescription.
+
+### Conclusion générale
+
+Le projet réunit un corpus spécialisé, un pipeline RAG modulaire, trois architectures comparables, un benchmark dermatologique, une évaluation expérimentale et une interface interactive. Dans les conditions étudiées, le Vector RAG offre la meilleure qualité documentaire globale, montrant que l'ajout de composants avancés doit être évalué plutôt que présumé bénéfique.
