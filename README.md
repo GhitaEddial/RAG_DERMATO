@@ -490,3 +490,19 @@ Le projet réunit un corpus spécialisé, un pipeline RAG modulaire, trois archi
 ### Traçabilité de la revue documentaire
 
 Voir `data/evaluation/human_review_confirmation.json`. Les noms historiques `*_draft` restent inchangés pour compatibilité ; les statuts et champs finaux déterminent l'usage des données. La confirmation de l'équipe ne modifie pas les scores antérieurs ni les réponses produites.
+
+## Reproduire l’évaluation Graph-only
+
+Depuis la racine du dépôt, créer un environnement Python 3.11.9. Sous Windows avec PowerShell :
+
+```powershell
+py -3.11 -m venv .venv
+.\.venv\Scripts\python.exe --version
+.\.venv\Scripts\python.exe -m pip install numpy==2.4.6 requests==2.34.2 pandas==3.1.2 networkx==3.6.1 matplotlib==3.11.2 nbformat==5.11.1 ipykernel==7.4.0
+```
+
+Ouvrir [le notebook 21](notebooks/21_graph_only_evaluation.ipynb) dans VS Code ou Jupyter, sélectionner le noyau de `.venv` et exécuter toutes les cellules. Le notebook utilise le graphe et le lexique versionnés, les listes de passages historiques et les 23 jugements confirmés dans `data/evaluation/graph_only/qrels_validated.csv`. Le corpus V4 est facultatif. Si le fichier local des passages est présent, le notebook vérifie son empreinte SHA-256. L’exécution ne requiert ni index vectoriel, ni BGE, ni PyTorch, ni Ollama.
+
+Les tableaux, les graphiques et l’analyse sont écrits dans `data/evaluation/graph_only/final/`. La comparaison utilise les mêmes 22 questions et 608 Qrels pour les quatre configurations, à K = 1, 3 et 5. La grille finale du graphe, dans `reports/week3/kg_validation_review_final.csv`, est reproduite à partir de la grille historique et de `reports/week3/kg_validation_proposals.csv`, qui contient les propositions et justifications sans les extraits sources.
+
+La colonne `annotation_origin` identifie les propositions assistées par IA. Les colonnes `review_status` et `review_provenance` distinguent la revue historique rapportée par l’équipe de la confirmation explicite des 23 nouveaux jugements et des 20 verdicts dans la conversation. La grille finale conserve le verdict proposé et la correction humaine de KG11. Les caches, l’environnement virtuel et les brouillons contenant des passages ou des extraits sont réservés à l’usage local.
