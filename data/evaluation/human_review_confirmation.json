@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "confirmation_date": "2027-01-01",
+  "provenance": "team_confirmation_2027-01-01",
+  "scope": "Confirmation communiquée par un membre de l'équipe dans la conversation de travail ; vérification manuelle déclarée, non observée directement par l'assistant.",
+  "reviewer": "project_team",
+  "individual_reviewers": null,
+  "actual_review_date": null,
+  "counts": {
+    "qrels": 585,
+    "reference_questions": 30,
+    "answerable": 22,
+    "presumed_unanswerable": 5,
+    "excluded_insufficient_coverage": 3,
+    "generation_experiments": 81,
+    "generation_claims": 189
+  },
+  "excluded_question_ids": [
+    "F08",
+    "F09",
+    "M02"
+  ],
+  "additional_corrections": 0,
+  "existing_corrections": 3,
+  "clinical_validation": false,
+  "original_suggestions_preserved": true,
+  "notes": "Les jugements finaux conservent les scores et références utilisés dans les expérimentations enregistrées. Aucun nouveau résultat LLM n'a été généré. Les trois références incomplètes restent exclues. La date est celle de la confirmation, pas nécessairement celle de la revue."
+}

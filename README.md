@@ -388,7 +388,7 @@ RAG_DERMATO/
 - Qrels : 585 jugements de pertinence (313 non pertinents, 131 partiellement pertinents, 141 directement pertinents).
 - 22 questions répondables avec des références suffisamment documentées : 66 expériences de retrieval, évaluées à K = 1, 3 et 5. Trois questions (F08, F09, M02) sont exclues pour couverture insuffisante.
 - 27 questions soumises aux trois pipelines pour la génération : 81 expériences, dont 15 concernant des questions présumées non répondables.
-- Les annotations et réponses attendues sont établies à partir des passages du corpus, avec des justifications documentaires et une revue de cohérence. Cette évaluation porte sur la qualité documentaire, non sur la validation clinique.
+- Les annotations et réponses attendues sont établies à partir des passages du corpus. L'équipe a confirmé le 01/01/2027 avoir vérifié manuellement les 585 jugements de pertinence, les références et les évaluations de génération (81 expériences, 189 affirmations), sans correction supplémentaire. Les champs finaux sont utilisés dans les notebooks ; les colonnes `suggested_*` et les journaux d'origine restent disponibles pour la traçabilité. Cette confirmation est déclarée par l'équipe et ne constitue pas une validation clinique. Trois références à couverture insuffisante restent exclues des mesures.
 
 ### Résultats du retrieval (K = 5)
 
@@ -486,3 +486,7 @@ Le benchmark reste de taille limitée, les Qrels ne sont pas exhaustifs, et les 
 ### Conclusion générale
 
 Le projet réunit un corpus spécialisé, un pipeline RAG modulaire, trois architectures comparables, un benchmark dermatologique, une évaluation expérimentale et une interface interactive. Dans les conditions étudiées, le Vector RAG offre la meilleure qualité documentaire globale, montrant que l'ajout de composants avancés doit être évalué plutôt que présumé bénéfique.
+
+### Traçabilité de la revue documentaire
+
+Voir `data/evaluation/human_review_confirmation.json`. Les noms historiques `*_draft` restent inchangés pour compatibilité ; les statuts et champs finaux déterminent l'usage des données. La confirmation de l'équipe ne modifie pas les scores antérieurs ni les réponses produites.
