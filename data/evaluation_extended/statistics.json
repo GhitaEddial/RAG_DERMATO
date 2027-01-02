@@ -1,0 +1,73 @@
+{
+  "parametres": {
+    "modele_llm": "qwen2.5:3b",
+    "fournisseur": "Ollama (local)",
+    "temperature_generation": 0.3,
+    "seed": 42,
+    "modele_embedding": "BAAI/bge-small-en-v1.5",
+    "seuil_similarite": 0.85,
+    "corpus": "V4",
+    "corpus_sha256": "ccd29d5b4183d80e992bfee82a800583d9bcccdeefe6a9aa01f1aa263fdd5204",
+    "corpus_sha256_lf": "9b39867555de4f1287a64f45872cf78b5dfa8c837771f353cc5a34f78313197d"
+  },
+  "generation": {
+    "candidats": 1236,
+    "candidats_par_categorie": {
+      "multi_hop": 576,
+      "factual": 545,
+      "unanswerable": 115
+    },
+    "temps_median_par_candidat_s": 8.9
+  },
+  "rejets": {
+    "controles_automatiques": {
+      "renvoi au document": 116,
+      "réponse peu ancrée dans le passage": 69,
+      "preuve absente du passage": 66,
+      "réponse possible dans le corpus": 41,
+      "maladie non nommée": 27,
+      "une seule preuve suffirait": 5,
+      "question mal formée": 4,
+      "passage jugé insuffisant": 1,
+      "sortie vide ou tronquée": 1,
+      "réponse trop courte": 1
+    },
+    "revue_assistee_par_ia": {
+      "meaning_or_coherence": 174,
+      "incoherent": 75,
+      "circular": 36,
+      "meaning_error": 33,
+      "document_reference": 16,
+      "too_vague": 9,
+      "partly_answerable": 4
+    }
+  },
+  "doublons_supprimes": {
+    "exacts": 0,
+    "semantiques": 40
+  },
+  "valides_non_retenues_quota_atteint": 18,
+  "final": {
+    "total": 500,
+    "par_categorie": {
+      "factual": 300,
+      "multi_hop": 150,
+      "unanswerable": 50
+    },
+    "multi_hop_par_type": {
+      "combination": 79,
+      "comparison": 71
+    },
+    "negatives_par_statut": {
+      "absence_verified_full_text": 45,
+      "presumed_unanswerable": 5
+    },
+    "preuves_par_source": {
+      "IntechOpen": 490,
+      "European Dermatology Forum": 99,
+      "British Association of Dermatologists": 11
+    },
+    "documents_distincts": 201
+  },
+  "validation": "Réponses générées automatiquement, relues par une IA ; aucune validation humaine ni clinique."
+}

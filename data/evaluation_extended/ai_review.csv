@@ -1,0 +1,417 @@
+candidate_id,question,decision,reason
+M0005,"What oral localizations are associated with psoriasis, and what clinical diagnostic criteria are described for atopic dermatitis?",exclude,document_reference
+M0008,"What treatment is precise for acne, and what treatment is used for granulomatous rosacea and rhinophyma in rosacea?",exclude,meaning_error
+M0015,What treatment options are suggested for androgenetic alopecia and what approach is recommended for telogen effluvium?,exclude,incoherent
+M0017,"What clinical symptoms can be confused with leishmaniasis in leishmaniasis, and what therapies are used for leishmaniasis?",exclude,meaning_error
+M0020,"What diagnosis is confirmed by skin biopsies in tinea, and what specific sign is seen in warts?",exclude,meaning_error
+M0021,What treatment is used for melanoma and what treatment is used for squamous cell carcinoma in-situ (Bowen's disease)?,exclude,meaning_error
+M0022,"What is the diagnosis of alopecia areata based on in alopecia areata, and what is the treatment option for alopecia areata based on in alopecia areata?",exclude,incoherent
+M0027,"What risk factors contribute to melasma, and what symptoms does melasma cause?",exclude,incoherent
+M0030,"What psoriasis treatment strategies do patients implement in daily life, and what is the initial concentration of MBEH applied for contact dermatitis treatment?",exclude,meaning_error
+M0037,"What JAK inhibitor is used for vitiligo treatment, and what treatment is shown to be responsive to treatment-induced changes in melasma?",exclude,meaning_error
+M0039,"What risk factors contribute to psoriatic arthritis, and what treatment was evaluated in a six-month, multicenter, randomized, double-blind, placebo-controlled, phase II trial for psoriatic arthritis?",exclude,meaning_error
+M0040,"What symptoms are characteristic of atopic dermatitis, and what symptoms are characteristic of lichen planus?",exclude,incoherent
+M0041,"What complications are associated with melanoma, and what has led to improved cure rates in melanoma?",exclude,incoherent
+M0043,"What are the clinical presentation of lichen planus, and what are the potential treatments for lichen planus?",exclude,document_reference
+M0047,"What complications of pruritus are associated with AD, and what risk factors for pruritus are associated with ICP?",exclude,incoherent
+M0051,"What HLA-polymorphisms are associated with pemphigus vulgaris and pemphigus foliaceus, and what cutaneous involvement does pemphigus vulgaris and pemphigus foliaceus present with?",exclude,meaning_error
+M0056,"What develops in urticaria, and what is generalised and presents without any skin lesions in pruritus?",exclude,circular
+M0058,"What are the symptoms of contact dermatitis in contact dermatitis, and what is the treatment for contact dermatitis in contact dermatitis?",exclude,incoherent
+M0061,"What complications are associated with psoriasis, and what spontaneous remission has been observed in some individuals with psoriasis?",exclude,circular
+M0063,"What should patients with drug-induced photosensitivity reactions be warned about, and what topical agents may be used for certain skin areas and conditions?",exclude,incoherent
+M0065,"What subtype of lupus erythematosus typically affects the skin only and does not require further radiologic examination, and what rash does lichen sclerosus typically begin as?",exclude,meaning_error
+M0073,"What complications are associated with acne, and what characteristic of BD pustules is different from acne vulgaris lesions?",exclude,incoherent
+M0080,"What should be considered in contact dermatitis, and what should be avoided in contact dermatitis?",exclude,incoherent
+M0081,"What treatment is recommended for scabies, and what treatment is used for tinea favosa?",exclude,incoherent
+M0085,"What symptoms are characteristic of pemphigus, and what is the corticosteroid-sparing effect of azathioprine in pemphigus?",exclude,meaning_error
+M0088,"What risk factors are associated with pemphigus vulgaris, and what risk factors are associated with epidermolysis bullosa?",exclude,incoherent
+M0093,"What risk factors are associated with alopecia areata, and what treatment is commonly used for alopecia areata?",exclude,meaning_error
+M0096,What are the symptoms of acne in neonates and what are the treatments for inflammatory lesions in acne?,keep_distinct,different_information
+M0097,"What treatment is suggested for dermatomyositis, and what treatment is recommended against for lichen sclerosus?",exclude,incoherent
+M0099,"What treatments were ineffective in atopic dermatitis, and what treatment is suggested for lichen planus?",exclude,incoherent
+M0100,"What early recognition is important in psoriasis, and what is not necessary for the diagnosis of lichen planus?",exclude,circular
+M0106,"What causes of pruritus are associated with lymphoma, and what measures can be used to improve pruritus in atopic dermatitis?",exclude,incoherent
+M0107,"What risk factors are associated with vitiligo, and what symptom is commonly observed in vitiligo?",exclude,incoherent
+M0108,"What clinical features are observed in atopic dermatitis, and what clinical features are observed in contact dermatitis?",exclude,incoherent
+M0109,"What complications are associated with psoriasis, and what risk factors does psoriasis have?",exclude,incoherent
+M0112,"What treatment options are available for urticaria and angioedema, and what factors predict a favorable response to omalizumab in angioedema patients?",keep_distinct,different_information
+M0113,"What are the financial implications of treatment in psoriasis, and what was described by Duncan and Bulckley in 1879?",exclude,incoherent
+M0117,"What treatment is effective for urticaria, and what treatment has shown significant improvement in pruritus?",keep_distinct,different_information
+M0118,"What are the symptoms of scleroderma that require precise diagnosis and treatment, and what are the treatment approaches needed for effective management?",exclude,incoherent
+M0120,"What clinical diagnostic criteria are provided in atopic dermatitis, and what histological findings are associated with lichen planus?",exclude,document_reference
+M0121,"What treatment strategies are proposed in pemphigus guidelines, and what treatment strategy is suggested for epidermolysis bullosa based on the research?",exclude,incoherent
+M0123,"What are the most distressing consequences of acne vulgaris, and what is the characteristic feature of acne vulgaris?",exclude,circular
+M0126,"What impact does increased patch testing have on diagnosing contact dermatitis, and what do oral lichen planus lesions typically present as?",exclude,incoherent
+M0128,"What are the complications of acne, and what are the risk factors of acne?",exclude,incoherent
+M0129,"What is observed around anagen hair in alopecia areata, and what is observed in trichotillomania?",keep_distinct,different_information
+M0130,"What age of onset was observed in vitiligo patients, and what efficacy was found for topical tacrolimus ointment in treating vitiligo patients?",keep_distinct,different_information
+M0131,"What photodynamic therapy (PDT) does in photoaging, and what gel containing kojic acid does in melasma?",exclude,incoherent
+M0132,"What causes contact dermatitis in contact dermatitis, and what is an interesting approach for lichen planus associated with hepatitis C?",exclude,incoherent
+M0133,"What are the symptoms of psoriasis that require switching biologic agents, and what is the book about the treatment of psoriasis with biological drugs?",exclude,document_reference
+M0140,"What clinical diagnostic criteria are described in the third section of the book, and what targeted medicines are being studied for atopic dermatitis, in both adults and pediatric patients?",exclude,document_reference
+M0149,"What risk factors contribute to malignancies in psoriasis, and what risk factors contribute to improper cornification in atopic dermatitis?",exclude,meaning_error
+M0150,"What clinical symptoms of psoriasis were confirmed by the diagnosis, and what is the current standard-setting paradigm for therapy in psoriasis?",exclude,incoherent
+M0152,"What is the diagnostic feature of melanoma, and what is the treatment option for melanoma in non-melanoma skin cancers?",exclude,incoherent
+M0154,"What symptoms are characteristic of keloid, and what is the treatment for keloid scars?",exclude,incoherent
+M0155,"What clinical presentation can be mistaken for alopecia areata, and what treatment was effective in 41.5% of cases?",exclude,incoherent
+M0159,What treatment is used for psoriasis and what new treatments are being studied for atopic dermatitis?,exclude,incoherent
+M0160,"What is the most precise diagnosis for contact dermatitis in children, and what is the reason for the increase in its diagnosis in children?",exclude,incoherent
+M0163,"What diagnostic criteria are used for acne in Behcet's disease, and what recommendations are made for treating acne?",keep_distinct,different_information
+M0166,"What treatment is used for bullous pemphigoid, and what treatment is used for pemphigus?",exclude,incoherent
+M0169,"What additional injuries might occur in burn, and what treatment approach should be considered for burn wounds?",keep_distinct,different_information
+M0172,"What nail changes are seen in psoriasis, and what positive patch test result is seen in contact dermatitis?",exclude,meaning_or_coherence
+M0174,"What chronic course and long duration of treatment are seen in leprosy, and what lack of direct action on the parasite is observed in leishmaniasis?",exclude,meaning_or_coherence
+M0175,"What histological evaluation is crucial for diagnosing psoriasis, and what co-morbidities are associated with psoriasis?",exclude,meaning_or_coherence
+M0179,What are the diagnostic criteria for atopic dermatitis and what are the possible allergens for contact dermatitis?,exclude,meaning_or_coherence
+M0181,"What psoriasis plaque is characterized by diffuse keratinocyte expression of CD1d, CD161+ T cells infiltration and marked presence of mRNA for IFN-c and IL-15, and what atopic dermatitis patients are sensitive to alcohol and other ingredients in soaps, fabric softeners, perfumes, cosmetics, and lotions?",exclude,meaning_or_coherence
+M0184,"What genetic risk factors contribute to atopic dermatitis, and what diverse clinical phenotypes drive the current therapeutic regimens for atopic dermatitis?",exclude,meaning_or_coherence
+M0185,"What causes psoriasis, and what are the diagnostic challenges in atopic dermatitis?",exclude,meaning_or_coherence
+M0186,"What skin symptoms are characteristic of atopic dermatitis, and what new treatments are currently being studied for atopic dermatitis?",exclude,meaning_or_coherence
+M0191,"What risk factors are associated with androgenetic alopecia, and what is the mechanism of action of Finasteride in treating androgenetic alopecia?",exclude,meaning_or_coherence
+M0194,"What comorbidities in psoriasis can have a major impact on quality of life, morbidity and mortality, and what external stimulus can trigger the development of new psoriasis lesions in some patients?",exclude,meaning_or_coherence
+M0195,"What are the risk factors for acne, and what are the treatments for oil acne?",keep_distinct,different_information
+M0197,"What clinical diagnostic criteria are provided in atopic dermatitis, and what real concerns are there in the treatment of atopic dermatitis?",exclude,meaning_or_coherence
+M0198,"What diagnostic features of psoriasis can be observed through videodermoscopy, and what external triggers have been suggested for the development of psoriasis?",exclude,meaning_or_coherence
+M0199,"What treatment is recommended for scabies, and what treatment is recommended for tinea?",exclude,meaning_or_coherence
+M0201,"What are the well-defined oval or round plaques in psoriasis, and what are the late eczematous reactions in atopic dermatitis?",exclude,meaning_or_coherence
+M0202,"What clinical diagnostic criteria are described in atopic dermatitis, and what prenatal exposure factors are associated with the disease?",exclude,meaning_or_coherence
+M0203,"What is the most precise diagnosis for neonatal acne, and what is the treatment approach for acne based on cryotherapy?",exclude,meaning_or_coherence
+M0204,"What systemic corticosteroids have been used since 1952 in the treatment of alopecia areata, and what 17alpha-estradiol therapy has been shown to increase hair count in Korean women with androgenetic alopecia?",exclude,meaning_or_coherence
+M0205,"What complications in psoriasis, and what clinical observation in psoriasis?",exclude,meaning_or_coherence
+M0206,"What mechanisms of psoriasis are confirmed to be involved in its onset and development, and what traditional treatments are recommended for each specific clinical condition?",exclude,meaning_or_coherence
+M0208,"What treatment approach is used for psoriasis, and what treatment approach is used for atopic dermatitis?",exclude,meaning_or_coherence
+M0209,"What is the preferred method for diagnosing melanoma, and what is the alternative treatment for melanoma?",exclude,meaning_or_coherence
+M0211,"What triggers new psoriastic lesions in psoriasis, and what extra-intestinal manifestations are associated with celiac disease in psoriasis?",exclude,meaning_or_coherence
+M0213,"What genetic predispositions contribute to vitiligo, and what is the minimal erythema dose (MED) used in NB-UVB treatment of vitiligo?",exclude,meaning_or_coherence
+M0214,"What symptoms are characteristic of atopic dermatitis, and what new treatments are currently being studied for atopic dermatitis?",exclude,meaning_or_coherence
+M0216,"What clinical diagnostic criteria are described in the third section of the book, and what factors influence the appearance of the affected skin in atopic dermatitis?",exclude,meaning_or_coherence
+M0217,"What risk factors are associated with atopic dermatitis, and what studies have been conducted on the use of occlusive therapy in treating atopic dermatitis?",exclude,meaning_or_coherence
+M0218,"What type of acne lesions are characterized in acne, and what are the typical symptoms of acne lesions?",exclude,meaning_or_coherence
+M0220,"What is the treatment for urticaria in omalizumab, and what is the treatment for pruritus in anti-inflammatory creams and topical corticosteroids?",exclude,meaning_or_coherence
+M0221,"What treatment is used for burn wounds, and what treatment is used for wound healing?",exclude,meaning_or_coherence
+M0225,"What treatment is suggested for generalized vitiligo, and what treatment is often necessary for long-term management of melasma?",keep_distinct,different_information
+M0227,"What risk factors contribute to the development of psoriasis, and what psychological factors affect the response to treatment in psoriasis patients?",exclude,meaning_or_coherence
+M0228,"What diagnosis can be made from a biopsy in pemphigus, and what treatment approach is used for this condition?",exclude,meaning_or_coherence
+M0229,"What treatment protocol is used for vitiligo, and what treatment protocol is used for melasma?",exclude,meaning_or_coherence
+M0230,"What is the biopsy approach for diagnosing melanoma, and what is the treatment option for patients who do not respond to PUVA or UVB alone?",exclude,meaning_or_coherence
+M0233,"What risk factors are associated with psoriasis, and what symptoms does psoriasis cause?",exclude,meaning_or_coherence
+M0235,"What symptoms does psoriasis exhibit, and what treatments are available for psoriasis?",exclude,meaning_or_coherence
+M0240,"What dermoscopic features in psoriasis may reduce the need for histopathological examination and make rapid diagnosis possible in life-threatening conditions, and what role do invasive streptococcal infections play in the development of psoriasis?",exclude,meaning_or_coherence
+M0241,"What is the location of psoriatic onycholysis in psoriasis, and what are the clinical diagnostic criteria for atopic dermatitis?",exclude,meaning_or_coherence
+M0242,"What diagnosis can be made in atopic dermatitis, and what risk factors contribute to its development?",exclude,meaning_or_coherence
+M0245,"What HLA haplotypes are strongly associated with vitiligo, and what pathogenesis of phototherapy with UV rays is understood in vitiligo?",exclude,meaning_or_coherence
+M0246,"What clinical features characterize the onset of AGEP, and what symptoms do patients experience at the onset of an attack of acute generalized pustular psoriasis (von Zumbusch type)?",exclude,meaning_or_coherence
+M0248,"What are the risk factors for atopic dermatitis, and what treatment did the trials of dupilumab evaluate in patients with moderate-to-severe atopic dermatitis?",exclude,meaning_or_coherence
+M0253,"What risk factors contribute to psoriasis, and what symptoms are observed in psoriasis?",exclude,meaning_or_coherence
+M0255,"What treatment is considered for severe cases of urticaria, and what treatment is used for light intensity in pruritus?",exclude,meaning_or_coherence
+M0256,"What causes psoriasis, and what causes contact dermatitis?",exclude,meaning_or_coherence
+M0257,"What treatment for psoriasis reduces work limitations and improves productivity, and what new therapeutic approaches are being studied for Atopic Dermatitis?",exclude,meaning_or_coherence
+M0258,"What cardiovascular risk factors are associated with psoriasis, and what triggers exacerbation in atopic dermatitis?",exclude,meaning_or_coherence
+M0259,"What treatment options are recommended for urticaria, and what treatment option is used for pruritus in dupilumab monotherapy studies?",exclude,meaning_or_coherence
+M0260,"What risk factors for cardiovascular diseases are present in psoriasis, and what atopic diseases are associated with atopic dermatitis?",exclude,meaning_or_coherence
+M0261,"What treatment was explored for vitiligo, and what domains of life were most affected by melasma?",keep_distinct,different_information
+M0262,"What comorbidities were found in psoriasis patients, and what allergens are described in contact dermatitis?",exclude,meaning_or_coherence
+M0263,"What treatment satisfaction was observed in psoriasis, and what treatment approach was used in atopic dermatitis?",exclude,meaning_or_coherence
+M0265,"What treatment approach is used for psoriasis, and what treatment approach is used for atopic dermatitis?",exclude,meaning_or_coherence
+M0267,"What causes pruritus in infections, and what treatment ameliorates pruritus in psoriasis and atopic dermatitis?",exclude,meaning_or_coherence
+M0273,"What treatment is suitable for use in children in alopecia areata, and what treatment does a study suggest for female patients with androgenetic alopecia?",keep_distinct,different_information
+M0274,"What genetic and hormonal factors are effective in the development of androgenetic alopecia, and what does finasteride do in androgenetic alopecia?",exclude,meaning_or_coherence
+M0276,"What risk factors are associated with psoriasis, and what risk factors are associated with atopic dermatitis?",exclude,meaning_or_coherence
+M0278,"What types of diseases are reduced by vaccination in psoriasis patients, and what aspect of their quality of life is impaired in psoriasis patients?",exclude,meaning_or_coherence
+M0279,What treatment is used for atopic dermatitis and what treatment is used for lichen planus?,exclude,meaning_or_coherence
+M0280,"What treatment is used for vitiligo, and what treatment is used for melasma?",exclude,meaning_or_coherence
+M0283,"What risk factors are associated with psoriasis, and what symptoms do patients commonly experience?",exclude,meaning_or_coherence
+M0285,"What risk factors are associated with psoriasis, and what are the biologics used to treat psoriasis?",exclude,meaning_or_coherence
+M0287,"What do psoriasis plaques look like in dermoscopic examination, and what is the cause of atopic dermatitis?",exclude,meaning_or_coherence
+M0289,What are the symptoms of psoriasis and what are the treatment options for psoriasis?,exclude,meaning_or_coherence
+M0292,"What morphological and structural parameters were identified in the nail apparatus in psoriasis, and what role did ultrasound play in the assessment of the therapeutic efficacy in plaque psoriasis patients?",exclude,meaning_or_coherence
+M0293,"What risk factors contribute to the development of psoriasis, and what risk factors contribute to the development of atopic dermatitis?",exclude,meaning_or_coherence
+M0301,"What histologic changes are observed in psoriasis lesions, and what is the difficulty in treating nail psoriasis?",exclude,meaning_or_coherence
+M0302,"What impact on quality of life does alopecia areata have, and what impact on hair growth does androgenetic alopecia treatment have?",keep_distinct,different_information
+M0305,What are the risk factors of psoriasis and what are the treatments for psoriasis?,exclude,meaning_or_coherence
+M0309,"What genetic and non-genetic factors contribute to vitiligo, and what did the treatment with tacrolimus ointment achieve in patients with generalized vitiligo?",exclude,meaning_or_coherence
+M0310,"What genetic factors contribute to psoriasis risk, and what genetic factors contribute to atopic dermatitis risk?",exclude,meaning_or_coherence
+M0311,"What risk factors contribute to androgenetic alopecia, and what does the current guideline aim to do for patients with androgenetic alopecia?",exclude,meaning_or_coherence
+M0314,"What is the treatment for chronic inducible urticaria and food allergy, and what are the treatment options for pruritus in the absence of a skin disease?",exclude,meaning_or_coherence
+M0316,"What clinical and radiographic characteristics of SAPHO syndrome allow a prompt and correct diagnosis of psoriasis, and what psoriatic lesions and cellular changes are observed in psoriasis?",exclude,meaning_or_coherence
+M0317,"What are the risk factors for developing psychological comorbidities in vitiligo, and what is the treatment approach for vitiligo in homeopathy?",keep_distinct,different_information
+M0318,What treatment is used in psoriasis and what new treatment is being studied in atopic dermatitis?,exclude,meaning_or_coherence
+M0320,"What are the risk factors for psoriasis, and what are the treatment considerations for psoriasis?",exclude,meaning_or_coherence
+M0321,"What risk factors contribute to psoriasis, and what symptoms are associated with psoriasis?",exclude,meaning_or_coherence
+M0322,"What are the diagnostic features of psoriasis, and what are the risk factors associated with palmoplantar pustulosis?",exclude,meaning_or_coherence
+M0323,"What histopathological feature is specific to psoriasis, and what antigens from Leishmania amastigotes can induce remission of psoriatic arthritis?",exclude,meaning_or_coherence
+M0324,"What adalimumab treatment was associated with in psoriasis, and what amlitelimab was administered at various doses to in atopic dermatitis?",exclude,meaning_or_coherence
+M0325,"What is the diagnosis of psoriasis associated with nemolizumab, and what is the treatment of psoriasis associated with alefacept?",exclude,meaning_or_coherence
+M0329,"What symptoms of psoriasis are characterized by a pro-inflammatory state, and what systemic therapies must be selected cautiously in HIV-positive patients with psoriasis?",exclude,meaning_or_coherence
+M0332,"What histological effects does psoriasis have in palatine tonsils, and what skin manifestations does psoriasis present in patients?",exclude,meaning_or_coherence
+M0333,"What are the risk factors for psoriasis, and what are the treatments for psoriasis?",exclude,meaning_or_coherence
+M0334,"What is the diagnosis approach for psoriasis, and what is the treatment approach for psoriasis?",exclude,meaning_or_coherence
+M0337,"What symptoms are present in psoriasis, and what treatments are being explored in psoriasis?",exclude,meaning_or_coherence
+M0342,"What lifestyle and nutritional factors contribute to psoriasis, and what strategies help manage the dryness and itch-scratch cycle in psoriasis?",keep_distinct,different_information
+M0343,What treatment is used for pemphigus and what treatment is used for dermatitis herpetiformis?,keep_distinct,different_information
+M0348,What treatment options are available for psoriasis and what new approaches are being studied for atopic dermatitis?,exclude,meaning_or_coherence
+M0349,"What are the clinical features of pustular psoriasis, and what are the characteristic symptoms of guttate psoriasis?",keep_distinct,different_information
+M0350,"What symptoms are associated with psoriasis, and what treatment is used for psoriasis?",exclude,meaning_or_coherence
+M0353,"What immediate biologic treatment discontinuation is indicated in alopecia areata, and what possible use of minoxidil was discovered in androgenetic alopecia?",keep_distinct,different_information
+M0355,"What treatment is used for chronic urticaria, and what treatment is used for pruritus associated with bullous pemphigoid?",keep_distinct,different_information
+M0356,"What risk factors contribute to psoriasis, and what clinical manifestations are characteristic of psoriasis?",exclude,meaning_or_coherence
+M0358,"What potential adverse events are associated with biological therapies in psoriasis, and what treatment prevents the onset of atopic dermatitis?",exclude,meaning_or_coherence
+M0360,"What diagnosis of psoriasis is impossible, and what treatment for nail psoriasis has been investigated?",exclude,meaning_or_coherence
+M0361,"What symptoms are characteristic of psoriasis, and what is the treatment challenge for nail psoriasis?",keep_distinct,different_information
+M0362,"What criteria are used to assess the severity of plaque psoriasis, and what symptoms does generalized pustular psoriasis present?",exclude,meaning_or_coherence
+M0365,"What diagnostic method is used in psoriasis, and what is the main objective of topical therapy for psoriasis?",keep_distinct,different_information
+M0366,"What symptoms are most common in psoriasis, and what treatment is highly recommended for psoriasis?",exclude,meaning_or_coherence
+M0367,"What treatment focuses on addressing self-esteem and social rejection in psoriasis, and what treatment uses human sebaceous fatty acids and related lipids for Atopic Dermatitis?",exclude,meaning_or_coherence
+M0368,"What clinical findings in psoriasis, and what changes in the epidermis in psoriasis?",exclude,meaning_or_coherence
+M0370,"What are the risk factors for vitiligo, and what treatments have been found effective in vitiligo?",exclude,meaning_or_coherence
+M0371,What treatment is used for urticaria and what treatment is suggested for chronic pruritus in the elderlys?,keep_distinct,different_information
+M0372,"What mechanism of treatment is used for vitiligo, and what treatment method has been successful for melasma?",exclude,meaning_or_coherence
+M0373,"What genetic risk factors contribute to psoriasis, and what distinct morphological subtypes of psoriasis are characterized by their presentation?",exclude,meaning_or_coherence
+M0374,"What risk factors contribute to psoriasis, and what does the EU require for the authorization of biologicals and biosimilars in psoriasis treatment?",exclude,meaning_or_coherence
+M0375,"What dermatoscopic features are seen in hand eczema, and what are the symptoms of psoriatic arthritis in psoriasis?",exclude,meaning_or_coherence
+M0380,"What diagnostic score is devised to validate the diagnosis of AGEP based on the morphology, course of disease, and histology, and what allows diagnosing psoriasis and its related comorbidities at an early stage?",exclude,meaning_or_coherence
+M0381,"What risk factors contribute to the development of psoriasis, and what new treatments are available for psoriasis?",exclude,meaning_or_coherence
+M0383,"What specific markers are demonstrated by immunohistochemical methods in histopathological tissue specimens diagnosed as psoriasis, and what is suggested to occur more frequently in pediatric patients with psoriasis?",exclude,meaning_or_coherence
+M0384,"What genetic risk factors contribute to vitiligo, and what treatment options are available for stable vitiligo that does not respond to medical treatment?",keep_distinct,different_information
+M0387,"What environmental and genetic factors contribute to psoriasis, and what is the safety profile of IL-17 and IL-23 inhibitors regarding tuberculosis reactivation?",exclude,meaning_or_coherence
+M0389,"What symptoms are characteristic of erythrodermic psoriasis, and what treatment is used for moderate to severe psoriasis?",exclude,meaning_or_coherence
+M0391,"What treatment was most common for vitiligo, and what non-invasive treatment was introduced for melasma?",keep_distinct,different_information
+M0393,"What treatment was effective for vitiligo in children and adolescents, and what treatment reduced hyperpigmentation in melasma patients?",keep_distinct,different_information
+M0399,"What are the risk factors for psoriasis, and what are the side effects of the drug used to treat psoriasis?",exclude,meaning_or_coherence
+M0400,"What are the symptoms of psoriasis, and what are the treatments for psoriasis?",exclude,meaning_or_coherence
+M0401,"What risk factors contribute to the development of vitiligo, and what types of vitiligo benefit from systemic corticosteroid treatment in vitiligo?",exclude,meaning_or_coherence
+M0402,"What are the risk factors for psoriasis, and what are the symptoms of guttate psoriasis?",exclude,meaning_or_coherence
+M0406,"What treatment options are available for psoriasis, and what treatment option is available for atopic dermatitis?",exclude,meaning_or_coherence
+M0409,"What is not advisable in vitiligo treatment, and what is popular in melasma treatment?",keep_distinct,different_information
+M0410,"What risk factors are associated with psoriasis, and what treatment showed a high short-term efficacy in the phase III trial for plaque psoriasis?",exclude,meaning_or_coherence
+M0412,"What risk factors are associated with psoriasis, and what symptoms are commonly observed in psoriasis?",exclude,meaning_or_coherence
+M0413,"What are the risk factors for psoriasis, and what are the treatments for psoriasis?",exclude,meaning_or_coherence
+M0414,"What are the symptoms of psoriasis, and what treatments were used in a clinical trial for psoriasis?",exclude,meaning_or_coherence
+M0416,"What treatment metrics are used in psoriasis, and what new therapeutic approaches are being studied in atopic dermatitis?",exclude,meaning_or_coherence
+M0420,"What changes occur in nucleotide metabolism in psoriasis patients, and what mechanism does cyclosporine use to reverse psoriasis signs?",exclude,meaning_or_coherence
+M0425,"What treatment approach was used for vitiligo, and what treatment approach was used for melasma?",exclude,meaning_or_coherence
+M0427,"What symptoms of psoriasis are treated by active ingredients, and what treatment can help to dramatically improve patient outcomes in psoriasis?",exclude,meaning_or_coherence
+M0428,"What environmental exposures contribute to psoriasis risk, and what treatment options are available for psoriasis?",exclude,meaning_or_coherence
+M0429,"What triggers psoriasis, and what are the symptoms of erythrodermic psoriasis?",exclude,meaning_or_coherence
+M0431,"What triggers psoriasis, and what leads to the resolution of psoriatic plaques?",exclude,meaning_or_coherence
+M0434,"What ROS-induced oxidative damage of keratinocytes is associated with psoriasis, and what alefacept treatment results in significant clinical improvement in psoriatic patients?",exclude,meaning_or_coherence
+M0435,"What treatment for vitiligo involves topical application of pseudocatalase and calcium in combination with UVB, and what treatment for melasma uses fractional lasers with LADD for drug delivery?",exclude,meaning_or_coherence
+M0437,"What risk factors are associated with psoriasis, and what symptoms are commonly observed in psoriasis?",exclude,meaning_or_coherence
+M0440,What causes psoriasis and what treatment is used for psoriasis?,exclude,meaning_or_coherence
+M0441,"What risk factors contribute to psoriasis, and what topical antipsoriatic medications are used for plaque psoriasis?",exclude,meaning_or_coherence
+M0445,"What are the risk factors for psoriasis, and what is the treatment algorithm for psoriatic arthritis (PsA)?",exclude,meaning_or_coherence
+M0447,"What environmental factors contribute to vitiligo, and what systemic corticosteroids are used in the treatment of vitiligo?",exclude,meaning_or_coherence
+M0448,"What risk factors should be documented prior to the onset of psoriasis, and what factors involve differentiation of lesions in psoriasis?",keep_distinct,different_information
+M0450,"What dietary factors should be avoided in vitiligo, and what treatment is generally considered the best option in vitiligo?",exclude,meaning_or_coherence
+M0451,"What are the symptoms of psoriasis, and what are the treatments for psoriatic arthritis?",exclude,meaning_or_coherence
+M0452,"What are the risk factors for psoriasis, and what are the treatment outcomes in psoriasis?",exclude,meaning_or_coherence
+M0453,"What treatment modalities are used for vitiligo, and what treatment regimen is developed for melasma and post-inflammatory hyperpigmentation?",exclude,meaning_or_coherence
+M0456,"What risk factors contribute to psoriasis, and what clinical features are more common in patients with negative HLA-Cw6 status?",exclude,meaning_or_coherence
+M0458,"What triggers psoriasis, and what treatment has been shown to improve scaling, itching, and redness in psoriasis?",keep_distinct,different_information
+M0460,"What occasional need to switch between therapies is seen in psoriasis treatment, and what is lacking in atopic dermatitis treatment?",exclude,meaning_or_coherence
+M0463,"What risk factors are associated with psoriasis, and what clinical features are observed in psoriasis?",exclude,meaning_or_coherence
+M0465,"What environmental and genetic factors contribute to psoriasis, and what physical, mental, and emotional pain do patients experience?",exclude,meaning_or_coherence
+M0469,"What TNF-α-targeting agents were approved for rheumatoid arthritis treatment years before being approved for psoriasis therapy, and what Roflumilast (Darilesp®) is being investigated for its utility in atopic dermatitis?",exclude,meaning_or_coherence
+M0472,"What risk factors are associated with psoriasis, and what symptoms does psoriasis typically present?",exclude,meaning_or_coherence
+M0474,"What biological therapies are used for severe psoriasis, and what advice can pharmacists give to patients with undiagnosed or untreated atopic dermatitis?",exclude,meaning_or_coherence
+M0475,"What symptoms of psoriasis develop 8 to 10 years before psoriatic arthritis, and what treatment is effective for the symptomatic treatment of psoriasis vulgaris of the scalp?",exclude,meaning_or_coherence
+M0476,"What genetic risk factors contribute to psoriasis development, and what are the most common sites affected by psoriasis lesions?",exclude,meaning_or_coherence
+M0477,"What symptoms are characteristic of psoriasis, and what biologic treatment is the earliest approved option for plaque psoriasis in children?",keep_distinct,different_information
+M0478,What treatment modalities are used in psoriasis and what treatment pathways are managed by treating physicians in Atopic Dermatitis?,exclude,meaning_or_coherence
+M0479,"What exposome factors are associated with psoriasis risk, and what modern treatment option targets specific cytokines in psoriasis?",exclude,meaning_or_coherence
+M0482,"What symptoms are characteristic of psoriasis, and what systemic treatment is commonly used for moderate to severe disease?",exclude,meaning_or_coherence
+M0484,"What treatment for psoriasis involves alcohol intake and treatment responsiveness, and what treatment for atopic dermatitis involves Suplatast Tosilate for prophylaxis?",exclude,meaning_or_coherence
+M0486,"What cardiovascular risk factors are associated with psoriasis, and what skin symptoms are commonly reported in psoriasis?",exclude,meaning_or_coherence
+M0491,"What symptoms do psoriasis patients experience, and what precautions are needed when using cyclosporin in psoriasis patients?",keep_distinct,different_information
+M0493,"What histopathological finding is observed in vitiligo, and what clinical feature aids in differentiating lentigo maligna in AKs?",exclude,meaning_or_coherence
+M0494,"What is seen in onychomycosis, and what is seen in warts?",exclude,meaning_or_coherence
+M0498,"What treatment is used for diabetic foot trophic lesions, and what treatment is used for severe refractory cases of pyoderma gangrenosum?",keep_distinct,different_information
+M0500,"What are the lesions in morphea, and what are the rash in lichen sclerosus?",exclude,meaning_or_coherence
+M0503,"What systemic steroids are used in alopecia areata, and what oral hormonal treatment is used in androgenetic alopecia?",exclude,meaning_or_coherence
+M0504,"What preventive measure is advised for contact dermatitis, and what approach was used for the treatment of oral lichen planus in the past?",exclude,meaning_or_coherence
+M0505,"What is the decrease in melanocyte density observed in vitiligo patients' perilesional skin, and what dermoscopic finding is characteristic of melasma?",exclude,meaning_or_coherence
+M0508,"What diagnostic methods are described in contact dermatitis, and what diagnostic method is not necessary in lichen planus?",exclude,meaning_or_coherence
+M0514,"What symptoms are present in vitiligo, and what symptoms are present in melasma?",exclude,meaning_or_coherence
+M0515,"What psoriasis lesions are sometimes associated with hair loss, and what atopic dermatitis symptom is the most relevant and common?",exclude,meaning_or_coherence
+M0521,"What treatment outcomes can be expected in basal cell carcinoma, and what treatment outcomes can be expected in squamous cell carcinoma?",exclude,meaning_or_coherence
+M0522,"What treatment is effective for rosacea, and what treatment is recommended for recurrent abscesses in hidradenitis suppurativa?",exclude,meaning_or_coherence
+M0523,"What is the recommended follow-up visit in scabies, and what is the approach to acute primary infections in adult patients with herpes simplex?",exclude,meaning_or_coherence
+M0524,What is the treatment for keloids and what are the potential applications of exosomes in wound healing and scar treatment?,exclude,meaning_or_coherence
+M0526,"What diagnostic approach is used for urticaria, and what diagnostic approach is used for pruritus?",keep_distinct,different_information
+M0531,"What triggers urticaria, and what causes pruritus in chronic hepatitis C virus infection?",exclude,meaning_or_coherence
+M0534,"What complications do burn scars cause, and what does PRP do in wound healing?",exclude,meaning_or_coherence
+M0537,"What genetic predispositions contribute to vitiligo, and what primary environmental factor triggers melasma?",exclude,meaning_or_coherence
+M0540,"What atopic dermatitis exacerbation, and what nickel, cobalt, and Kathon CG are in contact dermatitis?",exclude,meaning_or_coherence
+M0541,"What treatment is used for psoriasis, and what method is less valid for diagnosing contact dermatitis?",keep_distinct,different_information
+M0544,"What clinical diagnostic criteria are provided in atopic dermatitis, and what contents of fragrance allergens are identified in contact dermatitis?",exclude,meaning_or_coherence
+M0545,"What symptoms are predominantly observed in psoriasis, and what skin lesions do lichen planus-like lesions resemble in lichen planus?",exclude,meaning_or_coherence
+M0546,"What dose of omalizumab was used for chronic spontaneous urticaria treatment, and what percentage of patients were angioedema-free with ligelizumab 72 mg at week 12?",exclude,meaning_or_coherence
+M0551,"What symptoms do psoriasis lesions have, and what symptoms do nickel contact dermatitis lesions have?",exclude,meaning_or_coherence
+M0552,"What diagnostic tool is used in psoriasis, and what diagnostic method is used in contact dermatitis?",exclude,meaning_or_coherence
+M0555,"What treatment is applied to all skin regions including scalp, groin, navel, external genitalia, finger and toe web spaces and the skin beneath the nails in scabies, and what is essential in prevention of skin cracking in candidiasis?",exclude,meaning_or_coherence
+M0559,"What clinical diagnostic criteria are provided in atopic dermatitis, and what complementary tests are recommended for contact dermatitis?",exclude,meaning_or_coherence
+M0564,"What symptoms occur in psoriasis, and what symptoms occur in atopic dermatitis?",exclude,meaning_or_coherence
+M0565,"What treatment is most frequently used in clinical trials for urticaria, and what treatment is recommended for children with pruritus?",exclude,meaning_or_coherence
+M0566,"What treatment is used in psoriasis, and what biological therapies have been studied for atopic dermatitis?",exclude,meaning_or_coherence
+M0568,"What treatment was used for psoriasis in 1925, and what treatment was used for erosive oral lichen planus?",exclude,meaning_or_coherence
+M0569,"What treatment metrics are used in psoriasis, and what methods are discussed for improving diagnosis in contact dermatitis?",exclude,meaning_or_coherence
+M0574,"What are the histopathological findings in vitiligo, and what are the standardized photographs in melasma?",exclude,meaning_or_coherence
+M0575,"What diagnostic criteria are used for psoriasis, and what possible allergens are described for contact dermatitis?",exclude,meaning_or_coherence
+M0576,"What is the first-line prophylactic and treatment option for hypertrophic or keloid scars in burn treatment, and what is the systemic disorder affecting approximately 4% of the world population in developed countries in wound healing treatment?",exclude,meaning_or_coherence
+S0012,What environmental factors can trigger atopic dermatitis in individuals who have inherited the atopic disease trait?,exclude,circular
+S0018,What are the typical symptoms of contact dermatitis associated with dental materials?,exclude,incoherent
+S0020,What is the primary treatment for psoriasis that is associated with normalizing renal function between treatment courses?,exclude,incoherent
+S0021,What has led to a better understanding of vitiligo and expanded treatment options?,exclude,too_vague
+S0026,What are the typical symptoms of lichen planus that patients should be questioned about?,exclude,incoherent
+S0028,What is a risk factor for androgenetic alopecia?,exclude,incoherent
+S0030,What can cause pruritus without visible skin lesions?,exclude,circular
+S0035,What treatment increased the extent of overall repigmentation achieved in vitiligo patients compared to NB-UVB therapy alone?,keep_distinct,different_information
+S0038,"What does not cause lentigo to darken when exposed to sunlight, and what is this characteristic called in medical terms?",exclude,incoherent
+S0039,What is the preferred method for histopathological analysis of pemphigus?,exclude,incoherent
+S0043,What characteristic feature of bullous pemphigoid is the presence of predominantly eosinophils in the blister cavity?,exclude,circular
+S0049,What are the clinical symptoms associated with contact dermatitis?,exclude,incoherent
+S0056,"What does the Glogau classification of photoaging evaluate based on clinical features, including wrinkles, pigmentation, and the necessity for makeup to conceal imperfections?",exclude,circular
+S0061,What is the goal of personalized management plans in the treatment of urticaria?,exclude,incoherent
+S0062,What percentage of women with androgenetic alopecia reported being extremely unhappy with their condition according to a study comparing 96 female and 60 male patients with androgenic alopecia?,keep_distinct,different_information
+S0065,What are the symptoms of atopic dermatitis?,exclude,incoherent
+S0074,What triggers can lead to the development of cutaneous lupus erythematosus (CLE)?,exclude,document_reference
+S0086,What is the recurrence rate of melasma after initial treatment?,exclude,incoherent
+S0091,What treatment regimen was found to be effective in inducing repigmentation in vitiligo patients?,exclude,too_vague
+S0099,What are the primary causes of mortality in untreated endemic pemphigus vulgaris (PV)?,exclude,incoherent
+S0102,What type of pemphigus is characterized by mucosal erosions and flaccid bullae according to the provided table?,exclude,document_reference
+S0110,What is the highest mean success rate for the treatment of vitiligo using NB-UVB therapy?,keep_distinct,different_information
+S0112,"What type of acne is specifically associated with oral JAK inhibitor treatment, as reported?",exclude,incoherent
+S0113,What type of rash is associated with prurigo in Bullous Pemphigoid (BP)?,exclude,circular
+S0119,"What treatment for androgenetic alopecia has shown increased patient satisfaction and a positive effect compared to topical minoxidil solution or placebo, despite methodological limitations in clinical studies?",keep_distinct,different_information
+S0123,"What type of dermatitis is characterized by a marked photoexposed site dermatitis in atopic dermatitis patients, and how is this condition diagnosed?",exclude,incoherent
+S0127,What specific treatment is associated with abnormal wound healing in patients treated with isotretinoin?,exclude,circular
+S0128,What treatments for psoriasis are based on the application of strong physical or chemical oxidants onto the skin?,exclude,incoherent
+S0131,"What are the five histopathological variables primarily evaluated in biopsies for vitiligo diagnosis, and how are they scored to guide diagnosis?",exclude,incoherent
+S0132,What has led to a better understanding of vitiligo and expanded treatment options?,exclude,too_vague
+S0133,What autoimmune blistering skin conditions should be considered in the differential diagnosis of pemphigus foliaceus (PF)?,exclude,incoherent
+S0135,"What can mimic melanoma on a dermoscope, and where does this mimicry often occur?",exclude,incoherent
+S0139,"What can cause localized scleroderma in its initial inflammatory phase, according to the German guideline for the diagnosis and treatment of localized scleroderma?",exclude,meaning_error
+S0143,What factor increases the severity of androgenetic alopecia and its psychological effects?,exclude,circular
+S0146,What is a common symptom for which pruritus may prompt the use of JAK inhibitors in dermatology patients?,exclude,incoherent
+S0147,What type of epidermolysis bullosa is characterized by recessive inheritance and is known as Recessive Dystrophic Epidermolysis Bullosa (RDEB)?,exclude,circular
+S0161,What environmental triggers are strongly associated with atopic dermatitis (AD)?,exclude,circular
+S0162,What methods have been described in detail in the book for diagnosing contact dermatitis?,exclude,document_reference
+S0168,What treatment was found to be effective in reducing pruritus in patients with severe AD?,keep_distinct,different_information
+S0172,What is the preferred method of administering corticosteroids for the treatment of vitiligo?,keep_distinct,different_information
+S0178,What treatment is more effective at increasing the proportion of people with a reduction in psoriasis severity scores at 12 weeks compared to placebo UVA sun bed treatment?,exclude,meaning_error
+S0179,What treatment modalities are strongly supported by studies for the treatment of psoriatic arthritis and plaque psoriasis?,exclude,too_vague
+S0187,What new treatment recommendations have been added to the guideline for scabies?,exclude,circular
+S0190,What are the clinical diagnostic criteria and disease management protocols commonly used for Atopic Dermatitis discussed in the third section of the book?,exclude,document_reference
+S0194,What treatment is being developed by Novartis for alopecia areata?,keep_distinct,different_information
+S0201,"What is the primary treatment regimen for vitiligo, and what are its main advantages and disadvantages?",exclude,incoherent
+S0202,What methods have been described in detail in the book for diagnosing contact dermatitis?,exclude,document_reference
+S0203,What treatment is used for atopic dermatitis?,exclude,too_vague
+S0206,What are the symptoms of cholinergic urticaria?,keep_distinct,different_information
+S0207,What treatment for androgenetic alopecia showed partial or complete eyebrow regrowth in patients with FFA who were treated with oral minoxidil?,exclude,circular
+S0210,What type of alopecia areata can coexist with TA and is thought to predispose an individual to the development of TA due to miniaturized hairs?,exclude,meaning_error
+S0213,What are the clinical diagnostic criteria and disease management protocols commonly used for Atopic Dermatitis discussed in the third section of the book?,exclude,document_reference
+S0218,What are the clinical diagnostic criteria and disease management protocols commonly used for Atopic Dermatitis discussed in the third section of the book?,exclude,document_reference
+S0224,What treatment is effective for reducing the severity of pruritus in patients with mosquito-bite allergy and urticaria?,keep_distinct,different_information
+S0228,What is the treatment for herpes simplex virus infection in patients receiving dupilumab therapy?,exclude,meaning_error
+S0229,"What type of urticaria is not triggered by a physical factor and instead is triggered by active and passive warming, as well as skin contact with certain substances and water, respectively?",exclude,meaning_error
+S0231,What are some systemic side effects of oral retinoids used for acne treatment?,exclude,meaning_error
+S0233,What treatments are recommended for vitiligo?,exclude,incoherent
+S0235,What is the status of the risk of melanoma with TNF inhibitors according to the recent meta-analysis of 77 randomized controlled trials?,exclude,incoherent
+S0238,"What is the cause of contact dermatitis related to topical minoxidil, and what is the recommended action if contact dermatitis is confirmed by patch testing?",keep_distinct,different_information
+S0240,"What are the most common findings in the mucosal lesions of lichen planus, and how do they differ from the findings in the skin lesions of lichen planus?",exclude,meaning_error
+S0249,What treatment has shown improvement in patchy alopecia areata of the scalp?,keep_distinct,different_information
+S0250,What is the prevalence of angioedema in Chronic Spontaneous Urticaria (CSU)?,exclude,incoherent
+S0253,What is a contraindication for treating psoriasis with ablative laser therapy?,exclude,circular
+S0254,What is the first step in the management plan for psoriasis patients?,exclude,too_vague
+S0258,"What are the treatment options for telogen effluvium, and what is the main reason for its occurrence?",exclude,meaning_error
+S0260,What has led to a better understanding of vitiligo and expanded treatment options?,exclude,too_vague
+S0261,What is the range of prevalence of Atopic Contact Dermatitis (ACD) among children referred for patch testing due to clinical suspicion of contact dermatitis?,exclude,meaning_error
+S0268,"What treatment is effective for photosensitive psoriasis, and what does it involve for patients taking immunosuppressive medication and with HIV disease?",exclude,meaning_error
+S0269,What treatment showed a significant reduction in inflammatory and non-inflammatory acne lesions compared to doxycycline plus adapalene in a randomized controlled trial involving 46 patients with facial acne?,exclude,incoherent
+S0281,How long should omalizumab treatment be used before considering non-responders in patients with chronic spontaneous urticaria (CSU)?,keep_distinct,different_information
+S0290,What treatments are used for psoriatic arthritis?,exclude,too_vague
+S0299,What is the recommended method for diagnosing lichen sclerosus?,exclude,meaning_error
+S0304,"What percentage of individuals with atopic dermatitis is characterized by a more T-cell driven feature and low IgE levels, affecting 20-30% of individuals?",exclude,circular
+S0306,What are some common triggers of atopic dermatitis?,keep_distinct,different_information
+S0309,"What is the medical term used to describe the condition characterized by follicular hyperkeratosis and photophobia, leading to atrophy and cicatricial alopecia, and what is its relationship to keratosis pilaris atrophicans?",exclude,incoherent
+S0311,What is the typical duration of pruritus before the appearance of blisters in patients with BP (Bochkarev-Papuloveschikov disease)?,exclude,meaning_error
+S0312,What is a risk factor for the development of acne?,exclude,incoherent
+S0314,"What treatment is used for alopecia areata, and what is the recommended dose and exposure time for the treatment?",keep_distinct,different_information
+S0316,What are the risk factors for psoriasis improvement?,exclude,incoherent
+S0318,What are the clinical diagnostic criteria and disease management protocols commonly used for Atopic Dermatitis discussed in the third section of the book?,exclude,document_reference
+S0327,What is the treatment guideline for androgenetic alopecia for women and men based on?,exclude,circular
+S0333,What are the risk factors for squamous cell carcinoma in hidradenitis suppurativa/ acne inversa (HS/AI)?,exclude,incoherent
+S0343,What are the clinical diagnostic criteria and disease management protocols commonly used for Atopic Dermatitis discussed in the third section of the book?,exclude,document_reference
+S0349,What treatment has shown significant effectiveness in promoting hair growth in patients with alopecia areata?,keep_distinct,different_information
+S0352,What topical treatment has shown similar efficacy to clobetasol propionate 0.05% in treating children with vitiligo?,keep_distinct,different_information
+S0356,What environmental factor is known to accelerate skin aging and is discussed in the context of solar lentigines?,exclude,circular
+S0358,"What is the typical initial NB UVB dose used for treating vitiligo patients, and why is this dose considered low compared to normal skin?",keep_distinct,different_information
+S0363,What treatment combination showed equivalent efficacy in reducing melasma compared to the modified Kligman's formula in a 16-week clinical trial involving cysteamine triple combination therapy?,exclude,circular
+S0377,"What treatments are often risky for patients with different skin types or complex sensitive skin conditions, including acne?",exclude,circular
+S0380,What histopathologic changes are typically observed in psoriasis lesions?,keep_distinct,different_information
+S0385,What are common loss-of-function variants of the filaggrin protein considered to be a major predisposing factor for atopic dermatitis?,exclude,circular
+S0386,What treatment combination is suggested to reduce further progression of androgenetic alopecia in female patients?,exclude,circular
+S0387,What is the primary goal of the acne guidelines?,exclude,too_vague
+S0388,What treatment is supported by the highest level of evidence for dermatomyositis besides pemphigus vulgaris?,exclude,incoherent
+S0389,What methods have been described in detail in the book for diagnosing contact dermatitis?,exclude,document_reference
+S0395,"What should be considered when diagnosing melanoma, alongside hematologic and nonhematologic entities, due to its marked pleomorphism and cytologic atypia?",exclude,circular
+S0396,What androgenetic alopecia risk factor is primarily influenced by dihydrotestosterone (DHT) and affects both men and women?,exclude,incoherent
+S0398,What is the recommended treatment for contact dermatitis in patients with severe AD?,exclude,incoherent
+S0399,What is the nature of pruritus in Bullous Pemphigoid Skin Lesions and Erythema (BSLE)?,exclude,meaning_error
+S0400,"What treatment may be used for an uncomplicated venous leg ulcer, and what is its effectiveness compared to compression therapy?",exclude,meaning_error
+S0405,What percentage of patients with alopecia areata were found to be at risk of committing suicide in a study?,keep_distinct,different_information
+S0413,What is the minimal effect of systemic antihistamines on pruritus in atopic dermatitis (AD) patients?,exclude,circular
+S0418,What treatment was found to reduce the severity of atopic dermatitis in infants?,keep_distinct,different_information
+S0421,What treatment might be effective for chronic autoimmune urticaria based on the evidence?,keep_distinct,different_information
+S0426,What new therapeutic approaches are being studied for Atopic Dermatitis based on preliminary evidence of clinical benefit?,exclude,circular
+S0433,What are the typical skin manifestations of rosacea?,keep_distinct,different_information
+S0438,"What is the primary treatment modality for atopic dermatitis that utilizes ultraviolet (UV) light, particularly narrowband UVB (NB-UVB)?",exclude,circular
+S0440,"What are the clinical features of acquired epidermolysis bullosa that include skin fragility, blisters, erosions, scars, milia, and nail loss?",exclude,circular
+S0441,"What is the treatment of choice for chronic spontaneous urticaria (CSU) patients who do not respond to antihistamines, according to recent international guidelines?",keep_distinct,different_information
+S0444,What treatment is believed to play a role in skin aging and hyperpigmentation?,exclude,incoherent
+S0447,"What is the treatment for alopecia areata, and what are its limitations?",keep_distinct,different_information
+S0450,What treatment is associated with coiled hairs and comma hairs observed in trichotillomania patients?,exclude,incoherent
+S0454,What is the first-line treatment for moderate inflammatory acne?,keep_distinct,different_information
+S0459,"What is the recommended initial diagnostic approach for any emerging pigmented skin tumor or rapidly changing pigmented formation, especially when there are no clinical signs of cutaneous metastasis in melanoma patients?",exclude,meaning_error
+S0460,What is the treatment of choice for basal cell carcinoma?,keep_distinct,different_information
+S0464,"What treatment regimen was effective in treating a patient with severe acne unresponsive to other therapies, including infliximab injections and intralesional corticosteroids?",exclude,circular
+S0465,"What are the treatment options for atopic dermatitis that are considered effective and well-tolerated in children, despite the high risk of photocarcinogenesis?",exclude,circular
+S0471,What are the symptoms of seborrheic dermatitis?,exclude,meaning_error
+S0472,What are the physical and mental effects of psoriasis on patients?,keep_distinct,different_information
+S0480,"What are the risk factors for vulval melanoma, and who is typically affected by this condition?",exclude,incoherent
+S0484,What treatment for androgenetic alopecia is supported's evidence for hair shaft elongation in microdissected human scalp hair follicles using caffeine?,exclude,circular
+S0485,What percentage of 30-year-old white men are affected by androgenetic alopecia?,keep_distinct,different_information
+S0486,When is rosacea typically first detected in a patient's medical history?,exclude,meaning_error
+S0492,What is a characteristic feature of bullous pemphigoid in the context of LAD (Lichenoid Dermatitis)?,exclude,meaning_error
+S0495,What treatment for melasma is suggested based on tranexamic acid (TXA)?,exclude,circular
+S0497,What are the clinical manifestations of hepatic porphyrias that include photosensitivity?,keep_distinct,different_information
+S0499,What symptoms typically occur in patients with urticaria during a provocation test?,keep_distinct,different_information
+S0501,What are the characteristic signs of trichotillomania that differentiate it from alopecia areata?,exclude,meaning_error
+S0504,"What is the first-line treatment for rapidly progressive vitiligo, and what does it do?",keep_distinct,different_information
+S0506,What is the most common cause of generalized fixed drug eruption (GBFDE)?,keep_distinct,different_information
+S0508,What type of light is primarily responsible for photosensitivity in patients with Lupus Erythematosus (LE)?,keep_distinct,different_information
+S0511,"What are the treatment options for chronic urticaria that are added to high-dose antihistamines, and what are some of these options?",keep_distinct,different_information
+S0514,What is the recommended diagnostic method for cholinergic urticaria?,exclude,meaning_error
+S0517,What treatment recommendation is given for actinic keratosis in the updated guidelines based on evidence or expert consensus?,exclude,incoherent
+S0519,"What treatment was administered to patients with extensive, treatment-resistant alopecia areata, and what was the outcome?",keep_distinct,different_information
+S0521,What type of treatment are TNF inhibitors considered the oldest approved biologic for psoriasis?,exclude,circular
+S0525,What is a crucial consideration for managing food allergy in infants with atopic dermatitis?,exclude,meaning_error
+S0533,What are the clinical diagnostic criteria and disease management protocols commonly used for Atopic Dermatitis discussed in the third section of the book?,exclude,document_reference
+S0536,What is a common differential diagnosis for cutaneous nevus (CN)?,exclude,incoherent
+S0537,What systemic diseases are associated with up to 80% of patients with psoriasis experiencing pruritus?,exclude,incoherent
+S0538,What type of urticaria is triggered by visible light and what is the test site for this condition?,exclude,circular
+S0540,"What is an important caveat regarding the removal of pigmented lesions, including melanoma?",exclude,circular
+S0541,What are some risk factors associated with alopecia areata?,keep_distinct,different_information
+S0544,What treatment does cyclosporin A primarily provide for alopecia areata?,exclude,circular
+U0033,"What is the first-line treatment for psoriasis and what is its common brand name, icotrokinra?",exclude,partly_answerable
+U0034,What are the characteristic clinical signs associated with povorcitinib during a dermatology exam?,exclude,incoherent
+U0035,How would deuruxolitinib be used in the diagnostic confirmation of a suspected case of dermatomyositis?,exclude,incoherent
+U0037,"What is the first-line treatment for dermatological conditions, and how does imsidolimab fit into this treatment approach?",exclude,partly_answerable
+U0038,What are the characteristic clinical signs of izokibep and how do they differ from other dermatological conditions?,exclude,incoherent
+U0039,"Could berdazimer sodium be used in the treatment of dermatological conditions, and how would you confirm its presence in a patient's skin sample during a dermatology exam?",exclude,incoherent
+U0041,"What are the first-line treatment options for skin cancer, and how does zasocitinib fit into this treatment plan?",exclude,partly_answerable
+U0042,"What are the characteristic clinical signs associated with efgartigimod in the treatment of dermatological conditions, and how do they differ from those of other treatments?",exclude,incoherent
+U0043,"How would you diagnose orismilast use in a patient presenting with chronic plaque psoriasis, and what diagnostic tests would you consider?",exclude,incoherent
+U0045,"What is the first-line treatment for psoriasis according to dermatologists, and what is the role of deucravacitinib in this treatment?",exclude,partly_answerable
+U0101,"How does zasocitinib exert its anti-tumor effects, and what is its mechanism of action in treating dermatological conditions involving angiogenesis?",exclude,incoherent
+U0113,What are the potential underlying causes of erythema elevatum diutinum?,keep_distinct,different_information
